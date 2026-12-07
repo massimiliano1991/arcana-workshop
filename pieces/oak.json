@@ -1,0 +1,10 @@
+{"name":"oak","about":"an oak standing alone in a field: three masses of leaves",
+ "variants":[{}, {"foglia":"foglia_b"}, {"foglia":"foglia_scura"}],
+ "parts":[
+  {"s":"cyl","at":[0,0,0],"size":[1.9,1.9,8],"top":0,"n":5,"color":"legno_scuro*1.5"},
+  {"s":"lathe","at":[0.36,2.07,4.3],"pts":[[0,0],[0.93,0.36],[0.72,0.82],[0,1]],"n":5,"size":[2.4,2.6,3.7],"smooth":false,"color":"foglia*0.5","rot":[0,14,80]},
+  {"s":"lathe","at":[-2.08,-0.97,4.0],"pts":[[0,0],[0.93,0.36],[0.72,0.82],[0,1]],"n":5,"size":[2.5,2.7,3.7],"smooth":false,"color":"foglia*0.6","rot":[0,14,205]},
+  {"s":"lathe","at":[1.8,-1.26,4.5],"pts":[[0,0],[0.93,0.36],[0.72,0.82],[0,1]],"n":5,"size":[2.4,2.7,3.6],"smooth":false,"color":"foglia*0.68","rot":[0,14,325]},
+  {"s":"lathe","at":[-0.4,0.2,5.2],"pts":[[0,0],[0.96,0.34],[0.66,0.8],[0,1]],"n":6,"size":[3.3,3.1,4.2],"smooth":false,"color":"foglia*0.95","rot":[3,-5,10]},
+  {"s":"lathe","at":[1.13,-0.65,6.3],"pts":[[0,0],[0.96,0.34],[0.66,0.8],[0,1]],"n":5,"size":[2.5,2.4,3.6],"smooth":false,"color":"foglia*1.25","rot":[0,8,-30]}
+ ]}
