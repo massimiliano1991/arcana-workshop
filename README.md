@@ -22,7 +22,7 @@ There are 199 countries in it. You know one of them better than I do. So here ar
 
 In the game you read one line at a time, months apart, under the news and with her name. The terminal does it already, and the page is learning to. So every line stands on its own, twenty words at most. Say what she does that day, not what she thinks about it. No figures, because the game has its own. And no poetry. The lines I keep have something in them that only that place has.
 
-Write down what she would never say, too, and why (`never` in the file). People are true for what they don't know as much as for what they do: that rule is rosetta's, from The Colony. And let the reason be about her, not about her trade. Rosaria knows the word "inflation"; at the counter she says flour has gone up, because that she can show you. That one is excelsior's.
+Write down what she would never say, too, and why (`never` in the file). People are true for what they don't know as much as for what they do: that rule is rosetta's, from The Colony. And let the reason be about her, not about her trade. Rosaria knows the word "inflation"; at the counter she says flour has gone up, because that she can show you. That one is excelsior's, and so is this: whoever plays only overhears her, so if there's one person she'd say a line to and nobody else, name that person (`to`). Rosaria tells her sister that she changes the price card on Sunday night. She'd never tell a customer.
 
 ```
 node world.mjs --voice                 what can happen, and how often it does

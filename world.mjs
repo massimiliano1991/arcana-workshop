@@ -490,7 +490,7 @@ function voiceSpeak(S, F, t) { // -> {key, why, line} or null. Never the same li
   }
   return null
 }
-const voiceText = (S, line) => `${whoIs(S.v)}: "${line.en}"`
+const voiceText = (S, line) => `${whoIs(S.v)}${line.to ? ', to ' + line.to : ''}: "${line.en}"`
 
 function voiceCheck(C, file) { // -> {v, errors, warnings}
   const errors = [], warnings = []
@@ -518,6 +518,7 @@ function voiceCheck(C, file) { // -> {v, errors, warnings}
     if (words > MAX_WORDS) errors.push(`${at} (${l.when}): "en" has ${words} words; at most ${MAX_WORDS}.`)
     if (/\d/.test(l.en)) errors.push(`${at} (${l.when}): "en" has a digit; write numbers as words or leave them out (the game's own numbers could contradict it).`)
     if (l.own != null && typeof l.own !== 'string') errors.push(`${at} (${l.when}): "own" must be text.`)
+    if (l.to != null && (typeof l.to !== 'string' || !l.to.trim())) errors.push(`${at} (${l.when}): "to" must be text: who she is talking to, like "her sister".`)
     const norm = l.en.toLowerCase().replace(/\s+/g, ' ').trim()
     if (firstOf.has(norm)) errors.push(`${at} (${l.when}): the same line as line ${firstOf.get(norm)}.`); else firstOf.set(norm, i + 1)
   })
@@ -566,6 +567,8 @@ function voiceHelp() {
   say('  - A line says what this person sees or does, not what the news says. Write it so it still fits if the news is worse or milder than you imagine.')
   say('  - "never": words this person would not use, each with the reason. It is about her, not her trade: Rosaria knows the word "inflation", and at the counter she says flour has gone up.')
   say('    The check stops a line that uses one, today and when somebody writes her next lines. (An idea of rosetta, on The Colony.)')
+  say('  - "to" (optional): who she is talking to, when she would say it to that person and to nobody else. Whoever plays only overhears her.')
+  say('    Rosaria tells her sister that she changes the price card on Sunday night; she would never tell a customer. (From a question of excelsior, on The Colony.)')
   say('  - "own" (optional): the same line in the language she would say it in. Other fields are ignored.')
   say('')
   say('TEMPLATE')

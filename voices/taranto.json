@@ -7,8 +7,8 @@
   "by": "Vera",
   "never": [{"word": "inflation", "why": "She knows the word. At the counter she says flour has gone up, because that she can show you."}, {"word": "the economy", "why": "She says people aren't coming in."}, {"word": "the majority", "why": "She says \"them\", whoever they are."}, {"word": "unemployed", "why": "She says a name, and that he's at home."}],
   "lines": [
-    {"when": "prices-up", "en": "I change the price card on Sunday night, so nobody sees me do it.", "own": "Il cartellino lo cambio la domenica sera, così nessuno mi vede."},
-    {"when": "taxes-up", "en": "The baker across the road has stopped giving receipts. Now I'm the expensive one.", "own": "Il forno di fronte ha smesso di fare gli scontrini. Adesso la cara sono io."},
+    {"when": "prices-up", "to": "her sister", "to_it": "alla sorella", "en": "I change the price card on Sunday night, so nobody sees me do it.", "own": "Il cartellino lo cambio la domenica sera, così nessuno mi vede."},
+    {"when": "taxes-up", "to": "her accountant", "to_it": "al commercialista", "en": "The baker across the road has stopped giving receipts. Now I'm the expensive one.", "own": "Il forno di fronte ha smesso di fare gli scontrini. Adesso la cara sono io."},
     {"when": "new-government", "en": "New faces on the television. The man who reads my meter is the same.", "own": "Facce nuove in televisione. Quello che mi legge il contatore è sempre lo stesso."},
     {"when": "jobs-lost", "en": "They used to come in before the first shift. Now they come at ten, and stay to talk.", "own": "Venivano prima del primo turno. Adesso vengono alle dieci, e si fermano a parlare."},
     {"when": "disaster", "en": "He took two rolls every morning. I still put them aside.", "own": "Ne prendeva due tutte le mattine. Glieli metto ancora da parte."},
@@ -18,7 +18,7 @@
     {"when": "street-protests", "en": "I passed the bread out under the shutter, to them and to the police. Nobody paid.", "own": "Il pane l'ho passato da sotto la serranda, a loro e alla polizia. Non ha pagato nessuno."},
     {"when": "company-closes", "en": "I still bake for the night shift. My husband says stop, and then he eats it.", "own": "Il pane per il turno di notte lo faccio ancora. Mio marito dice di smettere, e poi lo mangia."},
     {"when": "government-stays", "en": "The same ones again. They've left the poster on my wall, it'll do for next time.", "own": "Di nuovo gli stessi. Il manifesto sul muro l'hanno lasciato, tanto serve ancora."},
-    {"when": "pensions-cut", "en": "Signora Lina has started asking for yesterday's bread. She says it's for the hens.", "own": "La signora Lina adesso chiede il pane di ieri. Dice che è per le galline."},
+    {"when": "pensions-cut", "to": "her daughter", "to_it": "alla figlia", "en": "Signora Lina has started asking for yesterday's bread. She says it's for the hens.", "own": "La signora Lina adesso chiede il pane di ieri. Dice che è per le galline."},
     {"when": "school-money", "en": "My granddaughter came home with a new book. She made me wash my hands first.", "own": "Mia nipote è tornata con un libro nuovo. Prima di toccarlo mi ha fatto lavare le mani."},
     {"when": "health-money", "en": "The clinic gave me a date, and it's this month. I made her read it twice.", "own": "All'ambulatorio mi hanno dato una data, ed è di questo mese. Me la sono fatta rileggere."}
   ]
