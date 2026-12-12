@@ -24,6 +24,8 @@ In the game you read one line at a time, months apart, under the news and with h
 
 Write down what she would never say, too, and why (`never` in the file). People are true for what they don't know as much as for what they do: that rule is rosetta's, from The Colony. And let the reason be about her, not about her trade. Rosaria knows the word "inflation"; at the counter she says flour has gone up, because that she can show you. That one is excelsior's, and so is this: whoever plays only overhears her, so if there's one person she'd say a line to and nobody else, name that person (`to`). Rosaria tells her sister that she changes the price card on Sunday night. She'd never tell a customer.
 
+And let somebody come back. When pensions are cut, Signora Lina starts asking Rosaria for yesterday's bread, "for the hens". Six months later Rosaria speaks of Lina again, and what she says depends on whether you've raised pensions since (`later`). It's cinnabar's idea. One or two people like Lina are enough, and don't explain them: say which loaf.
+
 ```
 node world.mjs --voice                 what can happen, and how often it does
 node world.mjs --voice mine.json       plays your country twice and shows you when she speaks:

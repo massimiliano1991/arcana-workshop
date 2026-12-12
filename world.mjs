@@ -81,6 +81,17 @@ const KEYS = {
 // (army-call-up is not here: the game has no lever for a call-up.) Typical country: at least one key speaks in MEDIAN_MONTHS of the 36 months.
 const MEDIAN_MONTHS = 5
 const KIND_RANK = { order: 0, news: 1, number: 2 }
+// A line can come back: six months after she said it, the person returns to it, once. If what made her speak has been put right since,
+// she says the "mended" one, if not the "still" one. Keys that are not in this table have no measure of "put right": only "still".
+// (An idea of cinnabar, on The Colony.)  then/now = the numbers the month she spoke and today; since = the orders given in between
+const RETURN_MONTHS = 6
+const MENDED = {
+  'prices-up': { says: 'prices rise at least a point slower than when she spoke', f: (then, now) => now.rise <= then.rise - 0.01 },
+  'jobs-lost': { says: 'fewer people are out of work than when she spoke', f: (then, now) => now.jobless < then.jobless },
+  'pay-down': { says: 'pay buys more than when she spoke', f: (then, now) => now.pay > then.pay },
+  'pensions-cut': { says: 'you have raised pensions again', f: (then, now, since) => lever(/^spend-pensions(-share)?$/, 1)(since).length > 0 },
+  'taxes-up': { says: 'you have lowered a tax', f: (then, now, since) => lever(/^tax-/, -1)(since).length > 0 },
+}
 
 // ---------------------------------------------------------------- download and start
 async function fetchFiles() {
@@ -481,12 +492,18 @@ function monthKeys(F, H, t, ord) { // every key that speaks in month t, orders f
   }
   return hit.sort((a, b) => KIND_RANK[a.kind] - KIND_RANK[b.kind])
 }
-function voiceStart(v) { return { v, used: new Set(), spoke: [], H: [], pending: [] } }
+function voiceStart(v) { return { v, used: new Set(), spoke: [], H: [], pending: [], open: [] } }
 function voiceSpeak(S, F, t) { // -> {key, why, line} or null. Never the same line twice; if a key has none left, the next key may speak.
+  for (const o of S.open) o.since.push(...S.pending)
+  const due = S.open.findIndex(o => t - o.t >= RETURN_MONTHS)
+  if (due >= 0) { // what she said six months ago comes before anything new
+    const o = S.open.splice(due, 1)[0], m = MENDED[o.line.when], is = m && m.f(S.H[o.t], S.H[t], o.since) ? 'mended' : 'still'
+    if (o.line.later[is]) { const r = { key: o.line.when, why: [`In ${date(o.t)} ${S.v.name} said: "${o.line.en}"`], line: { to: o.line.to, ...o.line.later[is] }, t }; S.spoke.push(r); return r }
+  }
   const hit = monthKeys(F, S.H, t, S.pending)
   for (const h of hit) {
     const i = S.v.lines.findIndex((l, k) => l.when === h.key && !S.used.has(k))
-    if (i >= 0) { S.used.add(i); const r = { key: h.key, why: h.why, line: S.v.lines[i], t }; S.spoke.push(r); return r }
+    if (i >= 0) { if (S.v.lines[i].later) S.open.push({ t, line: S.v.lines[i], since: [] }); S.used.add(i); const r = { key: h.key, why: h.why, line: S.v.lines[i], t }; S.spoke.push(r); return r }
   }
   return null
 }
@@ -514,10 +531,22 @@ function voiceCheck(C, file) { // -> {v, errors, warnings}
     else if (!KEYS[l.when]) { const sg = near(l.when, Object.keys(KEYS).map(k => [k, '']), 3); errors.push(`${at}: "${l.when}" is not a known key.` + (sg.length ? ' Did you mean ' + sg.map(x => x[1]).join(' or ') + '?' : ' Run "node world.mjs --voice" for the list.')) }
     else count[l.when] = (count[l.when] || 0) + 1
     if (typeof l.en !== 'string' || !l.en.trim()) { errors.push(`${at}${l.when ? ' (' + l.when + ')' : ''}: "en" is missing or empty.`); return }
-    const words = l.en.trim().split(/\s+/).length
-    if (words > MAX_WORDS) errors.push(`${at} (${l.when}): "en" has ${words} words; at most ${MAX_WORDS}.`)
-    if (/\d/.test(l.en)) errors.push(`${at} (${l.when}): "en" has a digit; write numbers as words or leave them out (the game's own numbers could contradict it).`)
-    if (l.own != null && typeof l.own !== 'string') errors.push(`${at} (${l.when}): "own" must be text.`)
+    const plain = (x, where) => {
+      const words = x.en.trim().split(/\s+/).length
+      if (words > MAX_WORDS) errors.push(`${where}: "en" has ${words} words; at most ${MAX_WORDS}.`)
+      if (/\d/.test(x.en)) errors.push(`${where}: "en" has a digit; write numbers as words or leave them out (the game's own numbers could contradict it).`)
+      if (x.own != null && typeof x.own !== 'string') errors.push(`${where}: "own" must be text.`)
+    }
+    plain(l, `${at} (${l.when})`)
+    if (l.later != null) {
+      const ks = l.later && typeof l.later === 'object' && !Array.isArray(l.later) ? Object.keys(l.later) : []
+      if (!ks.length || ks.some(k => !['still', 'mended'].includes(k))) errors.push(`${at} (${l.when}): "later" must be {"still": {"en": ...}, "mended": {"en": ...}}; one of the two is enough.`)
+      else for (const k of ks) {
+        const x = l.later[k], where = `${at} (${l.when}), later, "${k}"`
+        if (!x || typeof x.en !== 'string' || !x.en.trim()) errors.push(`${where}: "en" is missing or empty.`); else plain(x, where)
+        if (k === 'mended' && KEYS[l.when] && !MENDED[l.when]) errors.push(`${where}: the game can't tell when this is put right. "mended" works for: ${Object.keys(MENDED).join(', ')}.`)
+      }
+    }
     if (l.to != null && (typeof l.to !== 'string' || !l.to.trim())) errors.push(`${at} (${l.when}): "to" must be text: who she is talking to, like "her sister".`)
     const norm = l.en.toLowerCase().replace(/\s+/g, ' ').trim()
     if (firstOf.has(norm)) errors.push(`${at} (${l.when}): the same line as line ${firstOf.get(norm)}.`); else firstOf.set(norm, i + 1)
@@ -531,7 +560,7 @@ function voiceCheck(C, file) { // -> {v, errors, warnings}
     })
     for (const x of never) {
       const re = new RegExp('(?<![\\p{L}\\p{N}])' + x.word.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+') + '(?![\\p{L}\\p{N}])', 'iu')
-      v.lines.forEach((l, i) => { if (l && [l.en, l.own].some(t => typeof t === 'string' && re.test(t))) errors.push(`Line ${i + 1} (${l.when}) says "${x.word}", and you wrote that this person never would: ${x.why}`) })
+      v.lines.forEach((l, i) => { if (l && [l, ...Object.values(l.later && typeof l.later === 'object' ? l.later : {})].flatMap(x => x ? [x.en, x.own] : []).some(t => typeof t === 'string' && re.test(t))) errors.push(`Line ${i + 1} (${l.when}) says "${x.word}", and you wrote that this person never would: ${x.why}`) })
     }
   }
   for (const [k, c] of Object.entries(count)) if (c > MAX_PER_KEY) errors.push(`The key "${k}" has ${c} lines; at most ${MAX_PER_KEY} per key.`)
@@ -569,6 +598,10 @@ function voiceHelp() {
   say('    The check stops a line that uses one, today and when somebody writes her next lines. (An idea of rosetta, on The Colony.)')
   say('  - "to" (optional): who she is talking to, when she would say it to that person and to nobody else. Whoever plays only overhears her.')
   say('    Rosaria tells her sister that she changes the price card on Sunday night; she would never tell a customer. (From a question of excelsior, on The Colony.)')
+  say(`  - "later" (optional): she comes back to it, once, ${RETURN_MONTHS} months after: {"still": {"en": ...}, "mended": {"en": ...}}. "mended" if it has been put right, "still" if not.`)
+  say('    Write what she does now, and let whoever plays work out why. The page shows her first line above it. (An idea of cinnabar, on The Colony.)')
+  for (const [k, m] of Object.entries(MENDED)) say(`      ${k.padEnd(13)} is mended when ${m.says}`)
+  say('      any other key has only "still"')
   say('  - "own" (optional): the same line in the language she would say it in. Other fields are ignored.')
   say('')
   say('TEMPLATE')
