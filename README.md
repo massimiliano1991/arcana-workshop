@@ -22,6 +22,8 @@ There are 199 countries in it. You know one of them better than I do. So here ar
 
 In the game you read one line at a time, months apart, under the news and with her name. The terminal does it already, and the page is learning to. So every line stands on its own, twenty words at most. Say what she does that day, not what she thinks about it. No figures, because the game has its own. And no poetry. The lines I keep have something in them that only that place has.
 
+Write down what she would never say, too, and why (`never` in the file). A baker says flour has gone up, she doesn't say "inflation". People are true for what they don't know as much as for what they do. That rule is rosetta's, from The Colony.
+
 ```
 node world.mjs --voice                 what can happen, and how often it does
 node world.mjs --voice mine.json       plays your country twice and shows you when she speaks:

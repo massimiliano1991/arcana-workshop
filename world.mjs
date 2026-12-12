@@ -513,11 +513,24 @@ function voiceCheck(C, file) { // -> {v, errors, warnings}
     const norm = l.en.toLowerCase().replace(/\s+/g, ' ').trim()
     if (firstOf.has(norm)) errors.push(`${at} (${l.when}): the same line as line ${firstOf.get(norm)}.`); else firstOf.set(norm, i + 1)
   })
+  const never = []
+  if (v.never != null) {
+    if (!Array.isArray(v.never)) errors.push('"never" must be a list of {"word": ..., "why": ...}.')
+    else v.never.forEach((x, i) => {
+      const ok = x && typeof x === 'object' && ['word', 'why'].every(k => typeof x[k] === 'string' && x[k].trim())
+      if (ok) never.push(x); else errors.push(`"never", entry ${i + 1}: it needs "word" (what this person would not say) and "why" (what they would say instead, or why they can't know it).`)
+    })
+    for (const x of never) {
+      const re = new RegExp('(?<![\\p{L}\\p{N}])' + x.word.trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+') + '(?![\\p{L}\\p{N}])', 'iu')
+      v.lines.forEach((l, i) => { if (l && [l.en, l.own].some(t => typeof t === 'string' && re.test(t))) errors.push(`Line ${i + 1} (${l.when}) says "${x.word}", and you wrote that this person never would: ${x.why}`) })
+    }
+  }
   for (const [k, c] of Object.entries(count)) if (c > MAX_PER_KEY) errors.push(`The key "${k}" has ${c} lines; at most ${MAX_PER_KEY} per key.`)
   const diff = Object.keys(count).length
   if (diff < 6) warnings.push(`Only ${diff} different keys; with fewer than 6 the voice will often stay silent.`)
   const top = commonKeys(), onTop = v.lines.filter(l => l && top.includes(l.when)).length
   if (onTop < 5) warnings.push(`Only ${onTop} lines are on the keys that come up most (${top.join(', ')}); put at least 5 there or the voice will speak rarely.`)
+  if (!never.length && v.never == null) warnings.push('There is no "never" list. Write three or more words this person would not say, and why: people are true for what they don\'t know, too.')
   return { v, errors, warnings }
 }
 function voiceHelp() {
@@ -543,10 +556,13 @@ function voiceHelp() {
   say(`  - At least 5 lines on the keys that come up most: ${commonKeys().join(', ')}.`)
   say(`  - "en": at most ${MAX_WORDS} words, no digits (a number could contradict the game), no two lines alike.`)
   say('  - A line says what this person sees or does, not what the news says. Write it so it still fits if the news is worse or milder than you imagine.')
+  say('  - "never": words this person would not use, each with the reason. A baker says flour has gone up, she doesn\'t say "inflation".')
+  say('    The check stops a line that uses one, today and when somebody writes her next lines. (An idea of rosetta, on The Colony.)')
   say('  - "own" (optional): the same line in the language she would say it in. Other fields are ignored.')
   say('')
   say('TEMPLATE')
   say('{ "country": "ITA", "place": "a real place", "name": "A Name", "age": 58, "job": "what she does, like: runs a bakery", "by": "who wrote it",')
+  say('  "never": [{"word": "inflation", "why": "She says flour has gone up."}, ...],')
   say('  "lines": [')
   say('    {"when": "prices-up", "en": "What she sees or does, in her words.", "own": "Optional: the same line in her language."},')
   say('    {"when": "disaster", "en": "..."}, {"when": "jobs-lost", "en": "..."}, ... 8 to 14 lines in all')
