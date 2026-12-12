@@ -172,8 +172,8 @@ class Ctx {
     this.cambio = this.ix.get('cambio.vero')
     try {
       const mo = fs.readFileSync(path.join(DIR, 'monete.js'), 'utf8'), nu = fs.readFileSync(path.join(DIR, 'numeri.js'), 'utf8')
-      this.CAMBI = Object.fromEntries([...mo.match(/R=\{([^}]*)\}/)[1].matchAll(/(\w+):(-?[\d.eE+-]+)/g)].map(m => [m[1], +m[2]]))
-      this.MON = Object.fromEntries(nu.match(/"(AFG:AFN [^"]*)"/)[1].split(' ').map(x => x.split(':')))
+      this.CAMBI = Object.fromEntries([...mo.match(/(?:R|CAMBI)=\{([^}]*)\}/)[1].matchAll(/(\w+):(-?[\d.eE+-]+)/g)].map(m => [m[1], +m[2]]))
+      this.MON = Object.fromEntries(nu.match(/["'`](AFG:AFN [^"'`]*)["'`]/)[1].split(' ').map(x => x.split(':')))
     } catch { this.CAMBI = {}; this.MON = {} }
   }
   nm(i) { return this.names[this.P[i].id] }
@@ -223,7 +223,7 @@ const SHEET = [
     ['salute.medici_mille', 'Doctors'], ['salute.acqua', 'Safe water at home'], ['scuola.impara', 'Learning score of pupils']]],
   ['Economy', [
     ['pil', 'What the country makes in a year (GDP)'], ['pil.testa', 'GDP per person, a year'], ['crescita', 'Growth over a year'], ['inflazione', 'Price rise over a year'], ['lavoro.paga', 'Average pay, a year'],
-    ['commercio.esportazioni', 'Sold abroad, a year'], ['commercio.importazioni', 'Bought abroad, a year'], ['commercio.saldo', 'Sales less purchases, a year'], ['moneta.cambio', 'Value of the money, against the start'], ['moneta.tasso', 'Central bank interest rate']]],
+    ['commercio.esportazioni', 'Sold abroad, a year'], ['commercio.importazioni', 'Bought abroad, a year'], ['commercio.saldo', 'Sales less purchases, a year'], ['moneta.cambio', 'Value of the money, against the start'], ['moneta.tasso', 'Interest rate']]],
   ['Money of the state', [
     ['bilancio.entrate_pil', 'Revenue'], ['bilancio.uscite_pil', 'Spending'], ['bilancio.saldo_pil', 'Surplus (+) or deficit (-)'], ['debito.pil', 'Public debt'], ['debito.interessi_entrate', 'Share of revenue spent on interest'],
     ['debito.premio', 'Extra interest lenders ask (risk premium)'], ['bilancio.cassa', 'Cash in the treasury'], ['bilancio.mesi', 'Months of spending the cash covers'], ['moneta.riserve', 'Foreign reserves'], ['moneta.mesi_import', 'Months of imports the reserves cover']]],
@@ -238,6 +238,14 @@ const SHEET = [
     ['potere.golpe', 'Chance someone tries a coup within a year'], ['potere.piazza', 'People in the streets against the government'], ['potere.paura', 'People afraid to speak'], ['potere.rischio', 'Chance of a fall outside the rules, a year']]],
 ]
 const SHEETIDS = SHEET.flatMap(g => g[1].map(x => x[0]))
+// Where the money belongs to somebody else, or to a union, the country doesn't set its own interest rate. The sheet says whose it is.
+const RATE_OF = {}
+for (const [who, ids] of [
+  ['set by the US Federal Reserve: the country uses the US dollar', 'ECU SLV PAN MHL FSM PLW TLS PRI'], ['set by the Reserve Bank of Australia: the country uses its dollar', 'KIR NRU TUV'],
+  ['set by the European Central Bank: the country uses the euro', 'AUT BEL BGR CYP DEU ESP EST FIN FRA GRC HRV IRL ITA LTU LUX LVA MLT NLD PRT SVK SVN AND MCO SMR MNE XKX'],
+  ['set by the Swiss National Bank: the country uses the franc', 'LIE'], ['set by the Bank of Israel: the territory uses the shekel', 'PSE'],
+  ['set by the Central Bank of West African States, for eight countries', 'BEN BFA CIV GNB MLI NER SEN TGO'], ['set by the Bank of Central African States, for six countries', 'CMR CAF TCD COG GNQ GAB'],
+  ['set by the Eastern Caribbean Central Bank, for its whole union', 'ATG DMA GRD KNA LCA VCT']]) for (const x of ids.split(' ')) RATE_OF[x] = who
 
 // ---------------------------------------------------------------- countries and "did you mean"
 function lev(a, b) {
@@ -280,7 +288,8 @@ function sheet(E, C, p) {
   say(C.cur ? `Money is shown in ${C.cur.s ? C.cur.c + ' (' + C.cur.s + ')' : C.cur.c}. Amounts marked $ are US dollars.` : 'Money is shown in US dollars ($).')
   say('')
   say('HOW IT IS RUN: ' + govType(E, p))
-  const rules = E.tav('potere.regole', p).map(r => `${bi(r[0])}: ${bi(r[1])}`)
+  let rules = E.tav('potere.regole', p).map(r => `${bi(r[0])}: ${bi(r[1])}`)
+  if (govType(E, p) === 'Parliamentary monarchy') rules = ['head of state: the royal family, for life', 'who picks the head of government: parliament', ...rules.slice(2)] // found by V2 Agent on Tuvalu
   if (rules.length) say('  ' + rules.join('; '))
   const cab = E.tav('gabinetto', p)
   for (const r of cab.slice(0, 2)) say(`  ${bi(r[0])}: ${r[1]} (${bi(r[2])}, age ${r[3]})`)
@@ -296,8 +305,10 @@ function sheet(E, C, p) {
   if (partners.length) say('  Biggest trade partners: ' + partners.join(', '))
   const wars = E.tav('forze.guerre', p, 'mondo').filter(r => r[0] === p || r[1] === p)
   if (wars.length) for (const r of wars) say(`  At war ${r[0] === p ? 'with' : 'against'} ${C.nm(r[0] === p ? r[1] : r[0])} since ${r[3]}: ${bi(r[2])}, ${grp(r[6])} dead so far`)
-  else say('  At war with: nobody.')
+  else say('  At war with: no other country.')
   const reb = E.tav('forze.ribelli', p).slice(0, 2)
+  const dead = 12 * v[C.ix.get('forze.morti')] // the node counts a month; a thousand dead a year is where the Uppsala Conflict Data Program starts saying "war". Found by V2 Agent on Sudan
+  if (!wars.length && reb.length && dead >= 25) say(`  At home: ${dead >= 1000 ? 'a civil war' : 'an armed conflict'}, ${grp(dead)} dead in a year`)
   for (const r of reb) say(`  Rebels: ${cap(C.clean(bi(r[1])))} (${grp(r[3])} fighters, against ${bi(r[2])})`)
   const pacts = E.tav('patti', p).filter(r => String(r[6]).split(',').includes(id))
   const def = pacts.filter(r => r[2] === 'difesa').map(r => bi(r[1]))
@@ -309,14 +320,16 @@ function sheet(E, C, p) {
   if (on.length || blocs.length) say('  Under sanctions from: ' + [...blocs, ...on.slice(0, 6).map(nmx)].join(', ') + (on.length > 6 ? ` and ${on.length - 6} more countries` : ''))
   if (by.length) say('  Sanctioning: ' + by.slice(0, 6).map(nmx).join(', ') + (by.length > 6 ? ` and ${by.length - 6} more` : ''))
   for (const [g, rows] of SHEET) {
-    say(g.toUpperCase())
+    say(g.toUpperCase() + (g === 'People' && mon === 0 ? ', on 1 January 2027 (a census or a yearbook will be a year or two older)' : ''))
     for (const [nid, lab] of rows) {
       const i = C.ix.get(nid); if (i === undefined || !isFinite(v[i])) continue
       if (nid === 'forze.testate' && !(v[i] >= 1)) continue
       if (nid === 'moneta.tasso' && !isFinite(v[i])) continue
+      if (nid === 'potere.seggi' && !parl.length) continue // no seats to count where there is no parliament, or where the game doesn't know who sits in it
       let s = C.fmt(i, v[i], e)
       if (/^(bilancio\.(entrate|uscite|saldo)_pil|debito\.pil)$/.test(nid)) s += ' of GDP'
       if (nid === 'potere.manca') s = v[i] > 0 ? s : 'no election is due'
+      if (nid === 'moneta.tasso') s += RATE_OF[id] ? ` (${RATE_OF[id]})` : ' (set by its own central bank)'
       say('  ' + lab.padEnd(54) + s)
     }
   }

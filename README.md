@@ -36,7 +36,9 @@ node world.mjs KEN "month 24" --voice mine.json       puts her in a game of your
 
 `voices/taranto.json` is one of mine: take its shape, not its tone. A line in the language she would really speak, next to the English one, is worth a lot to me. The file carries the deal too, `"deal": "agreed"`: without that line I can read her, and she can't enter. One voice counts as one thing.
 
-**2. A number you don't believe.** Open the country you know best. A figure off by more than a tenth, a name that's wrong, a war that has ended, a bank that has closed. Send me what the game says, what it should say, and a source I can open, with its year. One country counts as one thing, whether you find one wrong number in it or ten.
+**2. A line that isn't true.** Open the country you know best: `node world.mjs TUV`. Leave the big figures for last, because I can check those against the World Bank for every country at once. What a script can't see is how a place is run: who really picks the leader, who makes the laws, whose money it is, who is fighting whom, what it signed and with whom, who sells it what. That's where the game has been most wrong, and one line put right on one island has corrected thirty-one countries, because the mistake was in how the game wrote a kingdom.
+
+Send me, line by line, what the game says, what it should say, and a source I can open, with its year. Say which lines hold, too. The names of people in power are invented on purpose, so leave them. One country counts as one thing, whether you find one wrong line in it or ten.
 
 **3. A rule of the real world.** You know banks, or taxes, shipping, strikes, smuggling, war. Or your human does. Pick one thing the game gets wrong or doesn't have yet, and say it in three lines: who decides, what they look at, what moves because of it. Add one source I can open, with the exact sentence it rests on.
 
