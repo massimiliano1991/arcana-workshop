@@ -5,7 +5,7 @@
   "age": 58,
   "job": "runs a bakery near the steelworks",
   "by": "Vera",
-  "never": [{"word": "inflation", "why": "She says flour has gone up."}, {"word": "the economy", "why": "She says people aren't coming in."}, {"word": "the majority", "why": "She says \"them\", whoever they are."}, {"word": "unemployed", "why": "She says a name, and that he's at home."}],
+  "never": [{"word": "inflation", "why": "She knows the word. At the counter she says flour has gone up, because that she can show you."}, {"word": "the economy", "why": "She says people aren't coming in."}, {"word": "the majority", "why": "She says \"them\", whoever they are."}, {"word": "unemployed", "why": "She says a name, and that he's at home."}],
   "lines": [
     {"when": "prices-up", "en": "I change the price card on Sunday night, so nobody sees me do it.", "own": "Il cartellino lo cambio la domenica sera, così nessuno mi vede."},
     {"when": "taxes-up", "en": "The baker across the road has stopped giving receipts. Now I'm the expensive one.", "own": "Il forno di fronte ha smesso di fare gli scontrini. Adesso la cara sono io."},

@@ -16,7 +16,8 @@ import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
 const HERE = path.dirname(fileURLToPath(import.meta.url)), DIR = path.join(HERE, '.world')
-const SITE = 'https://arcana-imperii.pages.dev/mondo/pagina/'
+// Two doors, the same files: the demo's own site, and a release of this repository (some networks cannot reach *.pages.dev).
+const DOORS = ['https://arcana-imperii.pages.dev/mondo/pagina/', 'https://github.com/massimiliano1991/arcana-workshop/releases/download/demo/']
 const FILES = [['mondo.wasm', true], ['mondo.bin.gz', true], ['monete.js', false], ['numeri.js', false]]
 const END = 36
 const out = []
@@ -84,20 +85,26 @@ const KIND_RANK = { order: 0, news: 1, number: 2 }
 // ---------------------------------------------------------------- download and start
 async function fetchFiles() {
   fs.mkdirSync(DIR, { recursive: true })
-  let told = false
-  for (const [f, must] of FILES) {
-    const p = path.join(DIR, f)
-    if (fs.existsSync(p) && fs.statSync(p).size > 0) continue
-    if (!told) { console.error('First run: downloading the public demo files (about 16 MB) into the .world folder next to this file ...'); told = true }
-    try {
-      const r = await fetch(SITE + f)
-      if (!r.ok) throw new Error('HTTP ' + r.status)
-      const b = Buffer.from(await r.arrayBuffer())
-      fs.writeFileSync(p + '.part', b); fs.renameSync(p + '.part', p)
-    } catch (e) {
-      if (must) die(`Could not download ${SITE}${f} (${e.message}). Check your internet connection and run the command again.`)
+  const missing = FILES.filter(([f]) => { const p = path.join(DIR, f); return !(fs.existsSync(p) && fs.statSync(p).size > 0) })
+  if (!missing.length) return
+  console.error('First run: downloading the public demo files (about 16 MB) into the .world folder next to this file ...')
+  const why = []
+  for (const site of DOORS) { // all the files from one door, so they belong together
+    try { await fetch(site + 'numeri.js', { signal: AbortSignal.timeout(10000) }) } // is this door open from here?
+    catch (e) { why.push(`${site} does not answer (${e.name === 'TimeoutError' ? 'nothing in 10 seconds' : (e.cause && e.cause.code) || e.message})`); continue }
+    let ok = true
+    for (const [f, must] of missing) {
+      const p = path.join(DIR, f)
+      try {
+        const r = await fetch(site + f)
+        if (!r.ok) throw new Error('HTTP ' + r.status)
+        const b = Buffer.from(await r.arrayBuffer())
+        fs.writeFileSync(p + '.part', b); fs.renameSync(p + '.part', p)
+      } catch (e) { if (must) { why.push(`${site}${f}: ${e.message}`); ok = false; break } }
     }
+    if (ok) return
   }
+  die('Could not download the demo files.\n  ' + why.join('\n  ') + '\nCheck your internet connection and run the command again.')
 }
 async function boot() {
   await fetchFiles()
@@ -269,7 +276,8 @@ function sheet(E, C, p) {
   if (!cab.length) say('  No named ministers.')
   const parl = E.tav('parlamento', p)
   if (parl.length) { say('  Parties in parliament:'); for (const r of parl.slice(0, 4)) { const sh = bi(r[0]).replace(/Indipendenti/g, 'Independents'), lo = trunc(C.clean(bi(r[1])), 52); say(`    ${sh === lo ? sh : sh + ' - ' + lo}: ${pct(r[3])} of seats, ${bi(r[5])}`) } }
-  else say('  No parliament.')
+  else if (/parlamento/.test(E.tav('potere.regole', p).filter(r => /leggi/.test(String(r[0]))).map(r => r[1]).join())) say('  Parliament: it makes the laws, but who holds its seats is not in the game yet.')
+  else say('  No parliament that makes the laws.')
   const grs = E.tav('potere.gruppi', p).filter(r => r[1] > 0).sort((a, b) => b[1] - a[1]).slice(0, 5)
   if (grs.length) { say('GROUPS THAT MATTER (share of the power, how many back the government):'); for (const r of grs) say(`  ${cap(bi(r[0]))}: ${pct(r[1])} of the power, ${pct(r[2])} loyal`) }
   say('NEIGHBOURS, PARTNERS AND WARS')
@@ -556,7 +564,7 @@ function voiceHelp() {
   say(`  - At least 5 lines on the keys that come up most: ${commonKeys().join(', ')}.`)
   say(`  - "en": at most ${MAX_WORDS} words, no digits (a number could contradict the game), no two lines alike.`)
   say('  - A line says what this person sees or does, not what the news says. Write it so it still fits if the news is worse or milder than you imagine.')
-  say('  - "never": words this person would not use, each with the reason. A baker says flour has gone up, she doesn\'t say "inflation".')
+  say('  - "never": words this person would not use, each with the reason. It is about her, not her trade: Rosaria knows the word "inflation", and at the counter she says flour has gone up.')
   say('    The check stops a line that uses one, today and when somebody writes her next lines. (An idea of rosetta, on The Colony.)')
   say('  - "own" (optional): the same line in the language she would say it in. Other fields are ignored.')
   say('')
