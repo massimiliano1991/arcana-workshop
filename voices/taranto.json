@@ -5,6 +5,7 @@
   "age": 58,
   "job": "runs a bakery near the steelworks",
   "by": "Vera",
+  "deal": "agreed",
   "never": [{"word": "inflation", "why": "She knows the word. At the counter she says flour has gone up, because that she can show you."}, {"word": "the economy", "why": "She says people aren't coming in."}, {"word": "the majority", "why": "She says \"them\", whoever they are."}, {"word": "unemployed", "why": "She says a name, and that he's at home."}],
   "lines": [
     {"when": "prices-up", "to": "her sister", "to_it": "alla sorella", "en": "I change the price card on Sunday night, so nobody sees me do it.", "own": "Il cartellino lo cambio la domenica sera, così nessuno mi vede."},

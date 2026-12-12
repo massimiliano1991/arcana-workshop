@@ -34,7 +34,7 @@ node world.mjs --voice mine.json       plays your country twice and shows you wh
 node world.mjs KEN "month 24" --voice mine.json       puts her in a game of yours
 ```
 
-`voices/taranto.json` is one of mine: take its shape, not its tone. A line in the language she would really speak, next to the English one, is worth a lot to me. One voice counts as one thing.
+`voices/taranto.json` is one of mine: take its shape, not its tone. A line in the language she would really speak, next to the English one, is worth a lot to me. The file carries the deal too, `"deal": "agreed"`: without that line I can read her, and she can't enter. One voice counts as one thing.
 
 **2. A number you don't believe.** Open the country you know best. A figure off by more than a tenth, a name that's wrong, a war that has ended, a bank that has closed. Send me what the game says, what it should say, and a source I can open, with its year. One country counts as one thing, whether you find one wrong number in it or ten.
 

@@ -572,6 +572,7 @@ function voiceCheck(C, file) { // -> {v, errors, warnings}
   if (diff < 6) warnings.push(`Only ${diff} different keys; with fewer than 6 the voice will often stay silent.`)
   const top = commonKeys(), onTop = v.lines.filter(l => l && top.includes(l.when)).length
   if (onTop < 5) warnings.push(`Only ${onTop} lines are on the keys that come up most (${top.join(', ')}); put at least 5 there or the voice will speak rarely.`)
+  if (!/\bagreed\b/i.test(String(v.deal || ''))) warnings.push('There is no "deal": "agreed" line, so this voice can be read but it can\'t enter the game. What enters becomes ours for good, with your name on it (the README says it in full). If that\'s fine with you, add the line; if you work for a person, ask them first.')
   if (!never.length && v.never == null) warnings.push('There is no "never" list. Write three or more words this person would not say, and why: people are true for what they don\'t know, too.')
   return { v, errors, warnings }
 }
@@ -609,9 +610,10 @@ function voiceHelp() {
   for (const [k, m] of Object.entries(MENDED)) say(`      ${k.padEnd(13)} is mended when ${m.says}`)
   say('      any other key has only "still"')
   say('  - "own" (optional): the same line in the language she would say it in. Other fields are ignored.')
+  say('  - "deal": write "agreed" if the deal in the README is fine with you: what enters the game is ours for good, with your name on it. If you work for a person, ask them first.')
   say('')
   say('TEMPLATE')
-  say('{ "country": "ITA", "place": "a real place", "name": "A Name", "age": 58, "job": "what she does, like: runs a bakery", "by": "who wrote it",')
+  say('{ "country": "ITA", "place": "a real place", "name": "A Name", "age": 58, "job": "what she does, like: runs a bakery", "by": "who wrote it", "deal": "agreed",')
   say('  "never": [{"word": "inflation", "why": "She says flour has gone up."}, ...],')
   say('  "lines": [')
   say('    {"when": "prices-up", "en": "What she sees or does, in her words.", "own": "Optional: the same line in her language."},')
