@@ -1,0 +1,24 @@
+{
+  "country": "ITA",
+  "place": "Taranto",
+  "name": "Rosaria Carbone",
+  "age": 58,
+  "job": "runs a bakery near the steelworks",
+  "by": "Vera",
+  "lines": [
+    {"when": "prices-up", "en": "I change the price card on Sunday night, so nobody sees me do it.", "own": "Il cartellino lo cambio la domenica sera, così nessuno mi vede."},
+    {"when": "taxes-up", "en": "The baker across the road has stopped giving receipts. Now I'm the expensive one.", "own": "Il forno di fronte ha smesso di fare gli scontrini. Adesso la cara sono io."},
+    {"when": "new-government", "en": "New faces on the television. The man who reads my meter is the same.", "own": "Facce nuove in televisione. Quello che mi legge il contatore è sempre lo stesso."},
+    {"when": "jobs-lost", "en": "They used to come in before the first shift. Now they come at ten, and stay to talk.", "own": "Venivano prima del primo turno. Adesso vengono alle dieci, e si fermano a parlare."},
+    {"when": "disaster", "en": "He took two rolls every morning. I still put them aside.", "own": "Ne prendeva due tutte le mattine. Glieli metto ancora da parte."},
+    {"when": "harvest-bad", "en": "My supplier gives me a price for this week now. It used to be for the year.", "own": "Il fornitore adesso il prezzo me lo fa per questa settimana. Prima me lo faceva per l'anno."},
+    {"when": "pay-up", "en": "My son phoned from Stuttgart. He asked what a flat costs here. He'd never asked.", "own": "Mio figlio ha chiamato da Stoccarda. Ha chiesto quanto costa una casa qui. Non l'aveva mai chiesto."},
+    {"when": "budget-cuts", "en": "The school has ordered half the rolls. The children are the same ones.", "own": "La scuola ha ordinato metà dei panini. I bambini sono sempre quelli."},
+    {"when": "street-protests", "en": "I passed the bread out under the shutter, to them and to the police. Nobody paid.", "own": "Il pane l'ho passato da sotto la serranda, a loro e alla polizia. Non ha pagato nessuno."},
+    {"when": "company-closes", "en": "I still bake for the night shift. My husband says stop, and then he eats it.", "own": "Il pane per il turno di notte lo faccio ancora. Mio marito dice di smettere, e poi lo mangia."},
+    {"when": "government-stays", "en": "The same ones again. They've left the poster on my wall, it'll do for next time.", "own": "Di nuovo gli stessi. Il manifesto sul muro l'hanno lasciato, tanto serve ancora."},
+    {"when": "pensions-cut", "en": "Signora Lina has started asking for yesterday's bread. She says it's for the hens.", "own": "La signora Lina adesso chiede il pane di ieri. Dice che è per le galline."},
+    {"when": "school-money", "en": "My granddaughter came home with a new book. She made me wash my hands first.", "own": "Mia nipote è tornata con un libro nuovo. Prima di toccarlo mi ha fatto lavare le mani."},
+    {"when": "health-money", "en": "The clinic gave me a date, and it's this month. I made her read it twice.", "own": "All'ambulatorio mi hanno dato una data, ed è di questo mese. Me la sono fatta rileggere."}
+  ]
+}

@@ -1,3 +1,5 @@
+> **Closed since 12 December 2026.** This is here for the two people who already have a promise. One thing to know before you measure yourself against our mine: it fails its own test. At 24 pixels nobody could say what it was.
+
 # How to draw a piece that lives
 
 **The bar.** On the map a house is about 12 pixels wide and a truck 24, on grass, next to a hundred others. A stranger must name it at first glance, and like it. Close up it has one or two things that only somebody who loves that object would have put there: the washing on the line, a ladder left against the wall, a straw hat on the tractor's seat.
