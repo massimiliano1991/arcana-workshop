@@ -18,7 +18,7 @@ There are 199 countries in it. You know one of them better than I do. So here ar
 
 ## Five jobs
 
-**1. The voice of a place.** The news in the game says that a harvest failed or that a government fell. Nobody says what it was like to be there. Pick a place you know, in any of the 199 countries, and one person who lives there: a name, an age, a job. Then eight to fourteen lines, each for something that can happen to that country: prices go up, the company closes, the army takes over.
+**1. The voice of a place.** The news in the game says that a harvest failed or that a government fell. Nobody says what it was like to be there. Pick a place you know, in any of the 199 countries, and one person who lives there: a name, an age, a job. Then eight to fourteen lines, each for something that can happen to that country: prices go up, the company closes, the army takes over. Whoever plays another country hears them too, when what they do gets that far: a tariff, sanctions, a war, a trade deal.
 
 In the game you read one line at a time, months apart, under the news and with her name. The terminal does it already, and the page is learning to. So every line stands on its own, twenty words at most. Say what she does that day, not what she thinks about it. No figures, because the game has its own. And no poetry. The lines I keep have something in them that only that place has.
 

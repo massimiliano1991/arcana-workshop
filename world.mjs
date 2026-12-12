@@ -492,22 +492,26 @@ function monthKeys(F, H, t, ord) { // every key that speaks in month t, orders f
   }
   return hit.sort((a, b) => KIND_RANK[a.kind] - KIND_RANK[b.kind])
 }
-function voiceStart(v) { return { v, used: new Set(), spoke: [], H: [], pending: [], open: [] } }
+// A voice can also be heard from another country. Then she speaks only of what passes between the two: the tariff you put on her country,
+// the sanctions, the war, the peace, the trade deal, the help. What happens to her for other reasons, whoever plays elsewhere doesn't hear.
+function voiceStart(v, far) { return { v, far: far || null, used: new Set(), spoke: [], H: [], pending: [], open: [] } }
 function voiceSpeak(S, F, t) { // -> {key, why, line} or null. Never the same line twice; if a key has none left, the next key may speak.
+  if (S.far) S.pending = [] // the orders are for another country
   for (const o of S.open) o.since.push(...S.pending)
   const due = S.open.findIndex(o => t - o.t >= RETURN_MONTHS)
   if (due >= 0) { // what she said six months ago comes before anything new
     const o = S.open.splice(due, 1)[0], m = MENDED[o.line.when], is = m && m.f(S.H[o.t], S.H[t], o.since) ? 'mended' : 'still'
     if (o.line.later[is]) { const r = { key: o.line.when, why: [`In ${date(o.t)} ${S.v.name} said: "${o.line.en}"`], line: { to: o.line.to, ...o.line.later[is] }, t }; S.spoke.push(r); return r }
   }
-  const hit = monthKeys(F, S.H, t, S.pending)
+  if (S.far) F = F.filter(x => x.from === S.far || x.to === S.far)
+  const hit = monthKeys(F, S.H, t, S.pending).filter(h => !S.far || h.kind === 'news')
   for (const h of hit) {
     const i = S.v.lines.findIndex((l, k) => l.when === h.key && !S.used.has(k))
     if (i >= 0) { if (S.v.lines[i].later) S.open.push({ t, line: S.v.lines[i], since: [] }); S.used.add(i); const r = { key: h.key, why: h.why, line: S.v.lines[i], t }; S.spoke.push(r); return r }
   }
   return null
 }
-const voiceText = (S, line) => `${whoIs(S.v)}${line.to ? ', to ' + line.to : ''}: "${line.en}"`
+const voiceText = (S, line) => `${whoIs(S.v)}${S.home ? ', ' + S.home : ''}${line.to ? ', to ' + line.to : ''}: "${line.en}"`
 
 function voiceCheck(C, file) { // -> {v, errors, warnings}
   const errors = [], warnings = []
@@ -588,6 +592,8 @@ function voiceHelp() {
   }
   say(`In a typical country at least one news or number key speaks in ${MEDIAN_MONTHS} of the 36 months (median over the 199 countries).`)
   say('If two keys speak in one month: your orders first, then the news, then the numbers. One line a month at most.')
+  say('Whoever plays ANOTHER country hears her too, but only of what passes between the two: a tariff, sanctions, a war, a peace, a trade deal, help.')
+  say('Hear her from abroad:                  node world.mjs USA "month 3; do tariff country=CHN percent=40; month 12" --voice FILE.json   (for somebody in China)')
   say('')
   say('RULES OF A GOOD FILE')
   say(`  - ${MIN_LINES} to ${MAX_LINES} lines, at least 6 different keys, at most ${MAX_PER_KEY} lines on one key.`)
@@ -682,8 +688,9 @@ async function play(E, C, p, script, opts) {
   const id = C.P[p].id; C.setCountry(p)
   const steps = parseScript(script), norm = []
   const v0 = E.val(p), e0 = C.eOf(v0), lv = buildLevers(E, C), byCode = new Map(lv.map(l => [l.code, l]))
-  const VS = opts.voice ? voiceStart(opts.voice) : null, base = out.length
-  if (VS) { VS.H[0] = nums(C, v0); VS.show = [] }
+  const hers = opts.voice ? C.pi.get(String(opts.voice.country).toUpperCase()) : p // the country she lives in, yours or another
+  const VS = opts.voice ? voiceStart(opts.voice, hers === p ? null : id) : null, base = out.length
+  if (VS) { VS.H[0] = nums(C, hers === p ? v0 : E.val(hers)); VS.show = []; if (hers !== p) VS.home = C.nm(hers) }
   if (!opts.alone) E.gesto(p, 'prendi')
   say(`GAME: ${C.nm(p)} (${id}), starting ${date(E.mese())}. Orders: ${script}`)
   let fell = 0, ended = false, played = false
@@ -704,8 +711,8 @@ async function play(E, C, p, script, opts) {
     say(`${date(m + 1)}${lines.length ? '' : ': quiet month'}`.replace(/^(.*): quiet month$/, '$1: nothing notable'))
     for (const l of lines) say(l)
     if (VS) {
-      VS.H[m + 1] = nums(C, E.val(p))
-      const r = voiceSpeak(VS, monthFacts(E, C, p, m), m + 1); VS.pending = []
+      VS.H[m + 1] = nums(C, E.val(hers))
+      const r = voiceSpeak(VS, monthFacts(E, C, hers, m), m + 1); VS.pending = []
       if (r) {
         const shown = lines.join('\n'), because = r.why.slice(0, 2).filter(w => !shown.includes(w))
         if (because.length) say('  because: ' + because.join(' '))
@@ -850,7 +857,7 @@ async function main() {
   if (argv[1] === 'orders') { orders(E, C, p, argv.slice(2).join(' ')); return flush() }
   if (argv.length === 1) { sheet(E, C, p); return flush() }
   if (argv.length > 2 && argv[1] !== 'orders') die('Put all orders in ONE quoted text, separated by ";". Example: node world.mjs ' + C.P[p].id + ' "month 3; set tax-vat 25; month 6"')
-  if (voice && C.P[p].id !== String(voice.country).toUpperCase()) die(`This voice lives in ${String(voice.country).toUpperCase()}, but you are playing ${C.P[p].id}. Play ${String(voice.country).toUpperCase()}, or use a voice of ${C.P[p].id}.`)
+  if (voice && C.P[p].id !== String(voice.country).toUpperCase()) say(`${voice.name} lives in ${C.names[String(voice.country).toUpperCase()]}. You will hear ${voice.name.split(' ')[0]} when something you do, or something done to you, passes between the two countries.`)
   await play(E, C, p, argv[1], { why: why_, voice, voiceFile: voiceArg })
   flush()
 }
