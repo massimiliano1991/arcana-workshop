@@ -13,12 +13,12 @@ This is Mongolia as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Mongolian People's Party (MPP) 54%; in government with it: HUN Party (HUN) 5.6%, National Coalition 3.2%; in opposition: Democratic Party (DP) 33%, Civil Will–Green Party 3.2%, others less than 1%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $17.9 billion a year. Goods: coal; copper ore; gold; iron ore; crude oil. Services: transport; tourism.
-9. It buys abroad about $16.8 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; electronics; metal products. Services: tourism; business services.
+8. It sells abroad about $18.0 billion a year. Goods: coal; copper ore; gold; iron ore; crude oil. Services: transport; tourism.
+9. It buys abroad about $17.0 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; electronics; metal products. Services: tourism; business services.
 10. It trades most with China, Japan, the United States, South Korea and Singapore.
 11. The companies everybody there would name: Erdenes Tavan Tolgoi (coal, owned by the state); Oyu Tolgoi (copper, owned from the United Kingdom); Golomt Bank (banking); Khan Bank (banking); MCS Group (a bit of everything); Mongolian Mining Corporation (coal); Mobicom (phones and internet); Mongolian Railway (railways, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Mongolia as a game we're building believes it will be on 1 January 2027,
 
 12. 3.59 million people live there, 71% of them in cities. A woman has 2.5 children on average.
 13. People live to 73 on average. Out of 1,000 babies, 9 die before their first birthday. There is one doctor for every 240 people, and 43% have safe water at home.
-14. Somebody with a job in a company earns about 28.4 million MNT a year ($7,905) on average. 5.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 8.8% a year. The money is the Mongolian tugrik, 3,600 for one US dollar. Its central bank keeps the interest rate at 12.5%.
+14. Somebody with a job in a company earns about 28.7 million MNT a year ($7,987) on average. 5.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 13.3% a year. The money is the Mongolian tugrik, 3,600 for one US dollar. Its central bank keeps the interest rate at 12.5%.
 
 ### The state
 
-16. The country makes $26.2 billion a year, $7,140 for each person. The state takes in 38% of that and spends 35%. Its debt is 45% of it.
+16. The country makes $26.4 billion a year, $7,139 for each person. The state takes in 38% of that and spends 35%. Its debt is 45% of it.
 
 ### The world around it
 

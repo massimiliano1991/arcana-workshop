@@ -17,8 +17,8 @@ This is Angola as a game we're building believes it will be on 1 January 2027, t
 
 ### What it lives on
 
-8. It sells abroad about $35.3 billion a year. Goods: crude oil; natural gas; diamonds.
-9. It buys abroad about $25.2 billion a year. Goods: machinery; fuels; chemicals and plastics; metal products; processed food. Services: transport; business services.
+8. It sells abroad about $34.3 billion a year. Goods: crude oil; natural gas; diamonds.
+9. It buys abroad about $24.3 billion a year. Goods: machinery; fuels; chemicals and plastics; metal products; processed food. Services: transport; business services.
 10. It trades most with China, India, the United States, France and the United Kingdom.
 11. The companies everybody there would name: Sonangol (oil, owned by the state); TotalEnergies Angola (oil, owned from France); Chevron Angola (oil, owned from the United States); Endiama (diamonds, owned by the state); Unitel (phones and internet); TAAG Angola Airlines (airline, owned by the state); Banco de Poupança e Crédito (banking, owned by the state); Azule Energy (oil, owned from the United Kingdom). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Angola as a game we're building believes it will be on 1 January 2027, t
 
 12. 41.1 million people live there, 72% of them in cities. A woman has 4.7 children on average.
 13. People live to 66 on average. Out of 1,000 babies, 30 die before their first birthday. There is one doctor for every 4,100 people, and 31% have safe water at home.
-14. Somebody with a job in a company earns about 4.20 million AOA a year ($4,605) on average. 14% of the people who want a job don't have one. About 39% of the people live on less than $3 a day.
-15. Prices rise 20.5% a year. The money is the Angolan kwanza, 913 for one US dollar. Its central bank keeps the interest rate at 14%.
+14. Somebody with a job in a company earns about 4.09 million AOA a year ($4,484) on average. 14% of the people who want a job don't have one. About 39% of the people live on less than $3 a day.
+15. Prices rise 8.2% a year. The money is the Angolan kwanza, 913 for one US dollar. Its central bank keeps the interest rate at 14%.
 
 ### The state
 
-16. The country makes $128 billion a year, $2,988 for each person. The state takes in 16% of that and spends 20%. Its debt is 55% of it.
+16. The country makes $125 billion a year, $2,983 for each person. The state takes in 16% of that and spends 20%. Its debt is 54% of it.
 
 ### The world around it
 

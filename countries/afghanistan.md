@@ -13,7 +13,7 @@ This is Afghanistan as a game we're building believes it will be on 1 January 20
 ### Who has power
 
 6. No parliament is sitting, as far as we know.
-7. The groups a leader can't ignore, the strongest first: the military, the clergy, business owners, country people and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the clergy, the military, business owners, country people and other states. That is our guess. Who is missing?
 
 ### What it lives on
 

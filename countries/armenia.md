@@ -13,11 +13,11 @@ This is Armenia as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Civil Contract (CC) 61%; in opposition: Strong Armenia 28%, Armenia Alliance 11%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $9.25 billion a year. Services: tourism; IT and software. Goods: furniture and household goods; drinks and tobacco; copper ore; clothes and shoes; electronics.
+8. It sells abroad about $9.27 billion a year. Services: tourism; IT and software. Goods: furniture and household goods; drinks and tobacco; copper ore; clothes and shoes; electronics.
 9. It buys abroad about $11.9 billion a year. Goods: gold; machinery; cars and trucks; chemicals and plastics; processed food. Services: tourism; transport.
 10. It trades most with Russia, China, the United States, the United Arab Emirates and India.
 11. The companies everybody there would name: Zangezur Copper-Molybdenum Combine (copper); Ameriabank (banking); Ucom (phones and internet); Yerevan Brandy Company (brandy, owned from France); Grand Candy (sweets); Armenian Nuclear Power Plant (nuclear power, owned by the state); Team Telecom Armenia (phones and internet); Electric Networks of Armenia (electricity). **Which one is missing, and which one shouldn't be here?**
@@ -26,12 +26,12 @@ This is Armenia as a game we're building believes it will be on 1 January 2027, 
 
 12. 2.91 million people live there, 66% of them in cities. A woman has 1.7 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 300 people, and 82% have safe water at home.
-14. Somebody with a job in a company earns about 3.79 million AMD a year ($10,540) on average. 13% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.5% a year. The money is the Armenian dram, 360 for one US dollar. Its central bank keeps the interest rate at 7%.
+14. Somebody with a job in a company earns about 3.80 million AMD a year ($10,568) on average. 13% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 4.6% a year. The money is the Armenian dram, 360 for one US dollar. Its central bank keeps the interest rate at 7%.
 
 ### The state
 
-16. The country makes $29.7 billion a year, $10,149 for each person. The state takes in 25% of that and spends 27%. Its debt is 47% of it.
+16. The country makes $29.8 billion a year, $10,150 for each person. The state takes in 25% of that and spends 27%. Its debt is 48% of it.
 
 ### The world around it
 

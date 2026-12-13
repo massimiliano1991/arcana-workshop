@@ -13,12 +13,12 @@ This is Algeria as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. In the government: National Liberation Front (FLN) 22%, Democratic National Rally (RND) 18%, Future Front (El Moustakbal) 14%, El Bina 9.8%; in opposition: Movement of Society for Peace (MSP) 11%, Front of Socialist Forces (FFS) 2.9%, others 22%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, city workers, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, city workers, business owners and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $50.3 billion a year. Goods: natural gas; crude oil; fuels; fertilisers. Services: transport.
-9. It buys abroad about $75.4 billion a year. Goods: machinery; chemicals and plastics; processed food; cars and trucks; cereals. Services: business services; transport.
+8. It sells abroad about $51.2 billion a year. Goods: natural gas; crude oil; fuels; fertilisers. Services: transport.
+9. It buys abroad about $76.9 billion a year. Goods: machinery; chemicals and plastics; processed food; cars and trucks; cereals. Services: business services; transport.
 10. It trades most with China, Italy, France, Spain and Turkey.
 11. The companies everybody there would name: Sonatrach (oil and gas, owned by the state); Sonelgaz (electricity, owned by the state); Naftal (fuel, owned by the state); Cevital (food); Djezzy (phones and internet, owned by the state); Algérie Télécom (phones and internet, owned by the state); Air Algérie (airline, owned by the state); Condor Electronics (electronics). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Algeria as a game we're building believes it will be on 1 January 2027, 
 
 12. 48.5 million people live there, 76% of them in cities. A woman has 2.6 children on average.
 13. People live to 77 on average. Out of 1,000 babies, 17 die before their first birthday. There is one doctor for every 600 people, and 69% have safe water at home.
-14. Somebody with a job in a company earns about 1.12 million DZD a year ($8,445) on average. 12% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1.5% a year. The money is the Algerian dinar, 133 for one US dollar. Its central bank keeps the interest rate at 2.5%.
+14. Somebody with a job in a company earns about 1.14 million DZD a year ($8,590) on average. 12% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 8.7% a year. The money is the Algerian dinar, 133 for one US dollar. Its central bank keeps the interest rate at 2.5%.
 
 ### The state
 
-16. The country makes $291 billion a year, $5,995 for each person. The state takes in 28% of that and spends 37%. Its debt is 54% of it.
+16. The country makes $295 billion a year, $5,996 for each person. The state takes in 28% of that and spends 38%. Its debt is 54% of it.
 
 ### The world around it
 

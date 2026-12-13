@@ -17,8 +17,8 @@ This is Panama as a game we're building believes it will be on 1 January 2027, t
 
 ### What it lives on
 
-8. It sells abroad about $34.9 billion a year. Services: transport; tourism. Goods: processed food; chemicals and plastics; fuels; metal products; ships and trains.
-9. It buys abroad about $30.7 billion a year. Goods: crude oil; fuels; medicines and vaccines; chemicals and plastics; processed food. Services: transport; business services.
+8. It sells abroad about $35.0 billion a year. Services: transport; tourism. Goods: processed food; chemicals and plastics; fuels; metal products; ships and trains.
+9. It buys abroad about $30.8 billion a year. Goods: crude oil; fuels; medicines and vaccines; chemicals and plastics; processed food. Services: transport; business services.
 10. It trades most with the United States, China, Ecuador, Colombia and Costa Rica.
 11. The companies everybody there would name: Canal de Panamá (the canal, owned by the state); Copa Airlines (airline); Banco General (banking); Cervecería Nacional (beer, owned from Belgium); Cable & Wireless Panamá (phones and internet, owned from the United States); Cobre Panamá (copper, owned from Canada); Super 99 (shops); AES Panamá (electricity). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Panama as a game we're building believes it will be on 1 January 2027, t
 
 12. 4.67 million people live there, 66% of them in cities. A woman has 2.0 children on average.
 13. People live to 80 on average. Out of 1,000 babies, 11 die before their first birthday. There is one doctor for every 620 people, and 84% have safe water at home.
-14. Somebody with a job in a company earns about $18,400 a year on average. 8.4% of the people who want a job don't have one. About 3.1% of the people live on less than $3 a day.
-15. Prices fall 0.1% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
+14. Somebody with a job in a company earns about $18,492 a year on average. 8.4% of the people who want a job don't have one. About 3.1% of the people live on less than $3 a day.
+15. Prices rise 1.8% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 
-16. The country makes $91.0 billion a year, $19,522 for each person. The state takes in 19% of that and spends 22%. Its debt is 57% of it.
+16. The country makes $91.4 billion a year, $19,524 for each person. The state takes in 19% of that and spends 22%. Its debt is 57% of it.
 
 ### The world around it
 

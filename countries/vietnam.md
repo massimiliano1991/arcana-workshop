@@ -13,12 +13,12 @@ This is Vietnam as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Communist Party of Vietnam (CPV) 100%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, country people and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, country people and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $477 billion a year. Goods: electronics; clothes and shoes; furniture and household goods; motors, cables and solar panels; chemicals and plastics. Services: tourism.
-9. It buys abroad about $456 billion a year. Goods: semiconductors; electronics; chemicals and plastics; machinery; yarn and fabric. Services: business services; tourism.
+8. It sells abroad about $478 billion a year. Goods: electronics; clothes and shoes; furniture and household goods; motors, cables and solar panels; chemicals and plastics. Services: tourism.
+9. It buys abroad about $457 billion a year. Goods: semiconductors; electronics; chemicals and plastics; machinery; yarn and fabric. Services: business services; tourism.
 10. It trades most with China, the United States, South Korea, Singapore and Japan.
 11. The companies everybody there would name: Samsung Electronics Vietnam (phones, owned from South Korea); Viettel (phones and internet, owned by the state); PetroVietnam (oil and gas, owned by the state); EVN (electricity, owned by the state); Vingroup (property and cars); Vinamilk (milk); Hoa Phat Group (steel); Vietcombank (banking, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Vietnam as a game we're building believes it will be on 1 January 2027, 
 
 12. 103 million people live there, 39% of them in cities. A woman has 1.8 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 11 die before their first birthday. There is one doctor for every 900 people, and 59% have safe water at home.
-14. Somebody with a job in a company earns about 151 million VND a year ($5,802) on average. 1.5% of the people who want a job don't have one. About 1.6% of the people live on less than $3 a day.
-15. Prices rise 3.4% a year. The money is the Vietnamese dong, 26,000 for one US dollar. Its central bank keeps the interest rate at 6.5%.
+14. Somebody with a job in a company earns about 151 million VND a year ($5,819) on average. 1.5% of the people who want a job don't have one. About 1.6% of the people live on less than $3 a day.
+15. Prices rise 4.6% a year. The money is the Vietnamese dong, 26,000 for one US dollar. Its central bank keeps the interest rate at 6.5%.
 
 ### The state
 
-16. The country makes $541 billion a year, $5,246 for each person. The state takes in 22% of that and spends 22%. Its debt is 29% of it.
+16. The country makes $542 billion a year, $5,246 for each person. The state takes in 23% of that and spends 22%. Its debt is 29% of it.
 
 ### The world around it
 

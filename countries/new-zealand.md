@@ -13,7 +13,7 @@ This is New Zealand as a game we're building believes it will be on 1 January 20
 ### Who has power
 
 6. Seats in parliament. Leading the government: New Zealand National Party (National) 31%; in government with it: ACT New Zealand (ACT) 10%, New Zealand First (NZ First) 9.2%; in opposition: New Zealand Labour Party (Labour) 28%, Green Party of Aotearoa New Zealand 13%, Opportunity Party 5.4%, Te Pati Maori (Maori) 3.8%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -31,7 +31,7 @@ This is New Zealand as a game we're building believes it will be on 1 January 20
 
 ### The state
 
-16. The country makes $266 billion a year, $49,889 for each person. The state takes in 38% of that and spends 41%. Its debt is 56% of it.
+16. The country makes $266 billion a year, $49,890 for each person. The state takes in 38% of that and spends 41%. Its debt is 56% of it.
 
 ### The world around it
 

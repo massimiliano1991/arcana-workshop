@@ -13,7 +13,7 @@ This is Bulgaria as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Progressive Bulgaria (PB) 55%; in opposition: GERB–SDS (GERB-SDS) 16%, Democratic Bulgaria (DB) 8.8%, Movement for Rights and Freedoms (DPS) 8.8%, We Continue the Change (PP) 6.7%, Revival 5%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Bulgaria as a game we're building believes it will be on 1 January 2027,
 
 12. 6.63 million people live there, 74% of them in cities. A woman has 1.7 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 230 people, and 96% have safe water at home.
-14. Somebody with a job in a company earns about 18,700 EUR a year ($21,192) on average. 3.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 4.6% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 18,700 EUR a year ($21,186) on average. 3.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 4.5% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $132 billion a year, $19,807 for each person. The state takes in 37% of that and spends 39%. Its debt is 31% of it.
+16. The country makes $132 billion a year, $19,806 for each person. The state takes in 37% of that and spends 39%. Its debt is 31% of it.
 
 ### The world around it
 

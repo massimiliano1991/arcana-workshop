@@ -18,7 +18,7 @@ This is Saint Vincent and the Grenadines as a game we're building believes it wi
 ### What it lives on
 
 8. It sells abroad about $429 million a year. Services: tourism; transport. Goods: processed food.
-9. It buys abroad about $679 million a year. Goods: processed food; machinery; chemicals and plastics; fuels; metal products. Services: transport; business services.
+9. It buys abroad about $680 million a year. Goods: processed food; machinery; chemicals and plastics; fuels; metal products. Services: transport; business services.
 10. It trades most with the United States, the United Kingdom, Argentina, China and Barbados.
 11. The companies everybody there would name: VINLEC (electricity, owned by the state); Flow Saint Vincent (phones and internet); Digicel Saint Vincent (phones and internet); National Commercial Bank SVG (banking); Bank of Saint Vincent and the Grenadines (banking); Massy Stores Saint Vincent (shops); Mustique Company (private island); CWSA Saint Vincent (water). **Which one is missing, and which one shouldn't be here?**
 
@@ -37,7 +37,7 @@ This is Saint Vincent and the Grenadines as a game we're building believes it wi
 
 17. It has no soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Defence: Caribbean security (RSS); trade: CARICOM; other clubs: CELAC, OAS, Commonwealth.
+19. The pacts it is in. Defence: Caribbean security (RSS); trade: CARICOM; other clubs: CELAC, ALBA, OECS, OAS, Commonwealth.
 20. Nobody has sanctions on it.
 
 ---

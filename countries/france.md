@@ -13,12 +13,12 @@ This is France as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: Ensemble pour la République (Renaissance) (EPR) 16%; in government with it: Democratic Movement (MoDem) 6.2%, Horizons (HOR) 5.9%; in opposition: National Rally (RN) 21%, La France Insoumise (LFI) 12%, Socialist Party (PS) 12%, The Republicans (Droite Républicaine) (LR) 8.5%, The Ecologists (LÉ) 6.6%, Liberties, Independents, Overseas and Territories (LIOT) 3.8%, Democratic and Republican Left (GDR) 2.9% and smaller ones.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $1.04 trillion a year. Goods: chemicals and plastics; aircraft, satellites and rockets; cars and trucks; machinery; processed food. Services: business services; tourism.
-9. It buys abroad about $1.12 trillion a year. Goods: cars and trucks; chemicals and plastics; machinery; processed food; electronics. Services: business services; tourism.
+9. It buys abroad about $1.13 trillion a year. Goods: cars and trucks; chemicals and plastics; machinery; processed food; electronics. Services: business services; tourism.
 10. It trades most with Germany, the United States, Spain, the United Kingdom and Italy.
 11. The companies everybody there would name: TotalEnergies (oil and gas); EDF (electricity, owned by the state); Carrefour (shops); LVMH (luxury goods); Renault (cars); Orange (phones and internet); SNCF (railways, owned by the state); BNP Paribas (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is France as a game we're building believes it will be on 1 January 2027, t
 
 12. 66.8 million people live there, 79% of them in cities. A woman has 1.6 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 300 people.
-14. Somebody with a job in a company earns about 53,400 EUR a year ($60,584) on average. 7.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 53,500 EUR a year ($60,764) on average. 7.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.2% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $3.39 trillion a year, $50,716 for each person. The state takes in 52% of that and spends 57%. Its debt is 116% of it.
+16. The country makes $3.40 trillion a year, $50,718 for each person. The state takes in 53% of that and spends 57%. Its debt is 116% of it.
 
 ### The world around it
 

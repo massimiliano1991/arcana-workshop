@@ -17,8 +17,8 @@ This is Thailand as a game we're building believes it will be on 1 January 2027,
 
 ### What it lives on
 
-8. It sells abroad about $375 billion a year. Goods: electronics; chemicals and plastics; cars and trucks; processed food; machinery. Services: tourism; business services.
-9. It buys abroad about $362 billion a year. Goods: electronics; crude oil; chemicals and plastics; semiconductors; machinery. Services: business services; transport.
+8. It sells abroad about $377 billion a year. Goods: electronics; chemicals and plastics; cars and trucks; processed food; machinery. Services: tourism; business services.
+9. It buys abroad about $364 billion a year. Goods: electronics; crude oil; chemicals and plastics; semiconductors; machinery. Services: business services; transport.
 10. It trades most with China, the United States, Japan, Singapore and Australia.
 11. The companies everybody there would name: PTT (oil and gas, owned by the state); EGAT (electricity, owned by the state); CP All (shops); Charoen Pokphand Foods (food); Siam Cement Group (cement and chemicals); Thai Beverage (beer and spirits); Advanced Info Service (phones and internet); Kasikornbank (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Thailand as a game we're building believes it will be on 1 January 2027,
 
 12. 71.5 million people live there, 63% of them in cities. A woman has 1.2 children on average.
 13. People live to 77 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 1,800 people, and 88% have safe water at home.
-14. Somebody with a job in a company earns about 250,000 THB a year ($7,454) on average. less than 1% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices are standing still. The money is the Thai baht, 34 for one US dollar. Its central bank keeps the interest rate at 1%.
+14. Somebody with a job in a company earns about 252,000 THB a year ($7,493) on average. less than 1% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.1% a year. The money is the Thai baht, 34 for one US dollar. Its central bank keeps the interest rate at 1%.
 
 ### The state
 
-16. The country makes $576 billion a year, $8,070 for each person. The state takes in 21% of that and spends 23%. Its debt is 65% of it.
+16. The country makes $578 billion a year, $8,071 for each person. The state takes in 21% of that and spends 23%. Its debt is 65% of it.
 
 ### The world around it
 
 17. It has 350,000 soldiers.
-18. It isn't at war with any country. Armed groups: BRN (about 340 fighters, they want land). About 42 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: BRN (about 340 fighters). About 42 people die in the fighting each year.
 19. The pacts it is in. Defence: US-Thailand, US major non-NATO allies; trade: RCEP, China's trade deals, India's trade deals, ASEAN free trade area; other clubs: BIMSTEC, APEC, ASEAN.
 20. Sanctions on it: Cambodia. Its own sanctions are on Cambodia.
 

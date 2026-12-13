@@ -13,11 +13,11 @@ This is Uruguay as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Broad Front (FA) 48%; in opposition: National Party (PN) 29%, Colorado Party (PC) 17%, others 5.1%.
-7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $23.1 billion a year. Goods: wood products, paper and print; meat, milk and eggs; processed food; cereals; chemicals and plastics. Services: tourism; business services.
+8. It sells abroad about $23.0 billion a year. Goods: wood products, paper and print; meat, milk and eggs; processed food; cereals; chemicals and plastics. Services: tourism; business services.
 9. It buys abroad about $20.1 billion a year. Goods: cars and trucks; chemicals and plastics; machinery; processed food; electronics. Services: business services; transport.
 10. It trades most with China, Brazil, Argentina, the United States and Spain.
 11. The companies everybody there would name: ANCAP (fuel, owned by the state); UTE (electricity, owned by the state); ANTEL (phones and internet, owned by the state); Banco República (banking, owned by the state); Conaprole (milk); UPM Uruguay (paper pulp, owned from Finland); Montes del Plata (paper pulp); Tienda Inglesa (shops, owned from the United States). **Which one is missing, and which one shouldn't be here?**
@@ -26,12 +26,12 @@ This is Uruguay as a game we're building believes it will be on 1 January 2027, 
 
 12. 3.38 million people live there, 96% of them in cities. A woman has 1.4 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 6 die before their first birthday. There is one doctor for every 210 people, and 95% have safe water at home.
-14. Somebody with a job in a company earns about 813,000 UYU a year ($20,182) on average. 7.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 4.8% a year. The money is the Uruguayan peso, 40 for one US dollar. Its central bank keeps the interest rate at 6%.
+14. Somebody with a job in a company earns about 812,000 UYU a year ($20,163) on average. 7.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 4.4% a year. The money is the Uruguayan peso, 40 for one US dollar. Its central bank keeps the interest rate at 6%.
 
 ### The state
 
-16. The country makes $86.3 billion a year, $25,316 for each person. The state takes in 29% of that and spends 32%. Its debt is 67% of it.
+16. The country makes $86.2 billion a year, $25,315 for each person. The state takes in 29% of that and spends 32%. Its debt is 67% of it.
 
 ### The world around it
 

@@ -13,7 +13,7 @@ This is Sri Lanka as a game we're building believes it will be on 1 January 2027
 ### Who has power
 
 6. Seats in parliament. Leading the government: National People's Power (NPP) 71%; in opposition: Samagi Jana Balawegaya (SJB) 18%, Ilankai Tamil Arasu Kachchi (ITAK) 3.6%, New Democratic Front (NDF) 2.2%, Sri Lanka Podujana Peramuna (SLPP) 1.3%, Sri Lanka Muslim Congress (SLMC) 1.3%, others 3.1%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, country people and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, country people and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 

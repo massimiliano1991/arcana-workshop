@@ -13,11 +13,11 @@ This is the Gambia as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: National People's Party (NPP) 38%; in government with it: National Reconciliation Party (NRP) 6.9%, Alliance for Patriotic Reorientation and Construction (APRC) 5.2%; in opposition: United Democratic Party (UDP) 26%, People's Democratic Organisation for Independence and... (PDOIS) 3.4%, others 21%.
-7. The groups a leader can't ignore, the strongest first: the military, city workers, business owners, the middle class and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: city workers, business owners, the military, the middle class and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $795 million a year. Services: tourism; transport. Goods: processed food; fruit and vegetables; fish; sand, stone and salt; oilseeds.
+8. It sells abroad about $794 million a year. Services: tourism; transport. Goods: processed food; fruit and vegetables; fish; sand, stone and salt; oilseeds.
 9. It buys abroad about $1.49 billion a year. Goods: processed food; yarn and fabric; cars and trucks; cereals; chemicals and plastics. Services: transport.
 10. It trades most with China, India, the United Kingdom, Senegal and the United States.
 11. The companies everybody there would name: NAWEC (electricity, owned by the state); Gamtel (phones and internet, owned by the state); Africell Gambia (phones and internet); Gambia Ports Authority (port, owned by the state); Trust Bank Gambia (banking). **Which one is missing, and which one shouldn't be here?**
@@ -27,7 +27,7 @@ This is the Gambia as a game we're building believes it will be on 1 January 202
 12. 2.93 million people live there, 65% of them in cities. A woman has 3.6 children on average.
 13. People live to 66 on average. Out of 1,000 babies, 31 die before their first birthday. There is one doctor for every 11,000 people, and 48% have safe water at home.
 14. Somebody with a job in a company earns about 112,000 GMD a year ($1,562) on average. 6.5% of the people who want a job don't have one. About 22% of the people live on less than $3 a day.
-15. Prices rise 8.3% a year. The money is the Gambian dalasi, 72 for one US dollar. Its central bank keeps the interest rate at 14%.
+15. Prices rise 8.2% a year. The money is the Gambian dalasi, 72 for one US dollar. Its central bank keeps the interest rate at 14%.
 
 ### The state
 

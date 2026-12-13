@@ -5,20 +5,20 @@ This is Bahrain as a game we're building believes it will be on 1 January 2027, 
 ### How it is run
 
 1. The king rules, for life, and picks the government.
-2. Parliament makes the laws, and the king can stop them. The government answers to the king, not to parliament.
+2. Parliament makes the laws, and the king can stop them. The government answers to the king. The elected house can remove a minister, with two thirds of its votes, but not the prime minister.
 3. The judges depend on whoever governs. The army takes its orders from the king.
 4. Political parties are banned. The government controls much of the press. About 71 people in 100 are afraid to say what they think of the government.
 5. No vote that could change who leads is due.
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 95%; in opposition: independents, against 5%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the middle class, the military, city workers, business owners and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $36.0 billion a year. Services: business services; tourism. Goods: refined metals; fuels; iron ore; metal products; steel.
-9. It buys abroad about $31.2 billion a year. Goods: chemicals and plastics; cars and trucks; bauxite and alumina; furniture and household goods; machinery. Services: transport; business services.
+8. It sells abroad about $36.2 billion a year. Services: business services; tourism. Goods: refined metals; fuels; iron ore; metal products; steel.
+9. It buys abroad about $31.3 billion a year. Goods: chemicals and plastics; cars and trucks; bauxite and alumina; furniture and household goods; machinery. Services: transport; business services.
 10. It trades most with Saudi Arabia, China, the United Arab Emirates, the United States and India.
 11. The companies everybody there would name: Bapco Energies (fuel, owned by the state); Alba (aluminium, owned by the state); Beyon (phones and internet, owned by the state); Gulf Air (airline, owned by the state); Electricity and Water Authority (electricity and water, owned by the state); Bank of Bahrain and Kuwait (banking); National Bank of Bahrain (banking); Zain Bahrain (phones and internet, owned from Kuwait). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Bahrain as a game we're building believes it will be on 1 January 2027, 
 
 12. 1.70 million people live there, 100% of them in cities. A woman has 1.8 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 1,400 people.
-14. Somebody with a job in a company earns about 6,340 BHD a year ($16,812) on average. 1.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 0.8% a year. The money is the Bahraini dinar, 0.38 for one US dollar. Its central bank keeps the interest rate at 4.5%.
+14. Somebody with a job in a company earns about 6,390 BHD a year ($16,943) on average. 1.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.8% a year. The money is the Bahraini dinar, 0.38 for one US dollar. Its central bank keeps the interest rate at 4.5%.
 
 ### The state
 
-16. The country makes $48.2 billion a year, $28,744 for each person. The state takes in 15% of that and spends 28%. Its debt is 147% of it.
+16. The country makes $48.5 billion a year, $28,745 for each person. The state takes in 15% of that and spends 28%. Its debt is 147% of it.
 
 ### The world around it
 

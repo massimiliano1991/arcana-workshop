@@ -13,12 +13,12 @@ This is Israel as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: Yashar 17%; in government with it: Together 9.2%, The Democrats 6.7%, Yisrael Beiteinu 5%, United Torah Judaism (UTJ) 4.2%; backing it from outside: Ra'am 6.7%; in opposition: Likud 23%, Joint List 9.2%, Otzma Yehudit 5.8%, Shas 5%, Religious Zionist Party 4.2%, others 5%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $168 billion a year. Services: business services; research. Goods: semiconductors; medical and precision instruments; chemicals and plastics; electronics; furniture and household goods.
-9. It buys abroad about $164 billion a year. Goods: electronics; chemicals and plastics; cars and trucks; furniture and household goods; machinery. Services: business services; tourism.
+9. It buys abroad about $163 billion a year. Goods: electronics; chemicals and plastics; cars and trucks; furniture and household goods; machinery. Services: business services; tourism.
 10. It trades most with the United States, Ireland, China, Germany and the United Kingdom.
 11. The companies everybody there would name: Teva (medicines); Elbit Systems (weapons); Israel Aerospace Industries (weapons and aircraft, owned by the state); Israel Electric Corporation (electricity, owned by the state); Bank Hapoalim (banking); Bank Leumi (banking); ICL Group (potash and chemicals); Bezeq (phones and internet). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Israel as a game we're building believes it will be on 1 January 2027, t
 
 12. 9.75 million people live there, 92% of them in cities. A woman has 2.7 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 260 people.
-14. Somebody with a job in a company earns about 230,000 ILS a year ($74,879) on average. 3.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.1% a year. The money is the new shekel, 3.07 for one US dollar. Its central bank keeps the interest rate at 3.3%.
+14. Somebody with a job in a company earns about 229,000 ILS a year ($74,605) on average. 3.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 1.6% a year. The money is the new shekel, 3.07 for one US dollar. Its central bank keeps the interest rate at 3.3%.
 
 ### The state
 
-16. The country makes $618 billion a year, $63,101 for each person. The state takes in 40% of that and spends 45%. Its debt is 69% of it.
+16. The country makes $616 billion a year, $63,097 for each person. The state takes in 40% of that and spends 45%. Its debt is 69% of it.
 
 ### The world around it
 
 17. It has 170,000 soldiers and 90 nuclear warheads.
-18. It has been at war with Iran since 2026. Armed groups: Hamas (about 20,000 fighters, they want land); Hezbollah (about 30,000 fighters, they want land). About 830 people die in the fighting each year.
+18. It has been at war with Iran since 2026. Armed groups: Hamas (about 20,000 fighters); Hezbollah (about 30,000 fighters). About 830 people die in the fighting each year.
 19. The pacts it is in. Defence: US-Israel, US major non-NATO allies; trade: Pax Silica, Israel-Palestine, US trade deals; other clubs: Board of Peace, Abraham Accords, Israel-Jordan peace, Egypt-Israel peace, OECD.
 20. Sanctions on it: the EU, Spain, the Maldives, Slovenia, Australia, Canada, the United Kingdom and 15 more. Its own sanctions are on Palestine, Iran, Iraq, Lebanon and Yemen.
 

@@ -12,12 +12,12 @@ This is Brunei as a game we're building believes it will be on 1 January 2027, t
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 96%; in opposition: independents, against 4.4%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $10.9 billion a year. Goods: fuels; natural gas; chemicals and plastics; crude oil; fertilisers. Services: transport.
+8. It sells abroad about $11.0 billion a year. Goods: fuels; natural gas; chemicals and plastics; crude oil; fertilisers. Services: transport.
 9. It buys abroad about $7.70 billion a year. Goods: crude oil; gold; fuels; machinery; chemicals and plastics. Services: business services; tourism.
 10. It trades most with China, Australia, Singapore, Malaysia and Japan.
 11. The companies everybody there would name: Brunei Shell Petroleum (oil, owned by the state); Brunei LNG (gas, owned by the state); Hengyi Industries (fuel and chemicals, owned from China); Royal Brunei Airlines (airline, owned by the state); Telekom Brunei (phones and internet, owned by the state); BIBD (banking, owned by the state); Baiduri Bank (banking). **Which one is missing, and which one shouldn't be here?**
@@ -27,11 +27,11 @@ This is Brunei as a game we're building believes it will be on 1 January 2027, t
 12. 472,000 people live there, 75% of them in cities. A woman has 1.7 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 530 people.
 14. Somebody with a job in a company earns about 25,400 BND a year ($19,867) on average. 5.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices fall 0.3% a year. The money is the Brunei dollar, 1.28 for one US dollar. Its central bank keeps the interest rate at 1.2%.
+15. Prices fall 0.2% a year. The money is the Brunei dollar, 1.28 for one US dollar. Its central bank keeps the interest rate at 1.2%.
 
 ### The state
 
-16. The country makes $15.0 billion a year, $31,922 for each person. The state takes in 12% of that and spends 29%. Its debt is 1.6% of it.
+16. The country makes $15.0 billion a year, $31,923 for each person. The state takes in 12% of that and spends 29%. Its debt is 1.6% of it.
 
 ### The world around it
 

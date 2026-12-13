@@ -13,12 +13,12 @@ This is Benin as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. In the government: Progressive Union Renewal (UPR) 55%, Republican Bloc (BR) 45%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, city workers, the middle class and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, the military, city workers, the middle class and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $5.37 billion a year. Goods: processed food; cereals; cotton, rubber, tobacco; cars and trucks; oilseeds. Services: tourism; transport.
-9. It buys abroad about $7.55 billion a year. Goods: cereals; machinery; cars and trucks; processed food; fuels. Services: telecoms and media; transport.
+8. It sells abroad about $5.36 billion a year. Goods: processed food; cereals; cotton, rubber, tobacco; cars and trucks; oilseeds. Services: tourism; transport.
+9. It buys abroad about $7.56 billion a year. Goods: cereals; machinery; cars and trucks; processed food; fuels. Services: telecoms and media; transport.
 10. It trades most with Nigeria, India, China, France and Bangladesh.
 11. The companies everybody there would name: Port autonome de Cotonou (port, owned by the state); SBEE (electricity, owned by the state); MTN Benin (phones and internet, owned from South Africa); Moov Africa Benin (phones and internet, owned from Morocco); SOBEBRA (beer); Bank of Africa Benin (banking, owned from Morocco); Olam Benin (cotton and cashews). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Benin as a game we're building believes it will be on 1 January 2027, th
 
 12. 15.4 million people live there, 54% of them in cities. A woman has 4.2 children on average.
 13. People live to 62 on average. Out of 1,000 babies, 44 die before their first birthday. There is one doctor for every 4,700 people, and 18% have safe water at home.
-14. Somebody with a job in a company earns about 1.35 million XOF a year ($2,357) on average. 1.6% of the people who want a job don't have one. About 27% of the people live on less than $3 a day.
-15. Prices rise 1.3% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
+14. Somebody with a job in a company earns about 1.36 million XOF a year ($2,357) on average. 1.6% of the people who want a job don't have one. About 27% of the people live on less than $3 a day.
+15. Prices rise 1.3% a year. The money is the West African CFA franc, 578 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 
@@ -36,7 +36,7 @@ This is Benin as a game we're building believes it will be on 1 January 2027, th
 ### The world around it
 
 17. It has 11,000 soldiers.
-18. It isn't at war with any country. Armed groups: JNIM (about 980 fighters, they want land). About 120 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: JNIM (about 980 fighters). About 120 people die in the fighting each year.
 19. The pacts it is in. Defence: ECOWAS defence; trade: WAEMU, ECOWAS; other clubs: Francophonie, OIC, African Union.
 20. Sanctions on it: Niger.
 

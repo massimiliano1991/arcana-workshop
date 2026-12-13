@@ -13,12 +13,12 @@ This is Romania as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. In the government: Social Democratic Party (PSD) 28%; backing it from outside: National Liberal Party (PNL) 17%, Democratic Union of Hungarians in Romania (UDMR) 6.3%, Party of Young People (POT) 4.8%, others 8.5%; in opposition: Alliance for the Union of Romanians (AUR) 19%, Save Romania Union (USR) 12%, S.O.S. Romania (SOS) 3.9%, United for Romania (UNIT) 1.2%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, civil servants and city workers. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, civil servants, city workers and country people. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $145 billion a year. Goods: cars and trucks; motors, cables and solar panels; machinery; chemicals and plastics; furniture and household goods. Services: business services; transport.
-9. It buys abroad about $175 billion a year. Goods: cars and trucks; chemicals and plastics; machinery; processed food; medicines and vaccines. Services: tourism; business services.
+9. It buys abroad about $176 billion a year. Goods: cars and trucks; chemicals and plastics; machinery; processed food; medicines and vaccines. Services: tourism; business services.
 10. It trades most with Germany, Italy, France, Poland and China.
 11. The companies everybody there would name: OMV Petrom (oil and gas, owned from Austria); Dacia (cars, owned from France); Banca Transilvania (banking); Romgaz (gas, owned by the state); Hidroelectrica (electricity, owned by the state); Kaufland Romania (shops, owned from Germany); Carrefour Romania (shops); Digi Communications (phones and internet). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Romania as a game we're building believes it will be on 1 January 2027, 
 
 12. 18.7 million people live there, 52% of them in cities. A woman has 1.7 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 280 people, and 82% have safe water at home.
-14. Somebody with a job in a company earns about 136,000 RON a year ($29,310) on average. 5.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 7.3% a year. The money is the Romanian leu, 4.65 for one US dollar. Its central bank keeps the interest rate at 6.5%.
+14. Somebody with a job in a company earns about 137,000 RON a year ($29,379) on average. 5.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 8.3% a year. The money is the Romanian leu, 4.65 for one US dollar. Its central bank keeps the interest rate at 6.5%.
 
 ### The state
 
-16. The country makes $438 billion a year, $23,163 for each person. The state takes in 36% of that and spends 43%. Its debt is 62% of it.
+16. The country makes $439 billion a year, $23,164 for each person. The state takes in 36% of that and spends 44%. Its debt is 62% of it.
 
 ### The world around it
 

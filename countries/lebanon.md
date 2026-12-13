@@ -13,11 +13,11 @@ This is Lebanon as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. In the government: Lebanese Forces (LF) 11%, Hezbollah 10%, Amal Movement 8.7%, Progressive Socialist Party (PSP) 4.7%, Kataeb Party 3.1%, Armenian Revolutionary Federation (ARF) 1.6%; backing it from outside: Al-Ahbash 1.6%, Project Watan 1.6%, others 48%; in opposition: Free Patriotic Movement (FPM) 9.4%.
-7. The groups a leader can't ignore, the strongest first: the military, city workers, the middle class, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: city workers, the military, the middle class, business owners and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $5.50 billion a year. Services: tourism; business services. Goods: processed food; refined metals; furniture and household goods; fertilisers; chemicals and plastics.
+8. It sells abroad about $5.51 billion a year. Services: tourism; business services. Goods: processed food; refined metals; furniture and household goods; fertilisers; chemicals and plastics.
 9. It buys abroad about $15.2 billion a year. Goods: fuels; processed food; chemicals and plastics; cars and trucks; gold. Services: tourism; transport.
 10. It trades most with China, the United States, Turkey, Greece and the United Kingdom.
 11. The companies everybody there would name: Électricité du Liban (electricity); Alfa (phones and internet, owned by the state); Touch (phones and internet, owned by the state); Middle East Airlines (airline, owned by the state); BLOM Bank (banking); Bank Audi (banking); Solidere (property); Ogero (phones and internet). **Which one is missing, and which one shouldn't be here?**
@@ -26,17 +26,17 @@ This is Lebanon as a game we're building believes it will be on 1 January 2027, 
 
 12. 5.93 million people live there, 91% of them in cities. A woman has 2.2 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 14 die before their first birthday. There is one doctor for every 370 people, and 48% have safe water at home.
-14. Somebody with a job in a company earns about 533 million LBP a year ($5,952) on average. 11% of the people who want a job don't have one. About 5.9% of the people live on less than $3 a day.
-15. Prices rise 14% a year. The money is the Lebanese pound, 89,500 for one US dollar. Its central bank keeps the interest rate at 10.1%.
+14. Somebody with a job in a company earns about 534 million LBP a year ($5,968) on average. 11% of the people who want a job don't have one. About 5.9% of the people live on less than $3 a day.
+15. Prices rise 15.1% a year. The money is the Lebanese pound, 89,500 for one US dollar. Its central bank keeps the interest rate at 10.1%.
 
 ### The state
 
-16. The country makes $27.0 billion a year, $4,441 for each person. The state takes in 17% of that and spends 13%. Its debt is 138% of it.
+16. The country makes $27.1 billion a year, $4,441 for each person. The state takes in 17% of that and spends 13%. Its debt is 138% of it.
 
 ### The world around it
 
 17. It has 70,000 soldiers.
-18. It isn't at war with any country. Armed groups: Hezbollah (about 30,000 fighters, they want land). About 2,200 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Hezbollah (about 30,000 fighters). About 2,200 people die in the fighting each year.
 19. The pacts it is in. Defence: Arab joint defence; trade: Arab free trade area; other clubs: Francophonie, OIC, Arab League.
 20. Sanctions on it: the UN, the United States and Israel. Its own sanctions are on Israel.
 

@@ -12,13 +12,13 @@ This is Tonga as a game we're building believes it will be on 1 January 2027, th
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 59%; in opposition: independents, against 41%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, the middle class, country people and civil servants. That is our guess. Who is missing?
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
+7. The groups a leader can't ignore, the strongest first: business owners, the middle class, country people, civil servants and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $114 million a year. Services: tourism; transport. Goods: fruit and vegetables.
-9. It buys abroad about $444 million a year. Goods: fuels; processed food; meat, milk and eggs; chemicals and plastics; cars and trucks. Services: tourism; business services.
+9. It buys abroad about $445 million a year. Goods: fuels; processed food; meat, milk and eggs; chemicals and plastics; cars and trucks. Services: tourism; business services.
 10. It trades most with New Zealand, China, Singapore, Australia and Japan.
 11. The companies everybody there would name: Tonga Power (electricity); Tonga Communications Corporation (phones and internet); Digicel Tonga (phones and internet, owned from Australia); Lulutai Airlines (airline); Tonga Development Bank (banking); Bank South Pacific Tonga (banking). **Which one is missing, and which one shouldn't be here?**
 

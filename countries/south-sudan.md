@@ -5,7 +5,7 @@ This is South Sudan as a game we're building believes it will be on 1 January 20
 ### How it is run
 
 1. Nobody has voted for whoever governs today, or the vote is many years old. (If that is wrong, tell us how it is.)
-2. The leader makes the laws. The government answers to the leader, not to parliament.
+2. Parliament passes the laws, and the president signs them. The government answers to the president, not to parliament.
 3. The judges depend on whoever governs. The army takes its orders from the leader.
 4. More than one party is allowed. The government controls much of the press. About 82 people in 100 are afraid to say what they think of the government.
 5. The next vote that decides who leads is in February 2027.
@@ -17,8 +17,8 @@ This is South Sudan as a game we're building believes it will be on 1 January 20
 
 ### What it lives on
 
-8. It sells abroad about $4.36 billion a year. Goods: crude oil; fuels. Services: tourism; business services.
-9. It buys abroad about $3.93 billion a year. Services: business services; transport. Goods: processed food; clothes and shoes; cars and trucks; chemicals and plastics; drinks and tobacco.
+8. It sells abroad about $3.89 billion a year. Goods: crude oil; fuels. Services: tourism; business services.
+9. It buys abroad about $3.43 billion a year. Services: business services; transport. Goods: processed food; clothes and shoes; cars and trucks; chemicals and plastics; drinks and tobacco.
 10. It trades most with China, Uganda, Singapore, the United Arab Emirates and Kenya.
 11. The companies everybody there would name: Nilepet (oil); Greater Pioneer Operating Company (oil); Dar Petroleum Operating Company (oil); MTN South Sudan (phones and internet); Zain South Sudan (phones and internet); KCB Bank South Sudan (banking); Equity Bank South Sudan (banking); South Sudan Electricity Corporation (electricity). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is South Sudan as a game we're building believes it will be on 1 January 20
 
 12. 12.6 million people live there, 22% of them in cities. A woman has 3.5 children on average.
 13. People live to 58 on average. Out of 1,000 babies, 70 die before their first birthday. There is one doctor for every 25,000 people, and 16% have safe water at home.
-14. Somebody with a job in a company earns about 4.37 million SSP a year ($901) on average. 12% of the people who want a job don't have one. About 77% of the people live on less than $3 a day.
-15. Prices rise 84.8% a year. The money is the South Sudanese pound, 4,850 for one US dollar. Its central bank keeps the interest rate at 22%.
+14. Somebody with a job in a company earns about 3.89 million SSP a year ($803) on average. 12% of the people who want a job don't have one. About 77% of the people live on less than $3 a day.
+15. Prices rise 16.8% a year. The money is the South Sudanese pound, 4,850 for one US dollar. Its central bank keeps the interest rate at 22%.
 
 ### The state
 
-16. The country makes $4.29 billion a year, $284 for each person. The state takes in 31% of that and spends 25%. Its debt is 68% of it.
+16. The country makes $3.78 billion a year, $283 for each person. The state takes in 28% of that and spends 24%. Its debt is 64% of it.
 
 ### The world around it
 

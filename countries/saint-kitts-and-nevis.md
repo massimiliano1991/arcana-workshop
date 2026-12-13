@@ -13,7 +13,7 @@ This is Saint Kitts and Nevis as a game we're building believes it will be on 1 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Saint Kitts and Nevis Labour Party (SKNLP) 40%; in opposition: Concerned Citizens' Movement (CCM) 20%, People's Action Movement (PAM) 6.7%, Peoples Labour Party (PLP) 6.7%, others 27%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, country people and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, country people, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -31,13 +31,13 @@ This is Saint Kitts and Nevis as a game we're building believes it will be on 1 
 
 ### The state
 
-16. The country makes $1.21 billion a year, $25,512 for each person. The state takes in 31% of that and spends 43%. Its debt is 61% of it.
+16. The country makes $1.21 billion a year, $25,513 for each person. The state takes in 31% of that and spends 43%. Its debt is 61% of it.
 
 ### The world around it
 
 17. It has 200 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Defence: Caribbean security (RSS); trade: CARICOM; other clubs: CELAC, OAS, Commonwealth.
+19. The pacts it is in. Defence: Caribbean security (RSS); trade: CARICOM; other clubs: CELAC, ALBA, OECS, OAS, Commonwealth.
 20. Nobody has sanctions on it.
 
 ---

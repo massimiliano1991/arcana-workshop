@@ -27,7 +27,7 @@ This is Laos as a game we're building believes it will be on 1 January 2027, the
 12. 8.05 million people live there, 40% of them in cities. A woman has 2.3 children on average.
 13. People live to 70 on average. Out of 1,000 babies, 24 die before their first birthday. There is one doctor for every 3,000 people, and 35% have safe water at home.
 14. Somebody with a job in a company earns about 16.4 million LAK a year ($733) on average. 1.5% of the people who want a job don't have one. About 7% of the people live on less than $3 a day.
-15. Prices rise 7.8% a year. The money is the Lao kip, 22,300 for one US dollar. Its central bank keeps the interest rate at 7%.
+15. Prices rise 7.7% a year. The money is the Lao kip, 22,300 for one US dollar. Its central bank keeps the interest rate at 7%.
 
 ### The state
 

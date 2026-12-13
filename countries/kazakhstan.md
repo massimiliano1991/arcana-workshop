@@ -17,8 +17,8 @@ This is Kazakhstan as a game we're building believes it will be on 1 January 202
 
 ### What it lives on
 
-8. It sells abroad about $92.1 billion a year. Goods: crude oil; gold; refined metals; steel; uranium. Services: transport; tourism.
-9. It buys abroad about $81.4 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; clothes and shoes; electronics. Services: tourism; business services.
+8. It sells abroad about $91.8 billion a year. Goods: crude oil; gold; refined metals; steel; uranium. Services: transport; tourism.
+9. It buys abroad about $81.1 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; clothes and shoes; electronics. Services: tourism; business services.
 10. It trades most with China, Russia, Turkey, the United Kingdom and Italy.
 11. The companies everybody there would name: KazMunayGas (oil, owned by the state); Tengizchevroil (oil, owned from the United States); Kazatomprom (uranium, owned by the state); Kazakhstan Temir Zholy (railways, owned by the state); Halyk Bank (banking); Kazakhtelecom (phones and internet, owned by the state); ERG (metals); Kaspi.kz (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Kazakhstan as a game we're building believes it will be on 1 January 202
 
 12. 21.3 million people live there, 63% of them in cities. A woman has 2.9 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 270 people, and 92% have safe water at home.
-14. Somebody with a job in a company earns about 6.20 million KZT a year ($14,091) on average. 4.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 11.6% a year. The money is the Kazakh tenge, 440 for one US dollar. Its central bank keeps the interest rate at 15.8%.
+14. Somebody with a job in a company earns about 6.18 million KZT a year ($14,056) on average. 4.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 10.5% a year. The money is the Kazakh tenge, 440 for one US dollar. Its central bank keeps the interest rate at 15.8%.
 
 ### The state
 
-16. The country makes $316 billion a year, $14,529 for each person. The state takes in 21% of that and spends 23%. Its debt is 24% of it.
+16. The country makes $315 billion a year, $14,528 for each person. The state takes in 21% of that and spends 23%. Its debt is 24% of it.
 
 ### The world around it
 

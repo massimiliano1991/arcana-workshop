@@ -13,12 +13,12 @@ This is Tanzania as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Chama Cha Mapinduzi (CCM) 99%; in opposition: others 1.2%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, the middle class, city workers and country people. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, the middle class, the military, city workers and country people. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $18.0 billion a year. Goods: gold; fruit and vegetables; cotton, rubber, tobacco; coffee, tea and cocoa. Services: tourism; transport.
-9. It buys abroad about $19.2 billion a year. Goods: fuels; chemicals and plastics; cars and trucks; machinery; processed food. Services: transport; tourism.
+9. It buys abroad about $19.1 billion a year. Goods: fuels; chemicals and plastics; cars and trucks; machinery; processed food. Services: transport; tourism.
 10. It trades most with China, India, South Africa, the United Arab Emirates and the United Kingdom.
 11. The companies everybody there would name: TANESCO (electricity, owned by the state); Vodacom Tanzania (phones and internet, owned from South Africa); Airtel Tanzania (phones and internet, owned from India); CRDB Bank (banking); NMB Bank (banking); Tanzania Breweries (beer, owned from Belgium); Bakhresa Group (food); Geita Gold Mine (gold). **Which one is missing, and which one shouldn't be here?**
 

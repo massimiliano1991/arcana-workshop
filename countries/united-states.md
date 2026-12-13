@@ -13,7 +13,7 @@ This is the United States as a game we're building believes it will be on 1 Janu
 ### Who has power
 
 6. Seats in parliament. Leading the government: Republican Party 40%; in opposition: Democratic Party 60%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,18 +26,18 @@ This is the United States as a game we're building believes it will be on 1 Janu
 
 12. 350 million people live there, 80% of them in cities. A woman has 1.6 children on average.
 13. People live to 80 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 270 people, and 98% have safe water at home.
-14. Somebody with a job in a company earns about $105,482 a year on average. 4.3% of the people who want a job don't have one. About 1.1% of the people live on less than $3 a day.
-15. Prices rise 3.1% a year. The money is the US dollar. Its central bank keeps the interest rate at 4.1%.
+14. Somebody with a job in a company earns about $105,609 a year on average. 4.3% of the people who want a job don't have one. About 1.1% of the people live on less than $3 a day.
+15. Prices rise 3.6% a year. The money is the US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state
 
-16. The country makes $31.8 trillion a year, $90,652 for each person. The state takes in 33% of that and spends 39%. Its debt is 123% of it.
+16. The country makes $31.9 trillion a year, $90,656 for each person. The state takes in 33% of that and spends 39%. Its debt is 123% of it.
 
 ### The world around it
 
 17. It has 1.32 million soldiers and 3,748 nuclear warheads.
 18. It has been at war with Iran since 2026. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Defence: Compact of Free Association, US-Japan, US-South Korea, NATO, US-Qatar and 13 more; trade: US-Ukraine, Pax Silica, USMCA, US trade deals; other clubs: Board of Peace, US-DR Congo, Quad, G20, APEC and 4 more.
+19. The pacts it is in. Defence: Compact of Free Association, US-Japan, US-South Korea, NATO, US-Qatar and 14 more; trade: US-Ukraine, Pax Silica, USMCA, US trade deals; other clubs: Board of Peace, US-DR Congo, Quad, G20, APEC and 4 more.
 20. Sanctions on it: Belarus, China, Russia and Iran. Its own sanctions are on Palestine, Rwanda, Yemen, Georgia, Zimbabwe, Sudan, Moldova and 19 more.
 
 ---

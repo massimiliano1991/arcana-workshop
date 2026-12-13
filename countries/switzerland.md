@@ -13,12 +13,12 @@ This is Switzerland as a game we're building believes it will be on 1 January 20
 ### Who has power
 
 6. Seats in parliament. In the government: Swiss People's Party (SVP/UDC) 31%, Social Democratic Party of Switzerland (SP/PS) 21%, The Centre (Centre) 14%, FDP.The Liberals (FDP/PLR) 14%; in opposition: Green Party of Switzerland (GPS/PES) 12%, Green Liberal Party of Switzerland (GLP/PVL) 5%, Geneva Citizens' Movement (MCG) 1%, Evangelical People's Party of Switzerland (EVP/PEV) 1%, Federal Democratic Union of Switzerland (EDU/UDF) 1%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $573 billion a year. Goods: medicines and vaccines; medical and precision instruments; machinery; chemicals and plastics; furniture and household goods. Services: business services; research.
-9. It buys abroad about $508 billion a year. Goods: medicines and vaccines; furniture and household goods; chemicals and plastics; cars and trucks; machinery. Services: business services; research.
+9. It buys abroad about $507 billion a year. Goods: medicines and vaccines; furniture and household goods; chemicals and plastics; cars and trucks; machinery. Services: business services; research.
 10. It trades most with the United States, Germany, China, France and Italy.
 11. The companies everybody there would name: Nestlé (food); Novartis (medicines); Roche (medicines); UBS (banking); Migros (shops); Coop Switzerland (shops); Swisscom (phones and internet, owned by the state); SBB (railways, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Switzerland as a game we're building believes it will be on 1 January 20
 
 12. 9.04 million people live there, 86% of them in cities. A woman has 1.5 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 220 people, and 97% have safe water at home.
-14. Somebody with a job in a company earns about 109,000 CHF a year ($131,003) on average. 4.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 0.3% a year. The money is the Swiss franc, 0.83 for one US dollar. Its central bank keeps the interest rate at 0%.
+14. Somebody with a job in a company earns about 109,000 CHF a year ($131,068) on average. 4.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 0.5% a year. The money is the Swiss franc, 0.83 for one US dollar. Its central bank keeps the interest rate at 0%.
 
 ### The state
 
-16. The country makes $1.05 trillion a year, $116,720 for each person. The state takes in 33% of that and spends 32%. Its debt is 40% of it.
+16. The country makes $1.05 trillion a year, $116,722 for each person. The state takes in 33% of that and spends 32%. Its debt is 40% of it.
 
 ### The world around it
 

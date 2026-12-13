@@ -12,7 +12,7 @@ This is Nauru as a game we're building believes it will be on 1 January 2027, th
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 95%; in opposition: independents, against 5.3%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: city workers, the middle class, business owners, civil servants and other states. That is our guess. Who is missing?
 
 ### What it lives on

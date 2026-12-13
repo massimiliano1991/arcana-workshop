@@ -18,7 +18,7 @@ This is Gabon as a game we're building believes it will be on 1 January 2027, th
 ### What it lives on
 
 8. It sells abroad about $12.6 billion a year. Goods: crude oil; manganese and chromium ore; wood products, paper and print. Services: business services; research.
-9. It buys abroad about $6.46 billion a year. Goods: machinery; processed food; chemicals and plastics; meat, milk and eggs; cars and trucks. Services: transport; research.
+9. It buys abroad about $6.47 billion a year. Goods: machinery; processed food; chemicals and plastics; meat, milk and eggs; cars and trucks. Services: transport; research.
 10. It trades most with China, France, India, Indonesia and Brazil.
 11. The companies everybody there would name: Perenco Gabon (oil); Comilog (manganese, owned from France); TotalEnergies Gabon (oil); Setrag (railways); SEEG (water and electricity); Gabon Telecom (phones and internet, owned from Morocco); BGFIBank Gabon (banking); Assala Energy (oil, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -31,7 +31,7 @@ This is Gabon as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $21.7 billion a year, $8,015 for each person. The state takes in 21% of that and spends 32%. Its debt is 87% of it.
+16. The country makes $21.7 billion a year, $8,016 for each person. The state takes in 21% of that and spends 32%. Its debt is 87% of it.
 
 ### The world around it
 

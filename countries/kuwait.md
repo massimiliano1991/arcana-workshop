@@ -13,7 +13,7 @@ This is Kuwait as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. No parliament is sitting, as far as we know.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, city workers, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -31,7 +31,7 @@ This is Kuwait as a game we're building believes it will be on 1 January 2027, t
 
 ### The state
 
-16. The country makes $155 billion a year, $30,094 for each person. The state takes in 72% of that and spends 48%. Its debt is 11% of it.
+16. The country makes $155 billion a year, $30,093 for each person. The state takes in 72% of that and spends 48%. Its debt is 11% of it.
 
 ### The world around it
 

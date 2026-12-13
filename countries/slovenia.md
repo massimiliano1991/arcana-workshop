@@ -13,12 +13,12 @@ This is Slovenia as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Slovenian Democratic Party (SDS) 32%; in government with it: New Slovenia - NSi, SLS and Focus (NSi) 10%, Democrats 6.7%; backing it from outside: Resni.ca 5.6%; in opposition: Freedom Movement (GS) 31%, Social Democrats (SD) 6.7%, The Left and Vesna 5.6%, others 2.2%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, civil servants and city workers. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, civil servants, city workers and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $45.6 billion a year. Goods: medicines and vaccines; cars and trucks; chemicals and plastics; machinery; motors, cables and solar panels. Services: transport; tourism.
-9. It buys abroad about $43.0 billion a year. Goods: cars and trucks; medicines and vaccines; chemicals and plastics; machinery; processed food. Services: business services; tourism.
+8. It sells abroad about $45.7 billion a year. Goods: medicines and vaccines; cars and trucks; chemicals and plastics; machinery; motors, cables and solar panels. Services: transport; tourism.
+9. It buys abroad about $43.1 billion a year. Goods: cars and trucks; medicines and vaccines; chemicals and plastics; machinery; processed food. Services: business services; tourism.
 10. It trades most with Germany, Switzerland, Italy, Croatia and Austria.
 11. The companies everybody there would name: Petrol (fuel); Krka (medicines); Revoz (cars, owned from France); HSE Slovenia (electricity, owned by the state); Gorenje (home appliances, owned from China); Telekom Slovenije (phones and internet, owned by the state); NLB (banking); Mercator (shops, owned from Croatia). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Slovenia as a game we're building believes it will be on 1 January 2027,
 
 12. 2.11 million people live there, 56% of them in cities. A woman has 1.6 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 300 people.
-14. Somebody with a job in a company earns about 42,600 EUR a year ($48,395) on average. 3.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.5% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 42,700 EUR a year ($48,466) on average. 3.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.1% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $80.4 billion a year, $37,910 for each person. The state takes in 45% of that and spends 47%. Its debt is 65% of it.
+16. The country makes $80.5 billion a year, $37,910 for each person. The state takes in 45% of that and spends 47%. Its debt is 65% of it.
 
 ### The world around it
 

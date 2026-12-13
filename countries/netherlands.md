@@ -13,11 +13,11 @@ This is the Netherlands as a game we're building believes it will be on 1 Januar
 ### Who has power
 
 6. Seats in parliament. Leading the government: Democrats 66 (D66) 17%; in government with it: People's Party for Freedom and Democracy (VVD) 15%, Christian Democratic Appeal (CDA) 12%; in opposition: Progressief Nederland (GroenLinks-PvdA) (PRO) 13%, Party for Freedom (PVV) 13%, JA21 6%, Forum for Democracy (FvD) 4.7%, De Nederlandse Alliantie (Markuszower Group) 4.7%, Socialist Party (SP) 2%, Party for the Animals (PvdD) 2% and smaller ones.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $844 billion a year. Goods: chemicals and plastics; processed food; machinery; fuels; fruit and vegetables. Services: business services; research.
+8. It sells abroad about $845 billion a year. Goods: chemicals and plastics; processed food; machinery; fuels; fruit and vegetables. Services: business services; research.
 9. It buys abroad about $731 billion a year. Goods: chemicals and plastics; processed food; cars and trucks; machinery; electronics. Services: business services; transport.
 10. It trades most with Germany, Belgium, the United States, the United Kingdom and France.
 11. The companies everybody there would name: Shell (oil and gas, owned from the United Kingdom); Ahold Delhaize (shops); ING Groep (banking); Philips (medical equipment); ASML (machines that make chips); Unilever (food and soap, owned from the United Kingdom); Heineken (beer); KLM (airline, owned from France). **Which one is missing, and which one shouldn't be here?**
@@ -26,7 +26,7 @@ This is the Netherlands as a game we're building believes it will be on 1 Januar
 
 12. 18.5 million people live there, 96% of them in cities. A woman has 1.4 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 260 people.
-14. Somebody with a job in a company earns about 63,200 EUR a year ($71,727) on average. 4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 63,200 EUR a year ($71,708) on average. 4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 3.2% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state

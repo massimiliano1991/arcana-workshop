@@ -13,11 +13,11 @@ This is Bhutan as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: People's Democratic Party (PDP) 66%; in opposition: Bhutan Tendrel Party (BTP) 34%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, civil servants and city workers. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, civil servants, city workers and country people. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $793 million a year. Goods: sand, stone and salt; steel; drinks and tobacco; cement, glass and ceramics; coffee, tea and cocoa. Services: tourism; business services.
+8. It sells abroad about $796 million a year. Goods: sand, stone and salt; steel; drinks and tobacco; cement, glass and ceramics; coffee, tea and cocoa. Services: tourism; business services.
 9. It buys abroad about $1.59 billion a year. Goods: fuels; electronics; gold; processed food; chemicals and plastics. Services: tourism; transport.
 10. It trades most with India, China, Singapore, Bangladesh and Australia.
 11. The companies everybody there would name: Druk Green Power Corporation (electricity, owned by the state); Bhutan Telecom (phones and internet, owned by the state); Druk Air (airline, owned by the state); Bank of Bhutan (banking, owned by the state); Penden Cement Authority (cement, owned by the state); Tashi Cell (phones and internet); Bhutan Ferro Alloys (metal alloys); State Trading Corporation of Bhutan (shops and cars). **Which one is missing, and which one shouldn't be here?**

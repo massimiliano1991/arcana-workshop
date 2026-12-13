@@ -26,12 +26,12 @@ This is Honduras as a game we're building believes it will be on 1 January 2027,
 
 12. 11.3 million people live there, 59% of them in cities. A woman has 2.4 children on average.
 13. People live to 74 on average. Out of 1,000 babies, 12 die before their first birthday. There is one doctor for every 2,100 people, and 66% have safe water at home.
-14. Somebody with a job in a company earns about 160,000 HNL a year ($5,962) on average. 4.9% of the people who want a job don't have one. About 16% of the people live on less than $3 a day.
-15. Prices rise 4.8% a year. The money is the Honduran lempira, 27 for one US dollar. Its central bank keeps the interest rate at 13.7%.
+14. Somebody with a job in a company earns about 160,000 HNL a year ($5,976) on average. 4.9% of the people who want a job don't have one. About 16% of the people live on less than $3 a day.
+15. Prices rise 5.8% a year. The money is the Honduran lempira, 27 for one US dollar. Its central bank keeps the interest rate at 13.7%.
 
 ### The state
 
-16. The country makes $40.4 billion a year, $3,543 for each person. The state takes in 26% of that and spends 26%. Its debt is 40% of it.
+16. The country makes $40.5 billion a year, $3,543 for each person. The state takes in 26% of that and spends 26%. Its debt is 40% of it.
 
 ### The world around it
 

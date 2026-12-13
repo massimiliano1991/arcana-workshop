@@ -13,12 +13,12 @@ This is Lithuania as a game we're building believes it will be on 1 January 2027
 ### Who has power
 
 6. Seats in parliament. Leading the government: Social Democratic Party of Lithuania (LSDP) 38%; in government with it: Union of Democrats "For Lithuania" (DSVL) 9.2%, Lithuanian Farmers, Greens and Christian Families Union (LVŽKŠS) 6.4%; in opposition: Homeland Union – Lithuanian Christian Democrats (TS-LKD) 20%, Dawn of Nemunas (NA) 12%, Liberals' Movement (LS) 7.8%, others 7.1%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $60.9 billion a year. Goods: chemicals and plastics; fuels; processed food; furniture and household goods; wood products, paper and print. Services: transport; business services.
-9. It buys abroad about $58.3 billion a year. Goods: chemicals and plastics; crude oil; cars and trucks; processed food; machinery. Services: transport; business services.
+8. It sells abroad about $61.0 billion a year. Goods: chemicals and plastics; fuels; processed food; furniture and household goods; wood products, paper and print. Services: transport; business services.
+9. It buys abroad about $58.4 billion a year. Goods: chemicals and plastics; crude oil; cars and trucks; processed food; machinery. Services: transport; business services.
 10. It trades most with Poland, Germany, Latvia, the Netherlands and France.
 11. The companies everybody there would name: Orlen Lietuva (fuel, owned from Poland); Maxima (shops); Ignitis Group (electricity, owned by the state); Lietuvos Geležinkeliai (railways, owned by the state); Girteka (trucks); Lidl Lietuva (shops, owned from Germany); Swedbank Lietuva (banking, owned from Sweden); Telia Lietuva (phones and internet, owned from Sweden). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Lithuania as a game we're building believes it will be on 1 January 2027
 
 12. 2.78 million people live there, 69% of them in cities. A woman has 1.2 children on average.
 13. People live to 77 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 220 people, and 97% have safe water at home.
-14. Somebody with a job in a company earns about 37,200 EUR a year ($42,248) on average. 6.6% of the people who want a job don't have one. About 1.1% of the people live on less than $3 a day.
-15. Prices rise 3.8% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 37,400 EUR a year ($42,463) on average. 6.6% of the people who want a job don't have one. About 1.1% of the people live on less than $3 a day.
+15. Prices rise 5.9% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $96.7 billion a year, $34,546 for each person. The state takes in 38% of that and spends 39%. Its debt is 40% of it.
+16. The country makes $97.1 billion a year, $34,547 for each person. The state takes in 38% of that and spends 40%. Its debt is 40% of it.
 
 ### The world around it
 

@@ -13,11 +13,11 @@ This is Chile as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. In the government: Cambio por Chile 27%, Chile Grande y Unido 22%; in opposition: Unidad por Chile 39%, Party of the People (PDG) 9%, others 2.6%.
-7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $125 billion a year. Goods: copper ore; refined metals; fruit and vegetables; fish; wood products, paper and print. Services: transport; tourism.
+8. It sells abroad about $124 billion a year. Goods: copper ore; refined metals; fruit and vegetables; fish; wood products, paper and print. Services: transport; tourism.
 9. It buys abroad about $111 billion a year. Goods: chemicals and plastics; machinery; cars and trucks; fuels; electronics. Services: transport; business services.
 10. It trades most with China, the United States, Brazil, Japan and Argentina.
 11. The companies everybody there would name: Codelco (copper, owned by the state); Copec (fuel); Falabella (shops); Cencosud (shops); LATAM Airlines (airline); SQM (lithium); Banco de Chile (banking); Escondida (copper, owned from Australia). **Which one is missing, and which one shouldn't be here?**
@@ -26,12 +26,12 @@ This is Chile as a game we're building believes it will be on 1 January 2027, th
 
 12. 20.0 million people live there, 89% of them in cities. A woman has 1.1 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 300 people, and 98% have safe water at home.
-14. Somebody with a job in a company earns about 17.7 million CLP a year ($18,143) on average. 9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 4.3% a year. The money is the Chilean peso, 973 for one US dollar. Its central bank keeps the interest rate at 4.5%.
+14. Somebody with a job in a company earns about 17.6 million CLP a year ($18,112) on average. 9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.6% a year. The money is the Chilean peso, 973 for one US dollar. Its central bank keeps the interest rate at 4.5%.
 
 ### The state
 
-16. The country makes $362 billion a year, $17,934 for each person. The state takes in 24% of that and spends 27%. Its debt is 42% of it.
+16. The country makes $361 billion a year, $17,934 for each person. The state takes in 24% of that and spends 27%. Its debt is 42% of it.
 
 ### The world around it
 

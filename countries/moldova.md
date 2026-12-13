@@ -13,12 +13,12 @@ This is Moldova as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. In the government: Party of Action and Solidarity (PAS) 54%; in opposition: Party of Socialists of the Republic of Moldova (PSRM) 17%, Party of Communists of the Republic of Moldova (PCRM) 7.9%, Alternative 6.9%, Our Party (PN) 5.9%, Democracy at Home Party (PPDA) 5.9%, others 2%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, civil servants and city workers. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, civil servants, city workers and country people. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $6.07 billion a year. Services: tourism; transport. Goods: clothes and shoes; motors, cables and solar panels; processed food; oilseeds; fruit and vegetables.
-9. It buys abroad about $12.4 billion a year. Goods: chemicals and plastics; cars and trucks; fuels; processed food; machinery. Services: tourism; transport.
+8. It sells abroad about $6.05 billion a year. Services: tourism; transport. Goods: clothes and shoes; motors, cables and solar panels; processed food; oilseeds; fruit and vegetables.
+9. It buys abroad about $12.3 billion a year. Goods: chemicals and plastics; cars and trucks; fuels; processed food; machinery. Services: tourism; transport.
 10. It trades most with Romania, Ukraine, China, Germany and Turkey.
 11. The companies everybody there would name: Moldova Gaz (gas); Moldtelecom (phones and internet, owned by the state); Moldindconbank (banking); Moldova Agroindbank (banking); Franzeluta (bread); Orange Moldova (phones and internet, owned from France); Premier Energy (electricity, owned from Czechia); Purcari Wineries (wine). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,18 +26,18 @@ This is Moldova as a game we're building believes it will be on 1 January 2027, 
 
 12. 2.94 million people live there, 44% of them in cities. A woman has 1.7 children on average.
 13. People live to 71 on average. Out of 1,000 babies, 14 die before their first birthday. There is one doctor for every 250 people, and 76% have safe water at home.
-14. Somebody with a job in a company earns about 157,000 MDL a year ($8,922) on average. 1.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 7.9% a year. The money is the Moldovan leu, 18 for one US dollar. Its central bank keeps the interest rate at 11%.
+14. Somebody with a job in a company earns about 157,000 MDL a year ($8,890) on average. 1.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 6.4% a year. The money is the Moldovan leu, 18 for one US dollar. Its central bank keeps the interest rate at 11%.
 
 ### The state
 
-16. The country makes $20.8 billion a year, $6,985 for each person. The state takes in 36% of that and spends 39%. Its debt is 40% of it.
+16. The country makes $20.7 billion a year, $6,984 for each person. The state takes in 36% of that and spends 39%. Its debt is 40% of it.
 
 ### The world around it
 
 17. It has 6,500 soldiers.
-18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Trade: CIS free trade area; other clubs: EU candidates, Francophonie, Council of Europe.
+18. It isn't at war with any country. Armed groups: Transnistrian forces (about 6,000 fighters, holding 12% of the land under a truce).
+19. The pacts it is in. Trade: CIS free trade area, CEFTA; other clubs: EU candidates, Francophonie, Council of Europe.
 20. Sanctions on it: the EU, Canada, the United Kingdom and the United States. Its own sanctions are on Russia.
 
 ---

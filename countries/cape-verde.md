@@ -13,7 +13,7 @@ This is Cape Verde as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: African Party for the Independence of Cape Verde (PAICV) 51%; in opposition: Movement for Democracy (MpD) 46%, Democratic and Independent Cape Verdean Union (UCID) 2.8%.
-7. The groups a leader can't ignore, the strongest first: city workers, the middle class, the military, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: city workers, the middle class, business owners, civil servants and other states. That is our guess. Who is missing?
 
 ### What it lives on
 

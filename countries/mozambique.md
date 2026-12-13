@@ -13,7 +13,7 @@ This is Mozambique as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: FRELIMO 68%; in opposition: Optimist Party for the Development of Mozambique (PODEMOS) 17%, RENAMO 11%, Democratic Movement of Mozambique (MDM) 3.2%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, city workers, other states and country people. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, the military, city workers, other states and country people. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,17 +26,17 @@ This is Mozambique as a game we're building believes it will be on 1 January 202
 
 12. 37.4 million people live there, 37% of them in cities. A woman has 4.4 children on average.
 13. People live to 64 on average. Out of 1,000 babies, 41 die before their first birthday. There is one doctor for every 5,800 people, and 28% have safe water at home.
-14. Somebody with a job in a company earns about 107,000 MZN a year ($1,686) on average. 6.7% of the people who want a job don't have one. About 81% of the people live on less than $3 a day.
-15. Prices rise 4.4% a year. The money is the Mozambican metical, 63 for one US dollar. Its central bank keeps the interest rate at 9.3%.
+14. Somebody with a job in a company earns about 107,000 MZN a year ($1,698) on average. 6.7% of the people who want a job don't have one. About 81% of the people live on less than $3 a day.
+15. Prices rise 7.4% a year. The money is the Mozambican metical, 63 for one US dollar. Its central bank keeps the interest rate at 9.3%.
 
 ### The state
 
-16. The country makes $23.2 billion a year, $615 for each person. The state takes in 29% of that and spends 33%. Its debt is 89% of it.
+16. The country makes $23.3 billion a year, $615 for each person. The state takes in 29% of that and spends 33%. Its debt is 89% of it.
 
 ### The world around it
 
 17. It has 12,000 soldiers.
-18. It isn't at war with any country. Armed groups: Cabo Delgado jihadists (about 1,000 fighters, they want land). About 530 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Cabo Delgado jihadists (about 1,000 fighters). About 530 people die in the fighting each year.
 19. The pacts it is in. Defence: SADC defence; trade: AfCFTA, SADC; other clubs: CPLP, OIC, African Union, Commonwealth.
 20. Nobody has sanctions on it.
 

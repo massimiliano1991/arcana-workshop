@@ -18,7 +18,7 @@ This is Costa Rica as a game we're building believes it will be on 1 January 202
 ### What it lives on
 
 8. It sells abroad about $38.5 billion a year. Goods: medical and precision instruments; fruit and vegetables; processed food; semiconductors; chemicals and plastics. Services: business services; tourism.
-9. It buys abroad about $32.3 billion a year. Goods: chemicals and plastics; fuels; cars and trucks; electronics; medicines and vaccines. Services: tourism; transport.
+9. It buys abroad about $32.2 billion a year. Goods: chemicals and plastics; fuels; cars and trucks; electronics; medicines and vaccines. Services: tourism; transport.
 10. It trades most with the United States, China, Panama, Ireland and the Netherlands.
 11. The companies everybody there would name: ICE (electricity, owned by the state); RECOPE (fuel, owned by the state); Banco Nacional de Costa Rica (banking, owned by the state); Banco de Costa Rica (banking, owned by the state); Intel Costa Rica (chips, owned from the United States); Florida Ice and Farm (beer and soft drinks); Dos Pinos (milk); BAC Credomatic (banking, owned from Colombia). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Costa Rica as a game we're building believes it will be on 1 January 202
 
 12. 5.19 million people live there, 80% of them in cities. A woman has 1.3 children on average.
 13. People live to 81 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 370 people, and 81% have safe water at home.
-14. Somebody with a job in a company earns about 10.3 million CRC a year ($22,733) on average. 6.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices are standing still. The money is the Costa Rican colón, 454 for one US dollar. Its central bank keeps the interest rate at 3%.
+14. Somebody with a job in a company earns about 10.3 million CRC a year ($22,727) on average. 6.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices fall 0.1% a year. The money is the Costa Rican colón, 454 for one US dollar. Its central bank keeps the interest rate at 3%.
 
 ### The state
 
-16. The country makes $105 billion a year, $20,275 for each person. The state takes in 26% of that and spends 28%. Its debt is 60% of it.
+16. The country makes $105 billion a year, $20,276 for each person. The state takes in 26% of that and spends 28%. Its debt is 60% of it.
 
 ### The world around it
 

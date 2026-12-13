@@ -17,7 +17,7 @@ This is Grenada as a game we're building believes it will be on 1 January 2027, 
 
 ### What it lives on
 
-8. It sells abroad about $819 million a year. Services: tourism; business services. Goods: fish; coffee, tea and cocoa.
+8. It sells abroad about $820 million a year. Services: tourism; business services. Goods: fish; coffee, tea and cocoa.
 9. It buys abroad about $1.03 billion a year. Goods: ships and trains; processed food; cars and trucks; fuels; chemicals and plastics. Services: business services; transport.
 10. It trades most with the United States, Ireland, the Netherlands, China and the United Kingdom.
 11. The companies everybody there would name: Grenlec (electricity, owned by the state); Digicel Grenada (phones and internet); Flow Grenada (phones and internet); Grenada Breweries (beer); Grenada Co-operative Nutmeg Association (nutmeg); Grenada Co-operative Bank (banking). **Which one is missing, and which one shouldn't be here?**
@@ -31,13 +31,13 @@ This is Grenada as a game we're building believes it will be on 1 January 2027, 
 
 ### The state
 
-16. The country makes $1.48 billion a year, $12,567 for each person. The state takes in 25% of that and spends 29%. Its debt is 68% of it.
+16. The country makes $1.48 billion a year, $12,568 for each person. The state takes in 25% of that and spends 29%. Its debt is 68% of it.
 
 ### The world around it
 
 17. It has no soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Defence: Caribbean security (RSS); trade: CARICOM; other clubs: CELAC, OAS, Commonwealth.
+19. The pacts it is in. Defence: Caribbean security (RSS); trade: CARICOM; other clubs: CELAC, ALBA, OECS, OAS, Commonwealth.
 20. Nobody has sanctions on it.
 
 ---

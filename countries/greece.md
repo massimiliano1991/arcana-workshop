@@ -13,7 +13,7 @@ This is Greece as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: New Democracy (ND) 52%; in opposition: Panhellenic Socialist Movement (PASOK) 13%, Communist Party of Greece (KKE) 7%, Coalition of the Radical Left (Syriza) 4.4%, Greek Solution 3.7%, Niki 2.7%, Course of Freedom 2%, New Left 1.7% and smaller ones.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Greece as a game we're building believes it will be on 1 January 2027, t
 
 12. 9.87 million people live there, 79% of them in cities. A woman has 1.3 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 150 people, and 97% have safe water at home.
-14. Somebody with a job in a company earns about 23,600 EUR a year ($26,756) on average. 8.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.6% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 23,600 EUR a year ($26,815) on average. 8.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.5% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $282 billion a year, $28,536 for each person. The state takes in 51% of that and spends 48%. Its debt is 146% of it.
+16. The country makes $283 billion a year, $28,537 for each person. The state takes in 51% of that and spends 48%. Its debt is 146% of it.
 
 ### The world around it
 

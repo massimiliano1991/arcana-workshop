@@ -5,7 +5,7 @@ This is Cuba as a game we're building believes it will be on 1 January 2027, the
 ### How it is run
 
 1. The party in power picks the leader, for a fixed term.
-2. Parliament makes the laws, and the leader can stop them. The government answers to the leader, not to parliament.
+2. The National Assembly makes the laws. The cabinet reports to it, and the prime minister answers both to the Assembly and to the president.
 3. The judges depend on whoever governs. The army takes its orders from the leader.
 4. Only one party is allowed. The government controls much of the press. About 76 people in 100 are afraid to say what they think of the government.
 5. No vote that could change who leads is due.
@@ -17,7 +17,7 @@ This is Cuba as a game we're building believes it will be on 1 January 2027, the
 
 ### What it lives on
 
-8. It sells abroad about $8.78 billion a year. Services: IT and software; research. Goods: drinks and tobacco; refined metals; zinc and lead ore.
+8. It sells abroad about $8.79 billion a year. Services: IT and software; research. Goods: drinks and tobacco; refined metals; zinc and lead ore.
 9. It buys abroad about $10.3 billion a year. Goods: processed food; meat, milk and eggs; machinery; chemicals and plastics; drinks and tobacco. Services: transport; banks and insurance.
 10. It trades most with Spain, China, the United States, Canada and Brazil.
 11. The companies everybody there would name: ETECSA (phones and internet, owned by the state); Unión Eléctrica (electricity); Cupet (fuel); Habanos (cigars, owned by the state); Gaviota (hotels); CIMEX (shops); Cubana de Aviación (airline); Havana Club International (rum). **Which one is missing, and which one shouldn't be here?**
@@ -26,8 +26,8 @@ This is Cuba as a game we're building believes it will be on 1 January 2027, the
 
 12. 10.9 million people live there, 77% of them in cities. A woman has 1.5 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 6 die before their first birthday. There is one doctor for every 100 people, and 92% have safe water at home.
-14. Somebody with a job in a company earns about 74,600 CUP a year ($3,108) on average. 1.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 13.5% a year. The money is the Cuban peso, 24 for one US dollar. Its central bank keeps the interest rate at 10.1%.
+14. Somebody with a job in a company earns about 74,600 CUP a year ($3,108 at the official rate, a small part of that in the street) on average. 1.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 13.5% a year. The money is the Cuban peso, 24 for one US dollar at the official rate and more than 400 in the street. Its central bank keeps the interest rate at 10.1%.
 
 ### The state
 
@@ -37,7 +37,7 @@ This is Cuba as a game we're building believes it will be on 1 January 2027, the
 
 17. It has 50,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Other clubs: Russia-Cuba, CELAC.
+19. The pacts it is in. Other clubs: Russia-Cuba, CELAC, ALBA.
 20. Sanctions on it: the United States.
 
 ---

@@ -12,8 +12,8 @@ This is the United Arab Emirates as a game we're building believes it will be on
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 95%; in opposition: independents, against 5%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -31,7 +31,7 @@ This is the United Arab Emirates as a game we're building believes it will be on
 
 ### The state
 
-16. The country makes $545 billion a year, $46,833 for each person. The state takes in 26% of that and spends 23%. Its debt is 31% of it.
+16. The country makes $545 billion a year, $46,841 for each person. The state takes in 26% of that and spends 23%. Its debt is 31% of it.
 
 ### The world around it
 

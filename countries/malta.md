@@ -13,12 +13,12 @@ This is Malta as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. Leading the government: Labour Party (PL) 53%; in opposition: Nationalist Party (PN) 47%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $30.9 billion a year. Services: business services; telecoms and media. Goods: semiconductors.
-9. It buys abroad about $26.2 billion a year. Services: business services; transport. Goods: chemicals and plastics; aircraft, satellites and rockets; semiconductors.
+9. It buys abroad about $26.3 billion a year. Services: business services; transport. Goods: chemicals and plastics; aircraft, satellites and rockets; semiconductors.
 10. It trades most with the United Kingdom, Germany, Italy, Sweden and Singapore.
 11. The companies everybody there would name: Bank of Valletta (banking); HSBC Malta (banking, owned from the United Kingdom); KM Malta Airlines (airline, owned by the state); Enemalta (electricity, owned by the state); GO plc (phones and internet); Simonds Farsons Cisk (beer); Lidl Malta (shops); Malta International Airport (airport). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Malta as a game we're building believes it will be on 1 January 2027, th
 
 12. 551,000 people live there, 96% of them in cities. A woman has 1.1 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 220 people.
-14. Somebody with a job in a company earns about 32,600 EUR a year ($37,003) on average. 2.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.5% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 32,600 EUR a year ($37,028) on average. 2.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.8% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $28.3 billion a year, $51,209 for each person. The state takes in 36% of that and spends 37%. Its debt is 46% of it.
+16. The country makes $28.3 billion a year, $51,208 for each person. The state takes in 36% of that and spends 37%. Its debt is 46% of it.
 
 ### The world around it
 

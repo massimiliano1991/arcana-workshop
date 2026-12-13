@@ -13,7 +13,7 @@ This is Denmark as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Social Democrats 21%; in government with it: Green Left (SF) 11%, Moderates 7.8%, Social Liberal Party (RV) 5.6%; backing it from outside: Red–Green Alliance (Ø) 6.1%, The Alternative (Å) 2.8%; in opposition: Venstre 9.5%, Danish People's Party (DF) 8.9%, Liberal Alliance (LA) 8.4%, Conservative People's Party 7.3%, Denmark Democrats 5.6%, others 5.6%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Denmark as a game we're building believes it will be on 1 January 2027, 
 
 12. 6.04 million people live there, 89% of them in cities. A woman has 1.5 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 220 people.
-14. Somebody with a job in a company earns about 590,000 DKK a year ($89,635) on average. 5.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1.8% a year. The money is the Danish krone, 6.58 for one US dollar. Its central bank keeps the interest rate at 2.1%.
+14. Somebody with a job in a company earns about 590,000 DKK a year ($89,589) on average. 5.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 1.7% a year. The money is the Danish krone, 6.58 for one US dollar. Its central bank keeps the interest rate at 2.1%.
 
 ### The state
 
-16. The country makes $470 billion a year, $77,521 for each person. The state takes in 50% of that and spends 47%. Its debt is 26% of it.
+16. The country makes $470 billion a year, $77,522 for each person. The state takes in 50% of that and spends 47%. Its debt is 26% of it.
 
 ### The world around it
 

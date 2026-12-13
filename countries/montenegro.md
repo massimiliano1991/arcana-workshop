@@ -13,7 +13,7 @@ This is Montenegro as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: Europe Now! (PES) 23%; in government with it: New Serb Democracy (NSD) 11%, Democratic Montenegro (DCG) 8.6%, Bosniak Party (BS) 7.4%, Socialist People's Party of Montenegro (SNP) 2.5%, Albanian Alternative (FSH) 2.5%, United Montenegro (UCG) 1.2%; backing it from outside: Civis 1.2%, LDSh 1.2%, New Democratic Force (FORCA) 1.2%, Democratic Union of Albanians (UDSh) 1.2%; in opposition: Democratic Party of Socialists of Montenegro (DPS) 20%, United Reform Action (URA) 4.9%, Social Democrats of Montenegro (SD) 3.7%, Democratic People's Party (DNP) 3.7%, Croatian Civic Initiative (HGI) 1.2%, others 4.9%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -31,13 +31,13 @@ This is Montenegro as a game we're building believes it will be on 1 January 202
 
 ### The state
 
-16. The country makes $9.34 billion a year, $14,890 for each person. The state takes in 36% of that and spends 41%. Its debt is 65% of it.
+16. The country makes $9.34 billion a year, $14,889 for each person. The state takes in 36% of that and spends 41%. Its debt is 65% of it.
 
 ### The world around it
 
 17. It has 2,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Defence: NATO; other clubs: EU candidates, Council of Europe.
+19. The pacts it is in. Defence: NATO; trade: CEFTA; other clubs: EU candidates, Council of Europe.
 20. Sanctions on it: Russia. Its own sanctions are on Iran, Venezuela, Russia and Belarus.
 
 ---

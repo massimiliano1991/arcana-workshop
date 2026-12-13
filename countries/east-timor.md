@@ -13,7 +13,7 @@ This is East Timor as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: National Congress for the Reconstruction of East Timor (CNRT) 48%; in government with it: Democratic Party (PD) 9.2%; in opposition: Revolutionary Front for an Independent East Timor (FRETILIN) 29%, Kmanek Haburas Unidade Nasional Timor Oan (KHUNTO) 7.7%, People's Liberation Party (PLP) 6.2%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, the middle class, country people and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, the middle class, country people, the military and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -27,7 +27,7 @@ This is East Timor as a game we're building believes it will be on 1 January 202
 12. 1.45 million people live there, 29% of them in cities. A woman has 2.4 children on average.
 13. People live to 69 on average. Out of 1,000 babies, 31 die before their first birthday. There is one doctor for every 1,300 people, and 22% have safe water at home.
 14. Somebody with a job in a company earns about $3,781 a year on average. 1.6% of the people who want a job don't have one. About 44% of the people live on less than $3 a day.
-15. Prices rise 0.3% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
+15. Prices rise 0.4% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 

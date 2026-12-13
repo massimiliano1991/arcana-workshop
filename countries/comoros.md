@@ -19,7 +19,7 @@ This is the Comoros as a game we're building believes it will be on 1 January 20
 
 8. It sells abroad about $173 million a year. Services: tourism; research. Goods: coffee, tea and cocoa.
 9. It buys abroad about $622 million a year. Goods: processed food; meat, milk and eggs; cement, glass and ceramics; cars and trucks; chemicals and plastics. Services: tourism; transport.
-10. It trades most with France, China, the United Arab Emirates, India and Turkey.
+10. It trades most with France, China, India, the United Arab Emirates and Turkey.
 11. The companies everybody there would name: MAMWE (electricity); Comores Telecom (phones and internet); AFG Bank Comores (banking, owned from Ivory Coast); Exim Bank Comores (banking); Société Nationale des Hydrocarbures Comores (fuel). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

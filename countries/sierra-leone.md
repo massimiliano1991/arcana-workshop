@@ -13,11 +13,11 @@ This is Sierra Leone as a game we're building believes it will be on 1 January 2
 ### Who has power
 
 6. Seats in parliament. Leading the government: Sierra Leone People's Party (SLPP) 54%; in opposition: All People's Congress (APC) 36%, others 9.4%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, city workers, the middle class and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, the military, city workers, the middle class and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $1.75 billion a year. Goods: iron ore; sand, stone and salt; gold; coffee, tea and cocoa; diamonds.
+8. It sells abroad about $1.74 billion a year. Goods: iron ore; sand, stone and salt; gold; coffee, tea and cocoa; diamonds.
 9. It buys abroad about $3.17 billion a year. Goods: machinery; processed food; chemicals and plastics; cereals; cars and trucks. Services: transport; business services.
 10. It trades most with China, India, the United States, the Netherlands and Turkey.
 11. The companies everybody there would name: Orange Sierra Leone (phones and internet); Africell Sierra Leone (phones and internet); Sierra Rutile (titanium minerals); Koidu Holdings (diamonds); EDSA Sierra Leone (electricity); Sierra Leone Commercial Bank (banking); Sierra Leone Brewery (beer); Sierra Leone Ports Authority (port). **Which one is missing, and which one shouldn't be here?**

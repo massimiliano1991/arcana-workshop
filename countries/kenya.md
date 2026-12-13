@@ -13,12 +13,12 @@ This is Kenya as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. Leading the government: United Democratic Alliance (UDA) 41%; in government with it: Orange Democratic Movement (ODM) 25%; in opposition: Jubilee Party (JP) 8%, Wiper Democratic Movement-Kenya (WDM-K) 7.4%, others 19%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, the middle class, country people and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, the middle class, the military, country people and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $19.9 billion a year. Services: business services; tourism. Goods: coffee, tea and cocoa; fruit and vegetables; processed food; chemicals and plastics; clothes and shoes.
-9. It buys abroad about $29.2 billion a year. Goods: fuels; chemicals and plastics; processed food; machinery; cars and trucks. Services: business services; transport.
+8. It sells abroad about $20.0 billion a year. Services: business services; tourism. Goods: coffee, tea and cocoa; fruit and vegetables; processed food; chemicals and plastics; clothes and shoes.
+9. It buys abroad about $29.4 billion a year. Goods: fuels; chemicals and plastics; processed food; machinery; cars and trucks. Services: business services; transport.
 10. It trades most with China, India, the United States, the United Kingdom and the United Arab Emirates.
 11. The companies everybody there would name: Safaricom (phones and internet, owned from South Africa); KCB Group (banking); Equity Group (banking); Kenya Power (electricity, owned by the state); East African Breweries (beer); KenGen (electricity, owned by the state); Kenya Airways (airline); Naivas (shops). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Kenya as a game we're building believes it will be on 1 January 2027, th
 
 12. 59.5 million people live there, 32% of them in cities. A woman has 3.0 children on average.
 13. People live to 64 on average. Out of 1,000 babies, 33 die before their first birthday. There is one doctor for every 3,500 people, and 26% have safe water at home.
-14. Somebody with a job in a company earns about 358,000 KES a year ($2,766) on average. 5.5% of the people who want a job don't have one. About 45% of the people live on less than $3 a day.
-15. Prices rise 4.3% a year. The money is the Kenyan shilling, 130 for one US dollar. Its central bank keeps the interest rate at 8.8%.
+14. Somebody with a job in a company earns about 360,000 KES a year ($2,782) on average. 5.5% of the people who want a job don't have one. About 45% of the people live on less than $3 a day.
+15. Prices rise 6.7% a year. The money is the Kenyan shilling, 130 for one US dollar. Its central bank keeps the interest rate at 8.8%.
 
 ### The state
 
-16. The country makes $138 billion a year, $2,305 for each person. The state takes in 20% of that and spends 26%. Its debt is 73% of it.
+16. The country makes $139 billion a year, $2,305 for each person. The state takes in 20% of that and spends 26%. Its debt is 73% of it.
 
 ### The world around it
 
 17. It has 25,000 soldiers.
-18. It isn't at war with any country. Armed groups: Al-Shabaab (about 520 fighters, they want land). About 66 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Al-Shabaab (about 520 fighters). About 66 people die in the fighting each year.
 19. The pacts it is in. Defence: US major non-NATO allies; trade: AfCFTA, East African Community, COMESA; other clubs: IGAD, African Union, Commonwealth.
 20. Sanctions on it: Sudan.
 

@@ -17,7 +17,7 @@ This is Nicaragua as a game we're building believes it will be on 1 January 2027
 
 ### What it lives on
 
-8. It sells abroad about $8.33 billion a year. Goods: clothes and shoes; gold; meat, milk and eggs; processed food; coffee, tea and cocoa. Services: tourism; business services.
+8. It sells abroad about $8.35 billion a year. Goods: clothes and shoes; gold; meat, milk and eggs; processed food; coffee, tea and cocoa. Services: tourism; business services.
 9. It buys abroad about $12.4 billion a year. Goods: chemicals and plastics; processed food; cars and trucks; fuels; yarn and fabric. Services: transport.
 10. It trades most with the United States, China, Mexico, Guatemala and Costa Rica.
 11. The companies everybody there would name: Banpro (banking); Claro Nicaragua (phones and internet, owned from Mexico); Compañía Cervecera de Nicaragua (beer); Flor de Caña (rum); BAC Nicaragua (banking, owned from Colombia); Grupo Pellas (a bit of everything). **Which one is missing, and which one shouldn't be here?**
@@ -26,18 +26,18 @@ This is Nicaragua as a game we're building believes it will be on 1 January 2027
 
 12. 7.16 million people live there, 60% of them in cities. A woman has 2.1 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 9 die before their first birthday. There is one doctor for every 1,500 people, and 54% have safe water at home.
-14. Somebody with a job in a company earns about 152,000 NIO a year ($4,142) on average. 5% of the people who want a job don't have one. About 6.6% of the people live on less than $3 a day.
-15. Prices rise 2.1% a year. The money is the Nicaraguan córdoba, 37 for one US dollar. Its central bank keeps the interest rate at 6%.
+14. Somebody with a job in a company earns about 152,000 NIO a year ($4,162) on average. 5% of the people who want a job don't have one. About 6.6% of the people live on less than $3 a day.
+15. Prices rise 3.9% a year. The money is the Nicaraguan córdoba, 37 for one US dollar. Its central bank keeps the interest rate at 6%.
 
 ### The state
 
-16. The country makes $22.4 billion a year, $3,120 for each person. The state takes in 30% of that and spends 26%. Its debt is 34% of it.
+16. The country makes $22.5 billion a year, $3,120 for each person. The state takes in 30% of that and spends 26%. Its debt is 34% of it.
 
 ### The world around it
 
 17. It has 12,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Trade: China's trade deals, US trade deals, Central American Common Market; other clubs: CELAC, SICA.
+19. The pacts it is in. Trade: China's trade deals, US trade deals, Central American Common Market; other clubs: CELAC, ALBA, SICA.
 20. Sanctions on it: the EU, Canada, Switzerland, the United Kingdom and the United States.
 
 ---

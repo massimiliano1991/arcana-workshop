@@ -13,12 +13,12 @@ This is Luxembourg as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: Christian Social People's Party (CSV) 35%; in government with it: Democratic Party (DP) 23%; in opposition: Luxembourg Socialist Workers' Party (LSAP) 20%, Alternative Democratic Reform Party (ADR) 8.3%, The Greens (Greens) 6.7%, Pirate Party Luxembourg (Pirates) 3.3%, The Left 3.3%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $198 billion a year. Services: banks and insurance; business services. Goods: chemicals and plastics.
-9. It buys abroad about $170 billion a year. Services: banks and insurance; business services.
+9. It buys abroad about $171 billion a year. Services: banks and insurance; business services.
 10. It trades most with Germany, the United Kingdom, France, the United States and Italy.
 11. The companies everybody there would name: ArcelorMittal (steel); Cactus (shops); Post Luxembourg (post and phones, owned by the state); SES (phones and internet); Spuerkeess (banking, owned by the state); Cargolux (air freight); Luxair (airline, owned by the state); BGL BNP Paribas (banking, owned from France). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Luxembourg as a game we're building believes it will be on 1 January 202
 
 12. 693,000 people live there, 95% of them in cities. A woman has 1.4 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 340 people.
-14. Somebody with a job in a company earns about 114,000 EUR a year ($129,774) on average. 6.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.4% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 114,000 EUR a year ($129,723) on average. 6.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.3% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $102 billion a year, $146,817 for each person. The state takes in 47% of that and spends 49%. Its debt is 27% of it.
+16. The country makes $102 billion a year, $146,819 for each person. The state takes in 47% of that and spends 49%. Its debt is 27% of it.
 
 ### The world around it
 

@@ -13,7 +13,7 @@ This is Papua New Guinea as a game we're building believes it will be on 1 Janua
 ### Who has power
 
 6. Seats in parliament. Leading the government: Pangu Pati 36%; in government with it: United Resources Party (URP) 10%, National Alliance Party (NA) 3.4%, People's Party (PP) 3.4%, Social Democratic Party (SDP) 3.4%, People's First Party (PFP) 3.4%, National Party (NP) 2.6%, Papua New Guinea Party (PNGP) 2.6% and smaller ones; backing it from outside: Liberal Party 1.7%; in opposition: People's National Congress (PNC) 11%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, country people, the middle class and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, country people, the middle class, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 

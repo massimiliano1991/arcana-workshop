@@ -13,7 +13,7 @@ This is Serbia as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. In the government: Student List (SL) 56%; in opposition: Serbian Progressive Party (United Serbia list) (SNS) 41%, others 2.8%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -37,7 +37,7 @@ This is Serbia as a game we're building believes it will be on 1 January 2027, t
 
 17. It has 25,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Trade: Eurasian trade deals, China's trade deals; other clubs: EU candidates, Council of Europe.
+19. The pacts it is in. Trade: Eurasian trade deals, CEFTA, China's trade deals; other clubs: EU candidates, Council of Europe.
 20. Nobody has sanctions on it. Its own sanctions are on Kosovo.
 
 ---

@@ -13,7 +13,7 @@ This is Iraq as a game we're building believes it will be on 1 January 2027, the
 ### Who has power
 
 6. Seats in parliament. In the government: Reconstruction and Development Coalition (RDC) 14%, State of Law Coalition (State of Law) 8.8%, Al-Sadiqoun Bloc (Al Sadiqoun) 8.2%, Progress Party (Taqaddum) 8.2%, Kurdistan Democratic Party (KDP) 7.9%, Badr Organization 5.5%, Patriotic Union of Kurdistan (PUK) 4.5% and smaller ones; backing it from outside: Alliance of Nation State Forces 5.5%, Al-Asas Alliance 2.4%, Tasmim Alliance 1.8%, Huqouq Movement 1.8%; in opposition: Al-Siyadah 2.4%, Ishraqat Kanoon 2.4%, Services Alliance 1.5%, National Stance Movement 1.5%, National Determination Alliance 1.2%, Good News, Iraq 1.2%, Kurdistan Islamic Union (KIU) 1.2% and smaller ones.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -35,8 +35,8 @@ This is Iraq as a game we're building believes it will be on 1 January 2027, the
 
 ### The world around it
 
-17. It has 573,000 soldiers.
-18. It isn't at war with any country. Armed groups: Islamic State (about 2,300 fighters, they want land). About 290 people die in the fighting each year.
+17. It has 200,000 soldiers.
+18. It isn't at war with any country. Armed groups: Islamic State (about 1,500 fighters). About 290 people die in the fighting each year.
 19. The pacts it is in. Defence: Arab joint defence; trade: Arab free trade area; other clubs: OPEC+, OIC, OPEC, Arab League.
 20. Sanctions on it: the UN, the United States and Israel. Its own sanctions are on Israel.
 

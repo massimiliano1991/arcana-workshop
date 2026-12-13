@@ -13,12 +13,12 @@ This is Brazil as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: Workers' Party with PCdoB and PV (PT) 17%; in government with it: Brazilian Socialist Party (PSB) 2.9%, PSOL and Rede 2.9%, Democratic Labour Party (PDT) 1.2%; in opposition: Liberal Party (PL) 24%, Brazil Union (União) 9%, Social Democratic Party (PSD) 8.4%, Progressive Party (PP) 8%, Republicans 8%, Brazilian Democratic Movement (MDB) 7%, Podemos 5.3% and smaller ones.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, city workers, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $408 billion a year. Goods: oilseeds; crude oil; processed food; iron ore; meat, milk and eggs. Services: business services; tourism.
-9. It buys abroad about $408 billion a year. Goods: chemicals and plastics; machinery; cars and trucks; medicines and vaccines; electronics. Services: business services; tourism.
+9. It buys abroad about $407 billion a year. Goods: chemicals and plastics; machinery; cars and trucks; medicines and vaccines; electronics. Services: business services; tourism.
 10. It trades most with China, the United States, Argentina, Germany and India.
 11. The companies everybody there would name: Petrobras (oil and gas, owned by the state); Vale (iron ore); Itaú Unibanco (banking); Banco do Brasil (banking, owned by the state); JBS (meat); Ambev (beer); Bradesco (banking); Embraer (aircraft). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Brazil as a game we're building believes it will be on 1 January 2027, t
 
 12. 214 million people live there, 88% of them in cities. A woman has 1.6 children on average.
 13. People live to 77 on average. Out of 1,000 babies, 11 die before their first birthday. There is one doctor for every 420 people, and 89% have safe water at home.
-14. Somebody with a job in a company earns about 42,800 BRL a year ($8,220) on average. 6% of the people who want a job don't have one. About 3% of the people live on less than $3 a day.
-15. Prices rise 5.1% a year. The money is the Brazilian real, 5.21 for one US dollar. Its central bank keeps the interest rate at 13.8%.
+14. Somebody with a job in a company earns about 42,700 BRL a year ($8,208) on average. 6% of the people who want a job don't have one. About 3% of the people live on less than $3 a day.
+15. Prices rise 4.5% a year. The money is the Brazilian real, 5.21 for one US dollar. Its central bank keeps the interest rate at 13.8%.
 
 ### The state
 
-16. The country makes $2.31 trillion a year, $10,679 for each person. The state takes in 40% of that and spends 46%. Its debt is 95% of it.
+16. The country makes $2.30 trillion a year, $10,679 for each person. The state takes in 40% of that and spends 46%. Its debt is 95% of it.
 
 ### The world around it
 

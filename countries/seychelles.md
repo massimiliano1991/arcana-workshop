@@ -13,7 +13,7 @@ This is Seychelles as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: United Seychelles (US) 56%; in opposition: Linyon Demokratik Seselwa (LDS) 44%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, civil servants and country people. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, civil servants, country people and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -31,7 +31,7 @@ This is Seychelles as a game we're building believes it will be on 1 January 202
 
 ### The state
 
-16. The country makes $2.41 billion a year, $17,671 for each person. The state takes in 36% of that and spends 37%. Its debt is 51% of it.
+16. The country makes $2.41 billion a year, $17,672 for each person. The state takes in 36% of that and spends 37%. Its debt is 51% of it.
 
 ### The world around it
 

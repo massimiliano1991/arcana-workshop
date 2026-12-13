@@ -13,7 +13,7 @@ This is Fiji as a game we're building believes it will be on 1 January 2027, the
 ### Who has power
 
 6. Seats in parliament. Leading the government: People's Alliance (PA) 38%; in government with it: National Federation Party (NFP) 9.1%, Social Democratic Liberal Party (SODELPA) 5.5%; in opposition: People First Party (PFP) 18%, others 29%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -31,7 +31,7 @@ This is Fiji as a game we're building believes it will be on 1 January 2027, the
 
 ### The state
 
-16. The country makes $6.21 billion a year, $6,622 for each person. The state takes in 29% of that and spends 31%. Its debt is 78% of it.
+16. The country makes $6.20 billion a year, $6,622 for each person. The state takes in 29% of that and spends 31%. Its debt is 78% of it.
 
 ### The world around it
 

@@ -17,8 +17,8 @@ This is Iceland as a game we're building believes it will be on 1 January 2027, 
 
 ### What it lives on
 
-8. It sells abroad about $15.0 billion a year. Services: tourism; transport. Goods: refined metals; fish; processed food; medical and precision instruments.
-9. It buys abroad about $16.5 billion a year. Goods: electronics; fuels; motors, cables and solar panels; cars and trucks; processed food. Services: tourism; business services.
+8. It sells abroad about $15.1 billion a year. Services: tourism; transport. Goods: refined metals; fish; processed food; medical and precision instruments.
+9. It buys abroad about $16.6 billion a year. Goods: electronics; fuels; motors, cables and solar panels; cars and trucks; processed food. Services: tourism; business services.
 10. It trades most with the United States, the United Kingdom, Germany, Norway and the Netherlands.
 11. The companies everybody there would name: Landsvirkjun (electricity, owned by the state); Icelandair (airline); Alcoa Fjarðaál (aluminium, owned from the United States); Norðurál (aluminium, owned from the United States); Samherji (fish); Landsbankinn (banking, owned by the state); Bónus (shops); Arion banki (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Iceland as a game we're building believes it will be on 1 January 2027, 
 
 12. 405,000 people live there, 94% of them in cities. A woman has 1.5 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 230 people.
-14. Somebody with a job in a company earns about 13.3 million ISK a year ($110,123) on average. 3.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 4.2% a year. The money is the Icelandic króna, 120 for one US dollar. Its central bank keeps the interest rate at 8%.
+14. Somebody with a job in a company earns about 13.3 million ISK a year ($110,518) on average. 3.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 5.7% a year. The money is the Icelandic króna, 120 for one US dollar. Its central bank keeps the interest rate at 8%.
 
 ### The state
 
-16. The country makes $39.3 billion a year, $96,304 for each person. The state takes in 45% of that and spends 47%. Its debt is 57% of it.
+16. The country makes $39.4 billion a year, $96,312 for each person. The state takes in 45% of that and spends 47%. Its debt is 57% of it.
 
 ### The world around it
 

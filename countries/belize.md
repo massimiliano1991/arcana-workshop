@@ -13,7 +13,7 @@ This is Belize as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: People's United Party (PUP) 84%; in opposition: United Democratic Party (UDP) 16%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, civil servants and country people. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, civil servants and country people. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,7 +26,7 @@ This is Belize as a game we're building believes it will be on 1 January 2027, t
 
 12. 433,000 people live there, 42% of them in cities. A woman has 2.0 children on average.
 13. People live to 74 on average. Out of 1,000 babies, 10 die before their first birthday. There is one doctor for every 920 people, and 54% have safe water at home.
-14. Somebody with a job in a company earns about 19,600 BZD a year ($9,823) on average. 8.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 19,600 BZD a year ($9,822) on average. 8.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 1.1% a year. The money is the Belize dollar, 2.00 for one US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state

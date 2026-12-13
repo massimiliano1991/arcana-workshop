@@ -13,7 +13,7 @@ This is Malaysia as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Pakatan Harapan (PH) 34%; in government with it: Barisan Nasional (BN) 14%, Gabungan Parti Sarawak (GPS) 11%, Gabungan Rakyat Sabah (GRS) 3.2%, Sabah Heritage Party (WARISAN) 1.4%; backing it from outside: Bersatu (MPs backing the government) 2.8%, others 5.5%; in opposition: Pan-Malaysian Islamic Party (PAS) 20%, Malaysian United Indigenous Party (opposition MPs) (Bersatu) 6%, National Vision Party (WAWASAN) 2.8%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Malaysia as a game we're building believes it will be on 1 January 2027,
 
 12. 36.7 million people live there, 77% of them in cities. A woman has 1.5 children on average.
 13. People live to 77 on average. Out of 1,000 babies, 6 die before their first birthday. There is one doctor for every 430 people, and 95% have safe water at home.
-14. Somebody with a job in a company earns about 45,500 MYR a year ($11,168) on average. 3.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1.5% a year. The money is the Malaysian ringgit, 4.07 for one US dollar. Its central bank keeps the interest rate at 2.8%.
+14. Somebody with a job in a company earns about 45,500 MYR a year ($11,179) on average. 3.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 1.9% a year. The money is the Malaysian ringgit, 4.07 for one US dollar. Its central bank keeps the interest rate at 2.8%.
 
 ### The state
 
-16. The country makes $477 billion a year, $12,987 for each person. The state takes in 22% of that and spends 25%. Its debt is 71% of it.
+16. The country makes $478 billion a year, $12,987 for each person. The state takes in 22% of that and spends 25%. Its debt is 71% of it.
 
 ### The world around it
 

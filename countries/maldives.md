@@ -13,11 +13,11 @@ This is the Maldives as a game we're building believes it will be on 1 January 2
 ### Who has power
 
 6. Seats in parliament. Leading the government: People's National Congress (PNC) 80%; in opposition: Maldivian Democratic Party (MDP) 14%, Maldives Development Alliance (MDA) 2.2%, Jumhooree Party (JP) 1.1%, Maldives National Party (MNP) 1.1%, others 2.2%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, civil servants and country people. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, civil servants and country people. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $5.82 billion a year. Services: tourism; transport. Goods: fish.
+8. It sells abroad about $5.83 billion a year. Services: tourism; transport. Goods: fish.
 9. It buys abroad about $5.85 billion a year. Goods: fuels; processed food; machinery; chemicals and plastics; electronics. Services: transport; business services.
 10. It trades most with China, India, the United Kingdom, the United Arab Emirates and Thailand.
 11. The companies everybody there would name: STELCO (electricity, owned by the state); Dhiraagu (phones and internet, owned from Bahrain); Bank of Maldives (banking, owned by the state); Maldivian (airline, owned by the state); Maldives Ports Limited (port); State Trading Organization (shops and fuel); Villa Group (resorts); Ooredoo Maldives (phones and internet, owned from Qatar). **Which one is missing, and which one shouldn't be here?**
@@ -26,12 +26,12 @@ This is the Maldives as a game we're building believes it will be on 1 January 2
 
 12. 533,000 people live there, 43% of them in cities. A woman has 1.5 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 450 people, and 88% have safe water at home.
-14. Somebody with a job in a company earns about 169,000 MVR a year ($10,959) on average. 4.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 169,000 MVR a year ($10,958) on average. 4.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 4% a year. The money is the Maldivian rufiyaa, 15 for one US dollar. Its central bank keeps the interest rate at 7%.
 
 ### The state
 
-16. The country makes $8.03 billion a year, $14,968 for each person. The state takes in 43% of that and spends 46%. Its debt is 127% of it.
+16. The country makes $8.03 billion a year, $14,969 for each person. The state takes in 43% of that and spends 46%. Its debt is 127% of it.
 
 ### The world around it
 

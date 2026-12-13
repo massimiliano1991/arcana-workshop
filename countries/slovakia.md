@@ -13,7 +13,7 @@ This is Slovakia as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Direction - Slovak Social Democracy (Smer) 27%; in government with it: Voice - Social Democracy (Hlas) 17%, Slovak National Party (SNS) 3.3%; in opposition: Progressive Slovakia (PS) 22%, Christian Democratic Movement (KDH) 8%, Slovakia (OLaNO and Friends) 6.7%, Freedom and Solidarity (SaS) 6.7%, others 9.3%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, civil servants and city workers. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, civil servants, city workers and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Slovakia as a game we're building believes it will be on 1 January 2027,
 
 12. 5.44 million people live there, 53% of them in cities. A woman has 1.6 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 270 people.
-14. Somebody with a job in a company earns about 25,200 EUR a year ($28,632) on average. 5.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 4% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 25,200 EUR a year ($28,582) on average. 5.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.4% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $157 billion a year, $28,577 for each person. The state takes in 43% of that and spends 47%. Its debt is 62% of it.
+16. The country makes $156 billion a year, $28,575 for each person. The state takes in 43% of that and spends 47%. Its debt is 62% of it.
 
 ### The world around it
 

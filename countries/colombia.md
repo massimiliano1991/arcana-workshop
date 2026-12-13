@@ -13,12 +13,12 @@ This is Colombia as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. In the government: Democratic Centre (CD) 16%, Liberal Party (PL) 13%, Conservative Party (CP) 11%, Union Party for the People 7.1%, Radical Change (CR) 6.6%; in opposition: Historic Pact 22%, Green Alliance (AV) 4.4%, others 19%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, city workers, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $71.1 billion a year. Goods: crude oil; coal; gold; coffee, tea and cocoa; chemicals and plastics. Services: tourism; transport.
-9. It buys abroad about $88.9 billion a year. Goods: chemicals and plastics; electronics; cars and trucks; machinery; medicines and vaccines. Services: tourism; transport.
+8. It sells abroad about $71.3 billion a year. Goods: crude oil; coal; gold; coffee, tea and cocoa; chemicals and plastics. Services: tourism; transport.
+9. It buys abroad about $89.1 billion a year. Goods: chemicals and plastics; electronics; cars and trucks; machinery; medicines and vaccines. Services: tourism; transport.
 10. It trades most with the United States, China, India, Brazil and Mexico.
 11. The companies everybody there would name: Ecopetrol (oil, owned by the state); Bancolombia (banking); Grupo Aval (banking); Grupo Éxito (shops, owned from El Salvador); Bavaria (beer, owned from Belgium); Cerrejón (coal, owned from Switzerland); Grupo Nutresa (food); Claro Colombia (phones and internet, owned from Mexico); Avianca (airline). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Colombia as a game we're building believes it will be on 1 January 2027,
 
 12. 54.3 million people live there, 79% of them in cities. A woman has 1.6 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 10 die before their first birthday. There is one doctor for every 400 people, and 74% have safe water at home.
-14. Somebody with a job in a company earns about 36.3 million COP a year ($10,905) on average. 8.3% of the people who want a job don't have one. About 8.5% of the people live on less than $3 a day.
-15. Prices rise 5.2% a year. The money is the Colombian peso, 3,330 for one US dollar. Its central bank keeps the interest rate at 12.3%.
+14. Somebody with a job in a company earns about 36.3 million COP a year ($10,928) on average. 8.3% of the people who want a job don't have one. About 8.5% of the people live on less than $3 a day.
+15. Prices rise 6.1% a year. The money is the Colombian peso, 3,330 for one US dollar. Its central bank keeps the interest rate at 12.3%.
 
 ### The state
 
-16. The country makes $464 billion a year, $8,461 for each person. The state takes in 34% of that and spends 39%. Its debt is 61% of it.
+16. The country makes $464 billion a year, $8,462 for each person. The state takes in 34% of that and spends 39%. Its debt is 61% of it.
 
 ### The world around it
 
 17. It has 260,000 soldiers.
-18. It isn't at war with any country. Armed groups: ELN and FARC dissidents (about 14,000 fighters, they want land). About 600 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: ELN, FARC dissidents and the Gulf Clan (about 28,000 fighters). About 600 people die in the fighting each year.
 19. The pacts it is in. Defence: Rio Treaty, Shield of the Americas, US major non-NATO allies; trade: Pacific Alliance, US trade deals, Andean Community; other clubs: CELAC, OECD, OAS.
 20. Sanctions on it: Ecuador. Its own sanctions are on Ecuador.
 

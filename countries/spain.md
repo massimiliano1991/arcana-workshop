@@ -13,12 +13,12 @@ This is Spain as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. Leading the government: Spanish Socialist Workers' Party (PSOE) 33%; in government with it: Broad Front (FA) 2.9%; backing it from outside: Republican Left of Catalonia (ERC) 3.1%, EH Bildu 2%; in opposition: People's Party (PP) 38%, Vox 15%, Together for Catalonia (Junts) 1.4%, Adelante Andalucía (AA) 1.1%, others 3.4%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $675 billion a year. Goods: cars and trucks; chemicals and plastics; processed food; medicines and vaccines; fruit and vegetables. Services: tourism; business services.
-9. It buys abroad about $631 billion a year. Goods: cars and trucks; chemicals and plastics; crude oil; medicines and vaccines; machinery. Services: business services; tourism.
+9. It buys abroad about $632 billion a year. Goods: cars and trucks; chemicals and plastics; crude oil; medicines and vaccines; machinery. Services: business services; tourism.
 10. It trades most with France, Germany, Italy, the United Kingdom and the United States.
 11. The companies everybody there would name: Banco Santander (banking); Inditex (clothes); Iberdrola (electricity); Telefónica (phones and internet); Repsol (oil and gas); Mercadona (shops); BBVA (banking); CaixaBank (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Spain as a game we're building believes it will be on 1 January 2027, th
 
 12. 47.8 million people live there, 81% of them in cities. A woman has 1.2 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 230 people.
-14. Somebody with a job in a company earns about 38,800 EUR a year ($44,035) on average. 10% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.8% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 38,900 EUR a year ($44,130) on average. 10% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.7% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $1.92 trillion a year, $40,008 for each person. The state takes in 44% of that and spends 46%. Its debt is 101% of it.
+16. The country makes $1.92 trillion a year, $40,009 for each person. The state takes in 44% of that and spends 46%. Its debt is 101% of it.
 
 ### The world around it
 

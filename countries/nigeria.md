@@ -13,12 +13,12 @@ This is Nigeria as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: All Progressives Congress (APC) 67%; in opposition: People's Democratic Party (PDP) 20%, Labour Party (LP) 6.1%, New Nigeria People's Party (NNPP) 4.2%, All Progressives Grand Alliance (APGA) 1.4%, others 1.1%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $67.0 billion a year. Goods: crude oil; natural gas; fuels; coffee, tea and cocoa. Services: transport.
-9. It buys abroad about $66.6 billion a year. Goods: fuels; chemicals and plastics; cars and trucks; machinery; processed food. Services: tourism; transport.
+8. It sells abroad about $65.9 billion a year. Goods: crude oil; natural gas; fuels; coffee, tea and cocoa. Services: transport.
+9. It buys abroad about $65.3 billion a year. Goods: fuels; chemicals and plastics; cars and trucks; machinery; processed food. Services: tourism; transport.
 10. It trades most with China, the United States, India, the United Kingdom and Spain.
 11. The companies everybody there would name: Dangote Group (cement and fuel); NNPC (oil, owned by the state); MTN Nigeria (phones and internet, owned from South Africa); Airtel Nigeria (phones and internet, owned from India); Zenith Bank (banking); Access Bank (banking); Nigerian Breweries (beer, owned from the Netherlands); BUA Group (cement and food). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Nigeria as a game we're building believes it will be on 1 January 2027, 
 
 12. 246 million people live there, 64% of them in cities. A woman has 4.1 children on average.
 13. People live to 55 on average. Out of 1,000 babies, 67 die before their first birthday. There is one doctor for every 2,600 people, and 30% have safe water at home.
-14. Somebody with a job in a company earns about 2.07 million NGN a year ($1,559) on average. 3% of the people who want a job don't have one. About 42% of the people live on less than $3 a day.
-15. Prices rise 23.3% a year. The money is the Nigerian naira, 1,330 for one US dollar. Its central bank keeps the interest rate at 23%.
+14. Somebody with a job in a company earns about 2.04 million NGN a year ($1,535) on average. 3.1% of the people who want a job don't have one. About 42% of the people live on less than $3 a day.
+15. Prices rise 15.6% a year. The money is the Nigerian naira, 1,330 for one US dollar. Its central bank keeps the interest rate at 23%.
 
 ### The state
 
-16. The country makes $305 billion a year, $1,188 for each person. The state takes in 15% of that and spends 16%. Its debt is 37% of it.
+16. The country makes $301 billion a year, $1,187 for each person. The state takes in 15% of that and spends 15%. Its debt is 37% of it.
 
 ### The world around it
 
 17. It has 140,000 soldiers.
-18. It isn't at war with any country. Armed groups: Boko Haram and Islamic State (about 9,000 fighters, they want land). About 2,300 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Boko Haram and Islamic State (about 9,000 fighters). About 2,300 people die in the fighting each year.
 19. The pacts it is in. Defence: ECOWAS defence; trade: AfCFTA, ECOWAS; other clubs: OPEC+, Gas exporters (GECF), OIC, African Union, OPEC and 1 more.
 20. Nobody has sanctions on it.
 

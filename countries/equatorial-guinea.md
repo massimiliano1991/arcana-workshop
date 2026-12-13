@@ -17,8 +17,8 @@ This is Equatorial Guinea as a game we're building believes it will be on 1 Janu
 
 ### What it lives on
 
-8. It sells abroad about $6.31 billion a year. Goods: crude oil; natural gas; chemicals and plastics; fuels. Services: banks and insurance; transport.
-9. It buys abroad about $3.69 billion a year. Goods: machinery; processed food; chemicals and plastics; drinks and tobacco; meat, milk and eggs. Services: banks and insurance; transport.
+8. It sells abroad about $6.32 billion a year. Goods: crude oil; natural gas; chemicals and plastics; fuels. Services: banks and insurance; transport.
+9. It buys abroad about $3.70 billion a year. Goods: machinery; processed food; chemicals and plastics; drinks and tobacco; meat, milk and eggs. Services: banks and insurance; transport.
 10. It trades most with China, Spain, India, the Netherlands and the United States.
 11. The companies everybody there would name: GEPetrol (oil); Sonagas (gas); Chevron Equatorial Guinea (oil); EG LNG (gas); SEGESA (electricity); GETESA (phones and internet); CEIBA Intercontinental (airline). **Which one is missing, and which one shouldn't be here?**
 

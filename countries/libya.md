@@ -5,14 +5,14 @@ This is Libya as a game we're building believes it will be on 1 January 2027, th
 ### How it is run
 
 1. Nobody has voted for whoever governs today, or the vote is many years old. (If that is wrong, tell us how it is.)
-2. The leader makes the laws. The government answers to the leader, not to parliament.
+2. The House of Representatives passes the laws, and rival authorities dispute how far they reach.
 3. The judges depend on whoever governs. The army takes its orders from the government.
 4. More than one party is allowed. The government controls much of the press. About 70 people in 100 are afraid to say what they think of the government.
 5. No date has been set for the next vote that decides who leads.
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 94%; in opposition: independents, against 5.9%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the military, the middle class, city workers, business owners and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
@@ -25,9 +25,9 @@ This is Libya as a game we're building believes it will be on 1 January 2027, th
 ### Life there
 
 12. 7.60 million people live there, 88% of them in cities. A woman has 2.2 children on average.
-13. People live to 76 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 490 people, and 84% have safe water at home.
+13. People live to 75 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 490 people, and 84% have safe water at home.
 14. Somebody with a job in a company earns about 49,700 LYD a year ($7,783) on average. 19% of the people who want a job don't have one. About 1.2% of the people live on less than $3 a day.
-15. Prices rise 1.7% a year. The money is the Libyan dinar, 6.38 for one US dollar. Its central bank keeps the interest rate at 3%.
+15. Prices rise 1.8% a year. The money is the Libyan dinar, 6.38 for one US dollar. Its central bank keeps the interest rate at 3%.
 
 ### The state
 
@@ -36,7 +36,7 @@ This is Libya as a game we're building believes it will be on 1 January 2027, th
 ### The world around it
 
 17. It has 45,000 soldiers.
-18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
+18. It isn't at war with any country. Armed groups: Haftar's army (about 60,000 fighters, against the government, holding 70% of the land under a truce). About 40 people die in the fighting each year.
 19. The pacts it is in. Defence: Turkey-Libya; trade: Arab free trade area, COMESA; other clubs: OPEC+, Gas exporters (GECF), Arab Maghreb Union, OIC, African Union and 2 more.
 20. Sanctions on it: the UN.
 

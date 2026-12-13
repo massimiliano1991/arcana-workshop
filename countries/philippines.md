@@ -13,12 +13,12 @@ This is the Philippines as a game we're building believes it will be on 1 Januar
 ### Who has power
 
 6. Seats in parliament. Leading the government: Partido Federal ng Pilipinas (PFP) 8.5%; in government with it: Lakas-CMD party 32%, National Unity Party (NUP) 10%, Nationalist People's Coalition (NPC) 9.8%, Nacionalista Party (NP) 6.9%; in opposition: Liberal Party (LP) 1.9%, others 30%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $101 billion a year. Goods: electronics; semiconductors; motors, cables and solar panels; processed food; chemicals and plastics. Services: business services; tourism.
-9. It buys abroad about $164 billion a year. Goods: chemicals and plastics; semiconductors; electronics; processed food; fuels. Services: tourism; business services.
+8. It sells abroad about $102 billion a year. Goods: electronics; semiconductors; motors, cables and solar panels; processed food; chemicals and plastics. Services: business services; tourism.
+9. It buys abroad about $166 billion a year. Goods: chemicals and plastics; semiconductors; electronics; processed food; fuels. Services: tourism; business services.
 10. It trades most with China, the United States, Singapore, Japan and South Korea.
 11. The companies everybody there would name: San Miguel Corporation (beer and food); SM Investments (shops); Ayala Corporation (banking); Jollibee Foods (fast food); Meralco (electricity); PLDT (phones and internet); BDO Unibank (banking); Globe Telecom (phones and internet). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is the Philippines as a game we're building believes it will be on 1 Januar
 
 12. 118 million people live there, 56% of them in cities. A woman has 1.8 children on average.
 13. People live to 70 on average. Out of 1,000 babies, 20 die before their first birthday. There is one doctor for every 1,300 people, and 48% have safe water at home.
-14. Somebody with a job in a company earns about 305,000 PHP a year ($4,872) on average. 2.2% of the people who want a job don't have one. About 5.2% of the people live on less than $3 a day.
-15. Prices rise 1.8% a year. The money is the Philippine peso, 63 for one US dollar. Its central bank keeps the interest rate at 5.5%.
+14. Somebody with a job in a company earns about 309,000 PHP a year ($4,926) on average. 2.2% of the people who want a job don't have one. About 5.2% of the people live on less than $3 a day.
+15. Prices rise 6.4% a year. The money is the Philippine peso, 63 for one US dollar. Its central bank keeps the interest rate at 5.5%.
 
 ### The state
 
-16. The country makes $492 billion a year, $4,145 for each person. The state takes in 21% of that and spends 25%. Its debt is 60% of it.
+16. The country makes $496 billion a year, $4,147 for each person. The state takes in 22% of that and spends 26%. Its debt is 60% of it.
 
 ### The world around it
 
 17. It has 145,000 soldiers.
-18. It isn't at war with any country. Armed groups: Communists and jihadists (about 2,000 fighters, they want land). About 200 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Communists and jihadists (about 2,000 fighters). About 200 people die in the fighting each year.
 19. The pacts it is in. Defence: US-Philippines, Australia-Philippines, Japan-Philippines, US major non-NATO allies; trade: Pax Silica, RCEP, China's trade deals, India's trade deals, ASEAN free trade area; other clubs: APEC, ASEAN.
 20. Sanctions on it: China.
 

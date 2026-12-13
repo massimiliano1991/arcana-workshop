@@ -13,12 +13,12 @@ This is Uzbekistan as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: Movement of Entrepreneurs and Businesspeople - Liberal... (UzLiDeP) 43%; in government with it: Milliy Tiklanish Democratic Party (O'zMTDP) 19%, Social Democratic Party ("Adolat" SDP) 14%, People's Democratic Party (XDP) 13%, Ecological Party (O'EP) 11%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $33.2 billion a year. Goods: gold; yarn and fabric; refined metals; fruit and vegetables; clothes and shoes. Services: tourism; transport.
-9. It buys abroad about $53.8 billion a year. Goods: machinery; cars and trucks; chemicals and plastics; processed food; steel. Services: tourism; transport.
+8. It sells abroad about $33.1 billion a year. Goods: gold; yarn and fabric; refined metals; fruit and vegetables; clothes and shoes. Services: tourism; transport.
+9. It buys abroad about $53.7 billion a year. Goods: machinery; cars and trucks; chemicals and plastics; processed food; steel. Services: tourism; transport.
 10. It trades most with China, Russia, Turkey, Kazakhstan and India.
 11. The companies everybody there would name: Uzbekneftegaz (gas, owned by the state); NMMC (gold, owned by the state); Almalyk MMC (copper, owned by the state); UzAuto Motors (cars, owned by the state); Uzbekistan Railways (railways); National Bank of Uzbekistan (banking); Uzbekistan Airways (airline); Uztelecom (phones and internet). **Which one is missing, and which one shouldn't be here?**
 

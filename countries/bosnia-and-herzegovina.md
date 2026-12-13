@@ -13,7 +13,7 @@ This is Bosnia and Herzegovina as a game we're building believes it will be on 1
 ### Who has power
 
 6. Seats in parliament. In the government: Alliance of Independent Social Democrats (SNSD) 14%, Social Democratic Party of Bosnia and Herzegovina (SDP BiH) 12%, Croatian Democratic Union of Bosnia and Herzegovina (HDZ BiH) 9.5%, People and Justice (NiP) 4.8%, Our Party (NS) 2.4%; in opposition: Party of Democratic Action (SDA) 21%, Party for Bosnia and Herzegovina (SBiH) 7.1%, Safe Srpska Movement (PSS) 4.8%, Serb Democratic Party (SDS) 4.8%, Democratic Front (DF) 4.8%, Croatian Five (HP) 2.4%, People's European Union of Bosnia and Herzegovina (NES) 2.4% and smaller ones.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,18 +26,18 @@ This is Bosnia and Herzegovina as a game we're building believes it will be on 1
 
 12. 3.09 million people live there, 53% of them in cities. A woman has 1.5 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 390 people, and 86% have safe water at home.
-14. Somebody with a job in a company earns about 23,300 BAM a year ($13,512) on average. 11% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.9% a year. The money is the convertible mark, 1.72 for one US dollar. Its central bank keeps the interest rate at 2.6%.
+14. Somebody with a job in a company earns about 23,200 BAM a year ($13,498) on average. 11% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.6% a year. The money is the convertible mark, 1.72 for one US dollar. Its central bank keeps the interest rate at 2.6%.
 
 ### The state
 
-16. The country makes $33.3 billion a year, $10,666 for each person. The state takes in 39% of that and spends 41%. Its debt is 29% of it.
+16. The country makes $33.2 billion a year, $10,666 for each person. The state takes in 39% of that and spends 41%. Its debt is 29% of it.
 
 ### The world around it
 
 17. It has 10,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Other clubs: EU candidates, Council of Europe.
+19. The pacts it is in. Trade: CEFTA; other clubs: EU candidates, Council of Europe.
 20. Sanctions on it: Austria, Germany, the United Kingdom and the United States.
 
 ---

@@ -18,7 +18,7 @@ This is Mauritius as a game we're building believes it will be on 1 January 2027
 ### What it lives on
 
 8. It sells abroad about $6.67 billion a year. Services: tourism; business services. Goods: processed food; clothes and shoes; furniture and household goods; fertilisers; chemicals and plastics.
-9. It buys abroad about $9.21 billion a year. Goods: fuels; processed food; cars and trucks; chemicals and plastics; electronics. Services: transport; tourism.
+9. It buys abroad about $9.22 billion a year. Goods: fuels; processed food; cars and trucks; chemicals and plastics; electronics. Services: transport; tourism.
 10. It trades most with France, the United Kingdom, China, India and South Africa.
 11. The companies everybody there would name: Mauritius Commercial Bank (banking); State Bank of Mauritius (banking, owned by the state); CEB Central Electricity Board (electricity, owned by the state); Air Mauritius (airline); Mauritius Telecom (phones and internet); IBL Group (a bit of everything); Rogers (a bit of everything); Sun Resorts (hotels). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Mauritius as a game we're building believes it will be on 1 January 2027
 
 12. 1.26 million people live there, 39% of them in cities. A woman has 1.2 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 13 die before their first birthday. There is one doctor for every 700 people, and 79% have safe water at home.
-14. Somebody with a job in a company earns about 529,000 MUR a year ($11,114) on average. 5.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.8% a year. The money is the Mauritian rupee, 48 for one US dollar. Its central bank keeps the interest rate at 4.8%.
+14. Somebody with a job in a company earns about 530,000 MUR a year ($11,130) on average. 5.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 4.4% a year. The money is the Mauritian rupee, 48 for one US dollar. Its central bank keeps the interest rate at 4.8%.
 
 ### The state
 

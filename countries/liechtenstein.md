@@ -26,12 +26,12 @@ This is Liechtenstein as a game we're building believes it will be on 1 January 
 
 12. 40,500 people live there, 15% of them in cities. A woman has 1.5 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 290 people.
-14. Somebody with a job in a company earns about 154,000 CHF a year ($184,379) on average. 2.1% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 154,000 CHF a year ($184,378) on average. 2.1% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 0.3% a year. The money is the Swiss franc, 0.83 for one US dollar. The interest rate, 0%, is set by the Swiss National Bank.
 
 ### The state
 
-16. The country makes $8.98 billion a year, $221,308 for each person. The state takes in 28% of that and spends 25%. Its debt is less than 1% of it.
+16. The country makes $8.98 billion a year, $221,312 for each person. The state takes in 28% of that and spends 25%. Its debt is less than 1% of it.
 
 ### The world around it
 

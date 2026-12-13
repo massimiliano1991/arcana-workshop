@@ -13,7 +13,7 @@ This is Lesotho as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Revolution for Prosperity (RFP) 48%; in government with it: Basotho Action Party (BAP) 5%, Alliance of Democrats (AD) 3.3%, Movement for Economic Change (MEC) 3.3%, Lesotho Congress for Democracy (LCD) 2.5%; in opposition: Democratic Congress (DC) 22%, All Basotho Convention (ABC) 6.7%, Socialist Revolutionaries (SR) 1.7%, Basotho National Party (BNP) 1.7%, others 6.7%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, city workers, the middle class and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, city workers, the military, the middle class and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Lesotho as a game we're building believes it will be on 1 January 2027, 
 
 12. 2.41 million people live there, 45% of them in cities. A woman has 2.6 children on average.
 13. People live to 59 on average. Out of 1,000 babies, 51 die before their first birthday. There is one doctor for every 4,300 people, and 31% have safe water at home.
-14. Somebody with a job in a company earns about 26,400 LSL a year ($1,613) on average. 16% of the people who want a job don't have one. About 42% of the people live on less than $3 a day.
-15. Prices rise 4% a year. The money is the Lesotho loti, 16 for one US dollar. Its central bank keeps the interest rate at 6.5%.
+14. Somebody with a job in a company earns about 26,400 LSL a year ($1,608) on average. 16% of the people who want a job don't have one. About 42% of the people live on less than $3 a day.
+15. Prices rise 2.8% a year. The money is the Lesotho loti, 16 for one US dollar. Its central bank keeps the interest rate at 6.5%.
 
 ### The state
 
-16. The country makes $2.60 billion a year, $1,071 for each person. The state takes in 55% of that and spends 49%. Its debt is 48% of it.
+16. The country makes $2.59 billion a year, $1,071 for each person. The state takes in 55% of that and spends 49%. Its debt is 48% of it.
 
 ### The world around it
 

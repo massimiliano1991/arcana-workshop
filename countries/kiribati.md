@@ -18,7 +18,7 @@ This is Kiribati as a game we're building believes it will be on 1 January 2027,
 ### What it lives on
 
 8. It sells abroad about $25.7 million a year. Goods: fish. Services: business services; transport.
-9. It buys abroad about $382 million a year. Goods: processed food; machinery; cars and trucks; chemicals and plastics; metal products. Services: transport; business services.
+9. It buys abroad about $381 million a year. Goods: processed food; machinery; cars and trucks; chemicals and plastics; metal products. Services: transport; business services.
 10. It trades most with China, Fiji, Australia, Singapore and Thailand.
 11. The companies everybody there would name: Public Utilities Board (water and electricity); Telecom Services Kiribati (phones and internet); Air Kiribati (airline); Kiribati Shipping Services (shipping); Bank of Kiribati (banking). **Which one is missing, and which one shouldn't be here?**
 

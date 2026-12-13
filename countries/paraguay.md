@@ -13,12 +13,12 @@ This is Paraguay as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Colorado Party (ANR-PC) 60%; in opposition: Authentic Radical Liberal Party (PLRA) 28%, National Crusade Party (PCN) 5%, Yo Creo (CDN) 2.5%, National Encounter Party (PEN) 1.3%, Hagamos Political Party (PPH) 1.3%, Beloved Fatherland Party (PPQ) 1.3%, Party for a Country of Solidarity (PPS) 1.3%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $19.1 billion a year. Goods: oilseeds; meat, milk and eggs; processed food; electricity; cereals. Services: tourism; research.
-9. It buys abroad about $20.0 billion a year. Goods: electronics; chemicals and plastics; fuels; cars and trucks; machinery. Services: transport; tourism.
+8. It sells abroad about $18.9 billion a year. Goods: oilseeds; meat, milk and eggs; processed food; electricity; cereals. Services: tourism; research.
+9. It buys abroad about $19.9 billion a year. Goods: electronics; chemicals and plastics; fuels; cars and trucks; machinery. Services: transport; tourism.
 10. It trades most with Brazil, Argentina, China, the United States and Chile.
 11. The companies everybody there would name: Itaipu Binacional (electricity, owned by the state); ANDE (electricity, owned by the state); Petropar (fuel, owned by the state); Banco Itaú Paraguay (banking); Tigo Paraguay (phones and internet, owned from Luxembourg); Cervepar (beer, owned from Belgium); Cargill Paraguay (soy and grain, owned from the United States); Banco Continental (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Paraguay as a game we're building believes it will be on 1 January 2027,
 
 12. 7.16 million people live there, 70% of them in cities. A woman has 2.3 children on average.
 13. People live to 74 on average. Out of 1,000 babies, 13 die before their first birthday. There is one doctor for every 260 people, and 64% have safe water at home.
-14. Somebody with a job in a company earns about 35.1 million PYG a year ($6,008) on average. 4.8% of the people who want a job don't have one. About 2.1% of the people live on less than $3 a day.
-15. Prices rise 4.1% a year. The money is the Paraguayan guarani, 5,840 for one US dollar. Its central bank keeps the interest rate at 5.8%.
+14. Somebody with a job in a company earns about 34.9 million PYG a year ($5,973) on average. 4.8% of the people who want a job don't have one. About 2.1% of the people live on less than $3 a day.
+15. Prices rise 1.7% a year. The money is the Paraguayan guarani, 5,840 for one US dollar. Its central bank keeps the interest rate at 5.8%.
 
 ### The state
 
-16. The country makes $50.1 billion a year, $6,951 for each person. The state takes in 20% of that and spends 22%. Its debt is 39% of it.
+16. The country makes $49.9 billion a year, $6,949 for each person. The state takes in 20% of that and spends 22%. Its debt is 39% of it.
 
 ### The world around it
 

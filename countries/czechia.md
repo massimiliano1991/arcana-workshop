@@ -13,12 +13,12 @@ This is Czechia as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: ANO 2011 (ANO) 40%; in government with it: Freedom and Direct Democracy (SPD) 7.5%, Motorists for Themselves (Motoristé) 6.5%; in opposition: Civic Democratic Party (ODS) 14%, Mayors and Independents (STAN) 11%, Czech Pirate Party (Pirates) 9%, Christian and Democratic Union – Czechoslovak People's Party (KDU-ČSL) 8%, TOP 09 4.5%, others less than 1%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $235 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; motors, cables and solar panels; electronics. Services: business services; transport.
-9. It buys abroad about $219 billion a year. Goods: cars and trucks; chemicals and plastics; machinery; electronics; motors, cables and solar panels. Services: business services; tourism.
+8. It sells abroad about $234 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; motors, cables and solar panels; electronics. Services: business services; transport.
+9. It buys abroad about $218 billion a year. Goods: cars and trucks; chemicals and plastics; machinery; electronics; motors, cables and solar panels. Services: business services; tourism.
 10. It trades most with Germany, Poland, Slovakia, China and France.
 11. The companies everybody there would name: ČEZ (electricity, owned by the state); Škoda Auto (cars, owned from Germany); Agrofert (food and chemicals); Kaufland Česko (shops, owned from Germany); Orlen Unipetrol (fuel, owned from Poland); Česká spořitelna (banking, owned from Austria); ČSOB (banking, owned from Belgium); Hyundai Motor Manufacturing Czech (cars, owned from South Korea). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Czechia as a game we're building believes it will be on 1 January 2027, 
 
 12. 10.5 million people live there, 73% of them in cities. A woman has 1.5 children on average.
 13. People live to 80 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 230 people.
-14. Somebody with a job in a company earns about 740,000 CZK a year ($35,273) on average. 2.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.6% a year. The money is the Czech koruna, 21 for one US dollar. Its central bank keeps the interest rate at 4%.
+14. Somebody with a job in a company earns about 739,000 CZK a year ($35,205) on average. 2.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 1.8% a year. The money is the Czech koruna, 21 for one US dollar. Its central bank keeps the interest rate at 4%.
 
 ### The state
 
-16. The country makes $394 billion a year, $37,342 for each person. The state takes in 41% of that and spends 43%. Its debt is 45% of it.
+16. The country makes $393 billion a year, $37,342 for each person. The state takes in 41% of that and spends 43%. Its debt is 45% of it.
 
 ### The world around it
 

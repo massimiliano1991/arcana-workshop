@@ -13,12 +13,12 @@ This is Jamaica as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Jamaica Labour Party (JLP) 56%; in opposition: People's National Party (PNP) 44%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $6.63 billion a year. Services: tourism; transport. Goods: bauxite and alumina; drinks and tobacco; processed food.
-9. It buys abroad about $10.1 billion a year. Goods: fuels; processed food; chemicals and plastics; cars and trucks; machinery. Services: transport; business services.
+8. It sells abroad about $6.68 billion a year. Services: tourism; transport. Goods: bauxite and alumina; drinks and tobacco; processed food.
+9. It buys abroad about $10.2 billion a year. Goods: fuels; processed food; chemicals and plastics; cars and trucks; machinery. Services: transport; business services.
 10. It trades most with the United States, China, the United Kingdom, Canada and Japan.
 11. The companies everybody there would name: Jamaica Public Service (electricity); National Commercial Bank Jamaica (banking); Digicel Jamaica (phones and internet); Flow Jamaica (phones and internet); Wisynco (soft drinks); Jamaica Broilers (chicken); Sandals Resorts (hotels); Red Stripe (beer, owned from the Netherlands). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Jamaica as a game we're building believes it will be on 1 January 2027, 
 
 12. 2.83 million people live there, 60% of them in cities. A woman has 1.3 children on average.
 13. People live to 72 on average. Out of 1,000 babies, 15 die before their first birthday. There is one doctor for every 2,200 people, and 61% have safe water at home.
-14. Somebody with a job in a company earns about 1.04 million JMD a year ($6,568) on average. 3.2% of the people who want a job don't have one. About 1.4% of the people live on less than $3 a day.
-15. Prices rise 4.1% a year. The money is the Jamaican dollar, 159 for one US dollar. Its central bank keeps the interest rate at 6.5%.
+14. Somebody with a job in a company earns about 1.05 million JMD a year ($6,623) on average. 3.2% of the people who want a job don't have one. About 1.4% of the people live on less than $3 a day.
+15. Prices rise 7.6% a year. The money is the Jamaican dollar, 159 for one US dollar. Its central bank keeps the interest rate at 6.5%.
 
 ### The state
 
-16. The country makes $23.7 billion a year, $8,324 for each person. The state takes in 34% of that and spends 33%. Its debt is 64% of it.
+16. The country makes $23.8 billion a year, $8,326 for each person. The state takes in 34% of that and spends 33%. Its debt is 64% of it.
 
 ### The world around it
 

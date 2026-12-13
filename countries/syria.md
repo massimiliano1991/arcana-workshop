@@ -12,12 +12,12 @@ This is Syria as a game we're building believes it will be on 1 January 2027, th
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 65%; in opposition: independents, against 35%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the military, city workers, business owners, the middle class and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $1.18 billion a year. Goods: processed food; fruit and vegetables; phosphate, potash and sulphur; coffee, tea and cocoa; cotton, rubber, tobacco. Services: tourism; business services.
+8. It sells abroad about $1.17 billion a year. Goods: processed food; fruit and vegetables; phosphate, potash and sulphur; coffee, tea and cocoa; cotton, rubber, tobacco. Services: tourism; business services.
 9. It buys abroad about $5.04 billion a year. Goods: processed food; chemicals and plastics; drinks and tobacco; coffee, tea and cocoa; fruit and vegetables. Services: transport; business services.
 10. It trades most with Turkey, the United Arab Emirates, Saudi Arabia, China and Egypt.
 11. The companies everybody there would name: Syrian Petroleum Company (oil); Syrian Telecom (phones and internet); Syriatel (phones and internet); PEEGT Syria (electricity); Commercial Bank of Syria (banking); Syrian Arab Airlines (airline); Banque Bemo Saudi Fransi Syria (banking); Syrian Gas Company (gas). **Which one is missing, and which one shouldn't be here?**
@@ -36,7 +36,7 @@ This is Syria as a game we're building believes it will be on 1 January 2027, th
 ### The world around it
 
 17. It has 100,000 soldiers.
-18. It isn't at war with any country. Armed groups: one whose name we don't know (about 15,000 fighters, they want land). About 2,500 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Syrian Democratic Forces (about 50,000 fighters). About 2,500 people die in the fighting each year.
 19. The pacts it is in. Defence: Arab joint defence; trade: Arab free trade area; other clubs: OIC, Arab League.
 20. Sanctions on it: the EU, Australia, Canada, Switzerland, the United Kingdom and the United States.
 

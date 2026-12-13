@@ -13,7 +13,7 @@ This is Ecuador as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: National Democratic Action (ADN) 44%; in government with it: Pachakutik 6%; in opposition: Citizen Revolution Movement (RC) - Renewal Movement (RETO) 44%, others 6%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Ecuador as a game we're building believes it will be on 1 January 2027, 
 
 12. 18.6 million people live there, 64% of them in cities. A woman has 1.8 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 10 die before their first birthday. There is one doctor for every 430 people, and 70% have safe water at home.
-14. Somebody with a job in a company earns about $7,614 a year on average. 3.3% of the people who want a job don't have one. About 3.4% of the people live on less than $3 a day.
-15. Prices rise 0.7% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
+14. Somebody with a job in a company earns about $7,627 a year on average. 3.3% of the people who want a job don't have one. About 3.4% of the people live on less than $3 a day.
+15. Prices rise 1.4% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 
-16. The country makes $133 billion a year, $7,156 for each person. The state takes in 36% of that and spends 39%. Its debt is 54% of it.
+16. The country makes $133 billion a year, $7,157 for each person. The state takes in 36% of that and spends 39%. Its debt is 54% of it.
 
 ### The world around it
 

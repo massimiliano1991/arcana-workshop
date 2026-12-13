@@ -17,7 +17,7 @@ This is Puerto Rico as a game we're building believes it will be on 1 January 20
 
 ### What it lives on
 
-8. It sells abroad about $60.2 billion a year. Services: tourism; transport. Goods: medicines and vaccines; medical and precision instruments; chemicals and plastics.
+8. It sells abroad about $60.3 billion a year. Services: tourism; transport. Goods: medicines and vaccines; medical and precision instruments; chemicals and plastics.
 9. It buys abroad about $58.0 billion a year. Goods: electronics; cars and trucks; machinery; medicines and vaccines; chemicals and plastics. Services: business services; transport.
 10. It trades most with the United States, China, Canada, Mexico and the United Kingdom.
 11. The companies everybody there would name: Banco Popular de Puerto Rico (banking); FirstBank Puerto Rico (banking); Puerto Rico Electric Power Authority (electricity, owned by the state); Walmart Puerto Rico (shops, owned from the United States); Pueblo Supermarkets (shops); Liberty Puerto Rico (phones and internet, owned from the United States); Medtronic Puerto Rico (medical devices); Triple-S Management (health insurance, owned from the United States). **Which one is missing, and which one shouldn't be here?**
@@ -26,12 +26,12 @@ This is Puerto Rico as a game we're building believes it will be on 1 January 20
 
 12. 3.21 million people live there, 94% of them in cities. A woman has 0.9 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 330 people.
-14. Somebody with a job in a company earns about $46,801 a year on average. 6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about $46,800 a year on average. 6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 2.3% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 
-16. The country makes $138 billion a year, $42,839 for each person. The state takes in 23% of that and spends 24%. Its debt is 17% of it.
+16. The country makes $138 billion a year, $42,840 for each person. The state takes in 23% of that and spends 24%. Its debt is 17% of it, not counting what the public companies owe.
 
 ### The world around it
 

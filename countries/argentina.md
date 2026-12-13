@@ -13,12 +13,12 @@ This is Argentina as a game we're building believes it will be on 1 January 2027
 ### Who has power
 
 6. Seats in parliament. Leading the government: Liberty Advances (LLA) 37%; in government with it: PRO, Radicals and MID (PRO) 8.6%; in opposition: Homeland Force (FP) 36%, United Provinces (PU) 7%, others 11%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, city workers, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $112 billion a year. Goods: processed food; cereals; cars and trucks; meat, milk and eggs; crude oil. Services: business services; tourism.
-9. It buys abroad about $115 billion a year. Goods: cars and trucks; chemicals and plastics; machinery; electronics; medicines and vaccines. Services: tourism; transport.
+8. It sells abroad about $111 billion a year. Goods: processed food; cereals; cars and trucks; meat, milk and eggs; crude oil. Services: business services; tourism.
+9. It buys abroad about $114 billion a year. Goods: cars and trucks; chemicals and plastics; machinery; electronics; medicines and vaccines. Services: tourism; transport.
 10. It trades most with Brazil, the United States, China, Chile and India.
 11. The companies everybody there would name: YPF (oil and gas, owned by the state); Mercado Libre (shops); Banco de la Nación Argentina (banking, owned by the state); Arcor (sweets); Telecom Argentina (phones and internet); Aerolíneas Argentinas (airline, owned by the state); Banco Galicia (banking); Pampa Energía (electricity). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Argentina as a game we're building believes it will be on 1 January 2027
 
 12. 46.1 million people live there, 92% of them in cities. A woman has 1.5 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 200 people, and 91% have safe water at home.
-14. Somebody with a job in a company earns about 20.2 million ARS a year ($13,090) on average. 7.1% of the people who want a job don't have one. About 1% of the people live on less than $3 a day.
-15. Prices rise 39.4% a year. The money is the Argentine peso, 1,550 for one US dollar. Its central bank keeps the interest rate at 29%.
+14. Somebody with a job in a company earns about 20.0 million ARS a year ($12,947) on average. 7.1% of the people who want a job don't have one. About 1% of the people live on less than $3 a day.
+15. Prices rise 33.3% a year. The money is the Argentine peso, 1,550 for one US dollar. Its central bank keeps the interest rate at 29%.
 
 ### The state
 
-16. The country makes $726 billion a year, $14,920 for each person. The state takes in 40% of that and spends 39%. Its debt is 81% of it.
+16. The country makes $721 billion a year, $14,912 for each person. The state takes in 40% of that and spends 39%. Its debt is 81% of it.
 
 ### The world around it
 

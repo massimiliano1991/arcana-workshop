@@ -17,7 +17,7 @@ This is the Central African Republic as a game we're building believes it will b
 
 ### What it lives on
 
-8. It sells abroad about $589 million a year. Goods: gold; timber; wood products, paper and print; aircraft, satellites and rockets; metal products. Services: business services; tourism.
+8. It sells abroad about $588 million a year. Goods: gold; timber; wood products, paper and print; aircraft, satellites and rockets; metal products. Services: business services; tourism.
 9. It buys abroad about $1.04 billion a year. Goods: fuels; medicines and vaccines; processed food; cars and trucks; meat, milk and eggs. Services: transport; IT and software.
 10. It trades most with India, China, Cameroon, Turkey and France.
 11. The companies everybody there would name: MOCAF (beer); Orange Centrafrique (phones and internet); ENERCA (electricity); SOCATEL (phones and internet); Ecobank Centrafrique (banking). **Which one is missing, and which one shouldn't be here?**

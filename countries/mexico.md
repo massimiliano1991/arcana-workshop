@@ -13,12 +13,12 @@ This is Mexico as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: National Regeneration Movement (MORENA) 47%; in government with it: Ecologist Green Party of Mexico (PVEM) 15%, Labour Party (PT) 10%; in opposition: National Action Party (PAN) 14%, Institutional Revolutionary Party (PRI) 7%, Citizens' Movement (MC) 5.4%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $736 billion a year. Goods: cars and trucks; electronics; machinery; motors, cables and solar panels; medical and precision instruments. Services: tourism.
-9. It buys abroad about $744 billion a year. Goods: cars and trucks; electronics; chemicals and plastics; machinery; fuels. Services: transport; business services.
+8. It sells abroad about $735 billion a year. Goods: cars and trucks; electronics; machinery; motors, cables and solar panels; medical and precision instruments. Services: tourism.
+9. It buys abroad about $742 billion a year. Goods: cars and trucks; electronics; chemicals and plastics; machinery; fuels. Services: transport; business services.
 10. It trades most with the United States, China, Canada, Germany and South Korea.
 11. The companies everybody there would name: Pemex (oil, owned by the state); América Móvil (phones and internet); Walmart de México (shops, owned from the United States); FEMSA (shops); Comisión Federal de Electricidad (electricity, owned by the state); Grupo Bimbo (bread); Cemex (cement); Grupo México (copper); BBVA México (banking, owned from Spain). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Mexico as a game we're building believes it will be on 1 January 2027, t
 
 12. 134 million people live there, 80% of them in cities. A woman has 1.8 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 11 die before their first birthday. There is one doctor for every 390 people, and 43% have safe water at home.
-14. Somebody with a job in a company earns about 212,000 MXN a year ($11,664) on average. 2.7% of the people who want a job don't have one. About 1.6% of the people live on less than $3 a day.
-15. Prices rise 3.9% a year. The money is the Mexican peso, 18 for one US dollar. Its central bank keeps the interest rate at 6.3%.
+14. Somebody with a job in a company earns about 211,000 MXN a year ($11,645) on average. 2.7% of the people who want a job don't have one. About 1.6% of the people live on less than $3 a day.
+15. Prices rise 3.2% a year. The money is the Mexican peso, 18 for one US dollar. Its central bank keeps the interest rate at 6.3%.
 
 ### The state
 
-16. The country makes $1.85 trillion a year, $13,743 for each person. The state takes in 25% of that and spends 29%. Its debt is 63% of it.
+16. The country makes $1.85 trillion a year, $13,742 for each person. The state takes in 25% of that and spends 29%. Its debt is 63% of it.
 
 ### The world around it
 

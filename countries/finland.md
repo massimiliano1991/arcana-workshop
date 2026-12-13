@@ -13,7 +13,7 @@ This is Finland as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: National Coalition Party (Kok) 24%; in government with it: Finns Party (PS) 23%, Swedish People's Party of Finland (SFP) 4.5%, Christian Democrats (KD) 2.5%; in opposition: Social Democratic Party of Finland (SDP) 22%, Centre Party (Kesk) 12%, Green League (Vihr) 6.5%, Left Alliance (Vas) 5.5%, others 1.5%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Finland as a game we're building believes it will be on 1 January 2027, 
 
 12. 5.62 million people live there, 75% of them in cities. A woman has 1.3 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 280 people.
-14. Somebody with a job in a company earns about 61,000 EUR a year ($69,254) on average. 9.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 0.4% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 61,300 EUR a year ($69,564) on average. 9.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.2% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $318 billion a year, $56,639 for each person. The state takes in 54% of that and spends 58%. Its debt is 89% of it.
+16. The country makes $319 billion a year, $56,643 for each person. The state takes in 54% of that and spends 58%. Its debt is 89% of it.
 
 ### The world around it
 

@@ -13,12 +13,12 @@ This is Venezuela as a game we're building believes it will be on 1 January 2027
 ### Who has power
 
 6. Seats in parliament. Leading the government: Great Patriotic Pole Simon Bolivar (GPPSB) 89%; in opposition: Union and Change (UNT-UNICA) 3.9%, Democratic Action (AD) 2.5%, Neighborhood Force (FV) 1.4%, others 3.2%.
-7. The groups a leader can't ignore, the strongest first: the military, city workers, business owners, the middle class and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: city workers, the military, business owners, the middle class and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $30.5 billion a year. Goods: crude oil; fuels; chemicals and plastics; refined metals; fish. Services: transport.
-9. It buys abroad about $28.8 billion a year. Goods: fuels; processed food; chemicals and plastics; cars and trucks; machinery. Services: transport; business services.
+8. It sells abroad about $37.3 billion a year. Goods: crude oil; fuels; chemicals and plastics; refined metals; fish. Services: transport.
+9. It buys abroad about $37.6 billion a year. Goods: fuels; processed food; chemicals and plastics; cars and trucks; machinery. Services: transport; business services.
 10. It trades most with the United States, China, India, Spain and Brazil.
 11. The companies everybody there would name: PDVSA (oil, owned by the state); Empresas Polar (food and beer); Corpoelec (electricity, owned by the state); CANTV (phones and internet, owned by the state); Banco de Venezuela (banking, owned by the state); Banesco Venezuela (banking); Digitel (phones and internet); CVG Ferrominera Orinoco (iron ore). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,18 +26,18 @@ This is Venezuela as a game we're building believes it will be on 1 January 2027
 
 12. 28.7 million people live there, 89% of them in cities. A woman has 2.0 children on average.
 13. People live to 73 on average. Out of 1,000 babies, 19 die before their first birthday. There is one doctor for every 600 people, and 72% have safe water at home.
-14. Somebody with a job in a company earns about 3.46 million VES a year ($3,944) on average. 5.3% of the people who want a job don't have one. About 10% of the people live on less than $3 a day.
-15. Prices rise 83.3% a year. The money is the Venezuelan bolívar, 877 for one US dollar. Its central bank keeps the interest rate at 47.2%.
+14. Somebody with a job in a company earns about 4.23 million VES a year ($4,828) on average. 5.2% of the people who want a job don't have one. About 10% of the people live on less than $3 a day.
+15. Prices rise 312.8% a year. The money is the Venezuelan bolívar, 877 for one US dollar. Its central bank keeps the interest rate at 47.2%.
 
 ### The state
 
-16. The country makes $113 billion a year, $3,475 for each person. The state takes in 32% of that and spends 35%. Its debt is 182% of it.
+16. The country makes $133 billion a year, $3,495 for each person. The state takes in 38% of that and spends 38%. Its debt is 217% of it.
 
 ### The world around it
 
-17. It has 138,000 soldiers.
+17. It has 137,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Other clubs: OPEC+, CELAC, Gas exporters (GECF), OPEC.
+19. The pacts it is in. Other clubs: OPEC+, CELAC, Gas exporters (GECF), ALBA, OPEC.
 20. Sanctions on it: the EU, Bolivia, Switzerland, Albania, Canada, the United Kingdom, Iceland and 5 more.
 
 ---

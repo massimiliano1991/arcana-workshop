@@ -13,12 +13,12 @@ This is South Korea as a game we're building believes it will be on 1 January 20
 ### Who has power
 
 6. Seats in parliament. Leading the government: Democratic Party of Korea 54%; in opposition: People Power Party (PPP) 36%, Rebuilding Korea Party 4%, Progressive Party 1.3%, Reform Party 1%, others 3.3%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $853 billion a year. Goods: semiconductors; chemicals and plastics; cars and trucks; electronics; machinery. Services: business services; transport.
-9. It buys abroad about $776 billion a year. Goods: crude oil; semiconductors; machinery; chemicals and plastics; electronics. Services: business services; tourism.
+8. It sells abroad about $854 billion a year. Goods: semiconductors; chemicals and plastics; cars and trucks; electronics; machinery. Services: business services; transport.
+9. It buys abroad about $777 billion a year. Goods: crude oil; semiconductors; machinery; chemicals and plastics; electronics. Services: business services; tourism.
 10. It trades most with China, the United States, Japan, Vietnam and Taiwan.
 11. The companies everybody there would name: Samsung Electronics (electronics); Hyundai Motor (cars); SK Hynix (chips); Kia (cars); LG Electronics (electronics); POSCO Holdings (steel); KEPCO (electricity, owned by the state); Korean Air (airline). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is South Korea as a game we're building believes it will be on 1 January 20
 
 12. 51.5 million people live there, 81% of them in cities. A woman has 0.8 children on average.
 13. People live to 85 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 380 people.
-14. Somebody with a job in a company earns about 53.1 million KRW a year ($39,154) on average. 2.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.2% a year. The money is the South Korean won, 1,360 for one US dollar. Its central bank keeps the interest rate at 3.3%.
+14. Somebody with a job in a company earns about 53.1 million KRW a year ($39,221) on average. 2.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.9% a year. The money is the South Korean won, 1,360 for one US dollar. Its central bank keeps the interest rate at 3.3%.
 
 ### The state
 
-16. The country makes $1.88 trillion a year, $36,469 for each person. The state takes in 33% of that and spends 36%. Its debt is 53% of it.
+16. The country makes $1.89 trillion a year, $36,470 for each person. The state takes in 33% of that and spends 36%. Its debt is 53% of it.
 
 ### The world around it
 

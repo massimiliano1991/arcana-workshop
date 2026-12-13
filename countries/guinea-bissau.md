@@ -12,13 +12,13 @@ This is Guinea-Bissau as a game we're building believes it will be on 1 January 
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 95%; in opposition: independents, against 4.6%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the military, business owners, city workers, the middle class and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $323 million a year. Goods: fruit and vegetables; processed food; fish. Services: tourism; telecoms and media.
-9. It buys abroad about $718 million a year. Goods: fuels; processed food; steel; cereals; drinks and tobacco. Services: tourism; transport.
+8. It sells abroad about $324 million a year. Goods: fruit and vegetables; processed food; fish. Services: tourism; telecoms and media.
+9. It buys abroad about $719 million a year. Goods: fuels; processed food; steel; cereals; drinks and tobacco. Services: tourism; transport.
 10. It trades most with India, Portugal, China, Senegal and the Netherlands.
 11. The companies everybody there would name: Electricidade e Águas da Guiné-Bissau (electricity and water); Orange Bissau (phones and internet); Telecel Guiné-Bissau (phones and internet); Banco da União (banking); Ecobank Guiné-Bissau (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Guinea-Bissau as a game we're building believes it will be on 1 January 
 
 12. 2.33 million people live there, 47% of them in cities. A woman has 3.5 children on average.
 13. People live to 65 on average. Out of 1,000 babies, 40 die before their first birthday. There is one doctor for every 4,000 people, and 24% have safe water at home.
-14. Somebody with a job in a company earns about 1.29 million XOF a year ($2,247) on average. 2.7% of the people who want a job don't have one. About 40% of the people live on less than $3 a day.
-15. Prices rise 1.1% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
+14. Somebody with a job in a company earns about 1.30 million XOF a year ($2,247) on average. 2.7% of the people who want a job don't have one. About 40% of the people live on less than $3 a day.
+15. Prices rise 1.2% a year. The money is the West African CFA franc, 578 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 

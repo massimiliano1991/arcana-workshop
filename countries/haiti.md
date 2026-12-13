@@ -13,12 +13,12 @@ This is Haiti as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. No parliament is sitting, as far as we know.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, city workers, the middle class and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, city workers, the middle class, the military and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $1.20 billion a year. Goods: clothes and shoes; chemicals and plastics. Services: tourism; transport.
-9. It buys abroad about $6.84 billion a year. Goods: processed food; fuels; cereals; chemicals and plastics; clothes and shoes. Services: transport.
+8. It sells abroad about $1.19 billion a year. Goods: clothes and shoes; chemicals and plastics. Services: tourism; transport.
+9. It buys abroad about $6.72 billion a year. Goods: processed food; fuels; cereals; chemicals and plastics; clothes and shoes. Services: transport.
 10. It trades most with the United States, the Dominican Republic, China, India and Indonesia.
 11. The companies everybody there would name: Digicel Haïti (phones and internet, owned from Jamaica); Natcom (phones and internet, owned from Vietnam); Électricité d'Haïti (electricity); Brasserie Nationale d'Haïti (beer); Unibank (banking); Sogebank (banking); Banque Nationale de Crédit (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Haiti as a game we're building believes it will be on 1 January 2027, th
 
 12. 12.1 million people live there, 56% of them in cities. A woman has 2.5 children on average.
 13. People live to 66 on average. Out of 1,000 babies, 37 die before their first birthday. There is one doctor for every 3,400 people, and 26% have safe water at home.
-14. Somebody with a job in a company earns about 581,000 HTG a year ($4,458) on average. 15% of the people who want a job don't have one. About 40% of the people live on less than $3 a day.
-15. Prices rise 28.8% a year. The money is the Haitian gourde, 130 for one US dollar. Its central bank keeps the interest rate at 17%.
+14. Somebody with a job in a company earns about 574,000 HTG a year ($4,401) on average. 15% of the people who want a job don't have one. About 40% of the people live on less than $3 a day.
+15. Prices rise 22.3% a year. The money is the Haitian gourde, 130 for one US dollar. Its central bank keeps the interest rate at 17%.
 
 ### The state
 
-16. The country makes $33.5 billion a year, $2,649 for each person. The state takes in 6.7% of that and spends 6.8%. Its debt is 12% of it.
+16. The country makes $33.2 billion a year, $2,647 for each person. The state takes in 6.7% of that and spends 6.8%. Its debt is 12% of it.
 
 ### The world around it
 
 17. It has 2,000 soldiers.
-18. It isn't at war with any country. Armed groups: Viv Ansanm (about 8,000 fighters, against the government). About 1,800 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Viv Ansanm (about 12,000 fighters). About 5,900 people die in the fighting each year.
 19. The pacts it is in. Defence: Rio Treaty; trade: CARICOM; other clubs: CELAC, Francophonie, OAS.
 20. Sanctions on it: the UN.
 

@@ -13,11 +13,11 @@ This is Azerbaijan as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: New Azerbaijan Party (YAP) 54%; in opposition: Civic Solidarity Party 2.4%, Justice, Law, Democracy Party 1.6%, others 42%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $33.5 billion a year. Goods: crude oil; natural gas; fuels; fruit and vegetables; chemicals and plastics. Services: transport; tourism.
+8. It sells abroad about $33.6 billion a year. Goods: crude oil; natural gas; fuels; fruit and vegetables; chemicals and plastics. Services: transport; tourism.
 9. It buys abroad about $28.7 billion a year. Goods: gold; cars and trucks; machinery; chemicals and plastics; electronics. Services: business services; research.
 10. It trades most with Turkey, Italy, Russia, China and the United Kingdom.
 11. The companies everybody there would name: SOCAR (oil and gas, owned by the state); bp Azerbaijan (oil, owned from the United Kingdom); Azerenerji (electricity, owned by the state); International Bank of Azerbaijan (banking, owned by the state); Azerbaijan Railways (railways, owned by the state); Azercell (phones and internet, owned by the state); Azerbaijan Airlines (airline, owned by the state); Pasha Bank (banking). **Which one is missing, and which one shouldn't be here?**
@@ -26,8 +26,8 @@ This is Azerbaijan as a game we're building believes it will be on 1 January 202
 
 12. 10.5 million people live there, 59% of them in cities. A woman has 1.7 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 11 die before their first birthday. There is one doctor for every 310 people, and 58% have safe water at home.
-14. Somebody with a job in a company earns about 14,200 AZN a year ($8,326) on average. 5.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 5.6% a year. The money is the Azerbaijani manat, 1.70 for one US dollar. Its central bank keeps the interest rate at 6.5%.
+14. Somebody with a job in a company earns about 14,200 AZN a year ($8,328) on average. 5.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 5.7% a year. The money is the Azerbaijani manat, 1.70 for one US dollar. Its central bank keeps the interest rate at 6.5%.
 
 ### The state
 

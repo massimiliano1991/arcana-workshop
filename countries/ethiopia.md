@@ -18,7 +18,7 @@ This is Ethiopia as a game we're building believes it will be on 1 January 2027,
 ### What it lives on
 
 8. It sells abroad about $11.6 billion a year. Services: transport; tourism. Goods: coffee, tea and cocoa; gold; fruit and vegetables; clothes and shoes; oilseeds.
-9. It buys abroad about $22.1 billion a year. Goods: aircraft, satellites and rockets; electronics; chemicals and plastics; machinery; motors, cables and solar panels. Services: transport; business services.
+9. It buys abroad about $22.2 billion a year. Goods: aircraft, satellites and rockets; electronics; chemicals and plastics; machinery; motors, cables and solar panels. Services: transport; business services.
 10. It trades most with China, the United States, France, India and the United Kingdom.
 11. The companies everybody there would name: Ethiopian Airlines (airline, owned by the state); Commercial Bank of Ethiopia (banking, owned by the state); Ethio Telecom (phones and internet, owned by the state); Ethiopian Electric Power (electricity, owned by the state); Ethiopian Shipping and Logistics (shipping, owned by the state); Safaricom Ethiopia (phones and internet, owned from Kenya); Heineken Ethiopia (beer). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Ethiopia as a game we're building believes it will be on 1 January 2027,
 
 12. 141 million people live there, 24% of them in cities. A woman has 3.6 children on average.
 13. People live to 68 on average. Out of 1,000 babies, 31 die before their first birthday. There is one doctor for every 7,000 people, and 14% have safe water at home.
-14. Somebody with a job in a company earns about 229,000 ETB a year ($1,419) on average. 3.3% of the people who want a job don't have one. About 38% of the people live on less than $3 a day.
-15. Prices rise 13.6% a year. The money is the Ethiopian birr, 162 for one US dollar. Its central bank keeps the interest rate at 16%.
+14. Somebody with a job in a company earns about 230,000 ETB a year ($1,420) on average. 3.3% of the people who want a job don't have one. About 38% of the people live on less than $3 a day.
+15. Prices rise 13.8% a year. The money is the Ethiopian birr, 162 for one US dollar. Its central bank keeps the interest rate at 16%.
 
 ### The state
 
@@ -36,7 +36,7 @@ This is Ethiopia as a game we're building believes it will be on 1 January 2027,
 ### The world around it
 
 17. It has 225,000 soldiers.
-18. It isn't at war with any country. Armed groups: Fano, OLA and Tigray (about 45,000 fighters, they want land). About 4,600 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Fano, OLA and Tigray (about 45,000 fighters). About 4,600 people die in the fighting each year.
 19. The pacts it is in. Trade: AfCFTA, COMESA; other clubs: BRICS, IGAD, African Union.
 20. Sanctions on it: Eritrea. Its own sanctions are on Eritrea.
 

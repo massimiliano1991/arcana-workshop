@@ -13,12 +13,12 @@ This is Cyprus as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. In the government: Democratic Party (DIKO) 14%; in opposition: Democratic Rally (DISY) 30%, Progressive Party of the Working People (AKEL) 27%, National Popular Front (ELAM) 14%, ALMA 7.1%, Direct Democracy 7.1%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $37.9 billion a year. Services: IT and software; business services. Goods: processed food.
-9. It buys abroad about $36.5 billion a year. Services: IT and software; business services. Goods: chemicals and plastics; processed food; ships and trains; cars and trucks; fuels.
+8. It sells abroad about $38.1 billion a year. Services: IT and software; business services. Goods: processed food.
+9. It buys abroad about $36.6 billion a year. Services: IT and software; business services. Goods: chemicals and plastics; processed food; ships and trains; cars and trucks; fuels.
 10. It trades most with Ireland, Greece, the United States, Russia and Israel.
 11. The companies everybody there would name: Bank of Cyprus (banking); Eurobank Cyprus (banking, owned from Greece); Electricity Authority of Cyprus (electricity, owned by the state); Cyta (phones and internet, owned by the state); Petrolina (fuel); Vassiliko Cement Works (cement); Cyprus Airways (airline, owned from Malta); Louis Hotels (hotels). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Cyprus as a game we're building believes it will be on 1 January 2027, t
 
 12. 1.39 million people live there, 67% of them in cities. A woman has 1.4 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 280 people.
-14. Somebody with a job in a company earns about 31,300 EUR a year ($35,511) on average. 5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 0.4% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 31,500 EUR a year ($35,762) on average. 5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.1% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $41.7 billion a year, $30,068 for each person. The state takes in 42% of that and spends 38%. Its debt is 54% of it.
+16. The country makes $42.0 billion a year, $30,070 for each person. The state takes in 42% of that and spends 38%. Its debt is 53% of it.
 
 ### The world around it
 

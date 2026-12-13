@@ -13,12 +13,12 @@ This is Rwanda as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: Rwandan Patriotic Front (RPF) 46%; in government with it: Centrist Democratic Party (PDC) 1.2%, Ideal Democratic Party (PDI) 1.2%, Party for Progress and Concord (PPC) 1.2%, Rwandan Socialist Party (PSR) 1.2%; in opposition: Social Democratic Party (PSD) 6.2%, Liberal Party (PL) 4.9%, Social Party Imberakuri (PS-Imberakuri) 2.5%, Democratic Green Party of Rwanda (DGPR) 2.5%, others 33%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, the middle class, country people and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, the military, the middle class, country people and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $4.69 billion a year. Goods: gold; coffee, tea and cocoa; tantalum and niobium; tin ore. Services: tourism; transport.
-9. It buys abroad about $7.21 billion a year. Goods: electronics; processed food; chemicals and plastics; cars and trucks; machinery. Services: transport; tourism.
+8. It sells abroad about $4.68 billion a year. Goods: gold; coffee, tea and cocoa; tantalum and niobium; tin ore. Services: tourism; transport.
+9. It buys abroad about $7.20 billion a year. Goods: electronics; processed food; chemicals and plastics; cars and trucks; machinery. Services: transport; tourism.
 10. It trades most with China, India, Kenya, Uganda and the United States.
 11. The companies everybody there would name: Bank of Kigali (banking); MTN Rwanda (phones and internet, owned from South Africa); Rwanda Energy Group (electricity, owned by the state); RwandAir (airline, owned by the state); Bralirwa (beer, owned from the Netherlands); Airtel Rwanda (phones and internet); Inyange Industries (food). **Which one is missing, and which one shouldn't be here?**
 

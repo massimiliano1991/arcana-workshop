@@ -12,12 +12,12 @@ This is Tuvalu as a game we're building believes it will be on 1 January 2027, t
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 94%; in opposition: independents, against 6.3%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: city workers, business owners, the middle class, civil servants and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $3.45 million a year. Services: tourism; transport. Goods: fish.
+8. It sells abroad about $3.46 million a year. Services: tourism; transport. Goods: fish.
 9. It buys abroad about $46.3 million a year. Goods: metal products; fuels; ships and trains; machinery; processed food. Services: business services; transport.
 10. It trades most with China, Singapore, Fiji, Australia and Thailand.
 11. The companies everybody there would name: Tuvalu Electricity Corporation (electricity); Tuvalu Telecommunications Corporation (phones and internet); National Bank of Tuvalu (banking); Tuvalu Co-operative Society (shops). **Which one is missing, and which one shouldn't be here?**
@@ -31,7 +31,7 @@ This is Tuvalu as a game we're building believes it will be on 1 January 2027, t
 
 ### The state
 
-16. The country makes $60.7 million a year, $6,534 for each person. The state takes in 133% of that and spends 108%. Its debt is 2.6% of it.
+16. The country makes $60.7 million a year, $6,535 for each person. The state takes in 133% of that and spends 108%. Its debt is 2.6% of it.
 
 ### The world around it
 

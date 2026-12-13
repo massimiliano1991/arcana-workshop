@@ -13,11 +13,11 @@ This is Nepal as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. Leading the government: Rastriya Swatantra Party (RSP) 66%; in opposition: Nepali Congress (NC) 14%, Communist Party of Nepal (Unified Marxist-Leninist) (CPN-UML) 9.1%, Nepali Communist Party (NCP) 6.2%, Shram Sanskriti Party (SSP) 2.5%, Rastriya Prajatantra Party (RPP) 1.8%.
-7. The groups a leader can't ignore, the strongest first: the military, city workers, business owners, the middle class and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: city workers, business owners, the middle class, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $3.68 billion a year. Goods: processed food; coffee, tea and cocoa; clothes and shoes; yarn and fabric; wood products, paper and print. Services: tourism; business services.
+8. It sells abroad about $3.69 billion a year. Goods: processed food; coffee, tea and cocoa; clothes and shoes; yarn and fabric; wood products, paper and print. Services: tourism; business services.
 9. It buys abroad about $15.5 billion a year. Goods: fuels; chemicals and plastics; electronics; cars and trucks; machinery. Services: tourism; transport.
 10. It trades most with India, China, the United States, Singapore and the United Kingdom.
 11. The companies everybody there would name: Nepal Electricity Authority (electricity, owned by the state); Nepal Telecom (phones and internet, owned by the state); Nepal Oil Corporation (fuel, owned by the state); Nabil Bank (banking); Nepal Airlines (airline, owned by the state); Ncell (phones and internet); Chaudhary Group (food); Himalayan Bank (banking). **Which one is missing, and which one shouldn't be here?**

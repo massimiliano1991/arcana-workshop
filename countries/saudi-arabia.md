@@ -12,7 +12,7 @@ This is Saudi Arabia as a game we're building believes it will be on 1 January 2
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 95%; in opposition: independents, against 5.3%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
@@ -26,17 +26,17 @@ This is Saudi Arabia as a game we're building believes it will be on 1 January 2
 
 12. 35.6 million people live there, 85% of them in cities. A woman has 2.2 children on average.
 13. People live to 80 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 290 people.
-14. Somebody with a job in a company earns about 80,200 SAR a year ($21,399) on average. 3.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.3% a year. The money is the Saudi riyal, 3.75 for one US dollar. Its central bank keeps the interest rate at 4.8%.
+14. Somebody with a job in a company earns about 80,200 SAR a year ($21,388) on average. 3.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.1% a year. The money is the Saudi riyal, 3.75 for one US dollar. Its central bank keeps the interest rate at 4.8%.
 
 ### The state
 
-16. The country makes $1.27 trillion a year, $35,590 for each person. The state takes in 26% of that and spends 32%. Its debt is 33% of it.
+16. The country makes $1.26 trillion a year, $35,589 for each person. The state takes in 26% of that and spends 32%. Its debt is 33% of it.
 
 ### The world around it
 
 17. It has 250,000 soldiers.
-18. It has been striking the Houthis in Yemen since 2026. It isn't at war with any country. No armed group is fighting for power or for land inside it.
+18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
 19. The pacts it is in. Defence: Mecca Pact, Gulf joint defence, Red Sea maritime alliance, US-Saudi Arabia, Arab joint defence and 1 more; trade: Arab free trade area, Gulf Cooperation Council; other clubs: Board of Peace, OPEC+, G20, OIC, OPEC and 1 more.
 20. Nobody has sanctions on it. Its own sanctions are on Yemen.
 

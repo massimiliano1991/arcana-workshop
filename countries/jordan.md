@@ -5,7 +5,7 @@ This is Jordan as a game we're building believes it will be on 1 January 2027, t
 ### How it is run
 
 1. The king rules, for life, and picks the government.
-2. Parliament makes the laws, and the king can stop them. The government answers to the king, not to parliament.
+2. Parliament makes the laws, and the king can stop them. The king picks the government, but the elected house can bring it down.
 3. The judges are independent. The army takes its orders from the king.
 4. More than one party is allowed. The government controls much of the press. About 46 people in 100 are afraid to say what they think of the government.
 5. No vote that could change who leads is due.
@@ -13,7 +13,7 @@ This is Jordan as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Backing it from outside: National Charter Party (Mithaq) 15%, Eradah Party 14%, Progress Party (Taqaddum) 5.8%, Al-Islah Party 5.1%, National Union Movement (Etihad) 3.6%, Blessed Land Party 1.4%, Jordanian Labor Party 1.4% and smaller ones; in opposition: Umma Party (formerly Islamic Action Front) (IAF) 22%.
-7. The groups a leader can't ignore, the strongest first: the military, city workers, the middle class, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: city workers, the middle class, the military, business owners and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Jordan as a game we're building believes it will be on 1 January 2027, t
 
 12. 11.8 million people live there, 93% of them in cities. A woman has 2.5 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 11 die before their first birthday. There is one doctor for every 350 people, and 89% have safe water at home.
-14. Somebody with a job in a company earns about 6,700 JOD a year ($9,466) on average. 17% of the people who want a job don't have one. About 2.9% of the people live on less than $3 a day.
-15. Prices rise 1.9% a year. The money is the Jordanian dinar, 0.71 for one US dollar. Its central bank keeps the interest rate at 5.8%.
+14. Somebody with a job in a company earns about 6,720 JOD a year ($9,487) on average. 17% of the people who want a job don't have one. About 2.9% of the people live on less than $3 a day.
+15. Prices rise 2.7% a year. The money is the Jordanian dinar, 0.71 for one US dollar. Its central bank keeps the interest rate at 5.8%.
 
 ### The state
 
-16. The country makes $62.1 billion a year, $5,254 for each person. The state takes in 27% of that and spends 33%. Its debt is 85% of it.
+16. The country makes $62.2 billion a year, $5,254 for each person. The state takes in 27% of that and spends 33%. Its debt is 85% of it.
 
 ### The world around it
 

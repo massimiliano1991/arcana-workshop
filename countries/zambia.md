@@ -13,12 +13,12 @@ This is Zambia as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: United Party for National Development (UPND) 61%; in opposition: NRPUP 24%, Resolute Party (RP) 1.8%, others 13%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, city workers, the middle class and other states. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, city workers, the middle class, the military and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $10.3 billion a year. Goods: refined metals; processed food; chemicals and plastics; cement, glass and ceramics; nickel ore. Services: tourism.
-9. It buys abroad about $7.98 billion a year. Goods: fuels; machinery; chemicals and plastics; cars and trucks; fertilisers. Services: transport; banks and insurance.
+8. It sells abroad about $10.1 billion a year. Goods: refined metals; processed food; chemicals and plastics; cement, glass and ceramics; nickel ore. Services: tourism.
+9. It buys abroad about $7.83 billion a year. Goods: fuels; machinery; chemicals and plastics; cars and trucks; fertilisers. Services: transport; banks and insurance.
 10. It trades most with China, Switzerland, South Africa, DR Congo and India.
 11. The companies everybody there would name: Konkola Copper Mines (copper, owned from India); Kansanshi Mining (copper, owned from Canada); Lumwana Mining (copper, owned from Canada); Mopani Copper Mines (copper, owned from the United Arab Emirates); ZESCO (electricity, owned by the state); Airtel Zambia (phones and internet, owned from India); Zambian Breweries (beer, owned from Belgium); Zambia Sugar (sugar, owned from the United Kingdom). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Zambia as a game we're building believes it will be on 1 January 2027, t
 
 12. 23.0 million people live there, 46% of them in cities. A woman has 3.8 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 32 die before their first birthday. There is one doctor for every 3,100 people, and 23% have safe water at home.
-14. Somebody with a job in a company earns about 44,900 ZMW a year ($2,299) on average. 5.9% of the people who want a job don't have one. About 72% of the people live on less than $3 a day.
-15. Prices rise 14.2% a year. The money is the Zambian kwacha, 20 for one US dollar. Its central bank keeps the interest rate at 10.8%.
+14. Somebody with a job in a company earns about 44,100 ZMW a year ($2,259) on average. 5.9% of the people who want a job don't have one. About 72% of the people live on less than $3 a day.
+15. Prices rise 6.5% a year. The money is the Zambian kwacha, 20 for one US dollar. Its central bank keeps the interest rate at 10.8%.
 
 ### The state
 
-16. The country makes $29.9 billion a year, $1,266 for each person. The state takes in 25% of that and spends 27%. Its debt is 103% of it.
+16. The country makes $29.4 billion a year, $1,265 for each person. The state takes in 25% of that and spends 27%. Its debt is 102% of it.
 
 ### The world around it
 

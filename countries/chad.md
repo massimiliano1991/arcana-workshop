@@ -18,8 +18,8 @@ This is Chad as a game we're building believes it will be on 1 January 2027, the
 ### What it lives on
 
 8. It sells abroad about $6.64 billion a year. Goods: crude oil; gold; oilseeds. Services: business services; tourism.
-9. It buys abroad about $3.63 billion a year. Goods: processed food; medicines and vaccines; chemicals and plastics; machinery; motors, cables and solar panels. Services: transport; business services.
-10. It trades most with China, India, Germany, France and Turkey.
+9. It buys abroad about $3.64 billion a year. Goods: processed food; medicines and vaccines; chemicals and plastics; machinery; motors, cables and solar panels. Services: transport; business services.
+10. It trades most with China, Germany, India, France and Turkey.
 11. The companies everybody there would name: CNPC Chad (oil); Société Nationale d'Électricité (electricity); Cotontchad (cotton, owned by the state); Brasseries du Tchad (beer); Airtel Tchad (phones and internet, owned from India); Moov Africa Tchad (phones and internet, owned from Morocco); Société des Hydrocarbures du Tchad (oil). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there
@@ -36,7 +36,7 @@ This is Chad as a game we're building believes it will be on 1 January 2027, the
 ### The world around it
 
 17. It has 37,500 soldiers.
-18. It isn't at war with any country. Armed groups: Boko Haram (about 510 fighters, they want land). About 64 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Boko Haram (about 510 fighters). About 64 people die in the fighting each year.
 19. The pacts it is in. Trade: AfCFTA, CEMAC; other clubs: ECCAS, Francophonie, OIC, African Union.
 20. Nobody has sanctions on it.
 

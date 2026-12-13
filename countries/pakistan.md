@@ -17,8 +17,8 @@ This is Pakistan as a game we're building believes it will be on 1 January 2027,
 
 ### What it lives on
 
-8. It sells abroad about $38.6 billion a year. Goods: clothes and shoes; yarn and fabric; cereals; refined metals; furniture and household goods. Services: business services; transport.
-9. It buys abroad about $73.7 billion a year. Goods: chemicals and plastics; fuels; crude oil; processed food; steel. Services: transport; tourism.
+8. It sells abroad about $39.0 billion a year. Goods: clothes and shoes; yarn and fabric; cereals; refined metals; furniture and household goods. Services: business services; transport.
+9. It buys abroad about $75.0 billion a year. Goods: chemicals and plastics; fuels; crude oil; processed food; steel. Services: transport; tourism.
 10. It trades most with China, the United States, the United Arab Emirates, Saudi Arabia and the United Kingdom.
 11. The companies everybody there would name: Oil and Gas Development Company (oil, owned by the state); Pakistan State Oil (fuel, owned by the state); Habib Bank (banking); Engro (fertiliser and food); Pakistan International Airlines (airline); Jazz (phones and internet, owned from the United Arab Emirates); Lucky Cement (cement); PTCL (phones and internet, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Pakistan as a game we're building believes it will be on 1 January 2027,
 
 12. 262 million people live there, 40% of them in cities. A woman has 3.4 children on average.
 13. People live to 68 on average. Out of 1,000 babies, 45 die before their first birthday. There is one doctor for every 870 people, and 45% have safe water at home.
-14. Somebody with a job in a company earns about 582,000 PKR a year ($2,102) on average. 5.4% of the people who want a job don't have one. About 23% of the people live on less than $3 a day.
-15. Prices rise 3.6% a year. The money is the Pakistani rupee, 277 for one US dollar. Its central bank keeps the interest rate at 12%.
+14. Somebody with a job in a company earns about 590,000 PKR a year ($2,131) on average. 5.4% of the people who want a job don't have one. About 23% of the people live on less than $3 a day.
+15. Prices rise 9.4% a year. The money is the Pakistani rupee, 277 for one US dollar. Its central bank keeps the interest rate at 12%.
 
 ### The state
 
-16. The country makes $412 billion a year, $1,561 for each person. The state takes in 18% of that and spends 21%. Its debt is 74% of it.
+16. The country makes $416 billion a year, $1,562 for each person. The state takes in 18% of that and spends 21%. Its debt is 74% of it.
 
 ### The world around it
 
 17. It has 650,000 soldiers and 170 nuclear warheads.
-18. It has been at war with Afghanistan since 2025. Armed groups: Pakistani Taliban and Baloch (about 12,000 fighters, they want land). About 2,500 people die in the fighting each year.
+18. It has been at war with Afghanistan since 2025. Armed groups: Pakistani Taliban and Baloch (about 12,000 fighters). About 2,500 people die in the fighting each year.
 19. The pacts it is in. Defence: Mecca Pact, Red Sea maritime alliance, Badr memorandum, US major non-NATO allies; trade: SAFTA, China's trade deals; other clubs: Board of Peace, China-Pakistan, SCO, SAARC, OIC and 1 more.
 20. Sanctions on it: Afghanistan and India. Its own sanctions are on Afghanistan, India and Israel.
 

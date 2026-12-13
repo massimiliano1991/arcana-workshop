@@ -13,12 +13,12 @@ This is Senegal as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. In opposition: PASTEF 79%, Takku Wallu Senegal (Takku Wallu) 9.7%, Jamm ak Njarin 4.2%, Samm Sa Kaddu 1.8%, Andu Nawle 1.2%, others 4.2%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, city workers, the middle class and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, city workers, the middle class, civil servants and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $11.9 billion a year. Goods: gold; fuels; crude oil; fertilisers; fish. Services: tourism; business services.
-9. It buys abroad about $14.2 billion a year. Goods: fuels; processed food; chemicals and plastics; machinery; cereals. Services: business services; transport.
+9. It buys abroad about $14.3 billion a year. Goods: fuels; processed food; chemicals and plastics; machinery; cereals. Services: business services; transport.
 10. It trades most with China, India, France, Mali and the United States.
 11. The companies everybody there would name: Sonatel (phones and internet, owned from France); Senelec (electricity, owned by the state); Port autonome de Dakar (port, owned by the state); Industries Chimiques du Sénégal (phosphates); Sococim (cement, owned from France); Compagnie Sucrière Sénégalaise (sugar); Air Sénégal (airline, owned by the state); CBAO (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Senegal as a game we're building believes it will be on 1 January 2027, 
 
 12. 19.7 million people live there, 56% of them in cities. A woman has 3.6 children on average.
 13. People live to 69 on average. Out of 1,000 babies, 26 die before their first birthday. There is one doctor for every 9,200 people, and 27% have safe water at home.
-14. Somebody with a job in a company earns about 2.44 million XOF a year ($4,246) on average. 2.8% of the people who want a job don't have one. About 18% of the people live on less than $3 a day.
-15. Prices rise 1.7% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
+14. Somebody with a job in a company earns about 2.45 million XOF a year ($4,246) on average. 2.8% of the people who want a job don't have one. About 18% of the people live on less than $3 a day.
+15. Prices rise 1.7% a year. The money is the West African CFA franc, 578 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 
@@ -35,7 +35,7 @@ This is Senegal as a game we're building believes it will be on 1 January 2027, 
 
 ### The world around it
 
-17. It has 25,000 soldiers.
+17. It has 14,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
 19. The pacts it is in. Defence: ECOWAS defence; trade: AfCFTA, WAEMU, ECOWAS; other clubs: Francophonie, OIC, African Union.
 20. Nobody has sanctions on it.

@@ -13,12 +13,12 @@ This is Ghana as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. Leading the government: National Democratic Congress (NDC) 67%; in opposition: New Patriotic Party (NPP) 32%, others 1.4%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, the middle class, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, the middle class, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $42.2 billion a year. Goods: gold; crude oil; coffee, tea and cocoa; processed food. Services: business services; tourism.
-9. It buys abroad about $34.9 billion a year. Goods: chemicals and plastics; machinery; fuels; cars and trucks; processed food. Services: business services; transport.
+8. It sells abroad about $41.2 billion a year. Goods: gold; crude oil; coffee, tea and cocoa; processed food. Services: business services; tourism.
+9. It buys abroad about $33.9 billion a year. Goods: chemicals and plastics; machinery; fuels; cars and trucks; processed food. Services: business services; transport.
 10. It trades most with China, India, the United States, the United Kingdom and the Netherlands.
 11. The companies everybody there would name: Cocobod (cocoa, owned by the state); MTN Ghana (phones and internet, owned from South Africa); GNPC (oil, owned by the state); Newmont Ghana (gold, owned from the United States); Gold Fields Ghana (gold, owned from South Africa); Volta River Authority (electricity, owned by the state); GCB Bank (banking, owned by the state); Tullow Oil Ghana (oil, owned from the United Kingdom). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Ghana as a game we're building believes it will be on 1 January 2027, th
 
 12. 36.2 million people live there, 59% of them in cities. A woman has 3.2 children on average.
 13. People live to 66 on average. Out of 1,000 babies, 26 die before their first birthday. There is one doctor for every 3,800 people, and 43% have safe water at home.
-14. Somebody with a job in a company earns about 42,300 GHS a year ($3,622) on average. 3% of the people who want a job don't have one. About 39% of the people live on less than $3 a day.
-15. Prices rise 14.5% a year. The money is the Ghanaian cedi, 12 for one US dollar. Its central bank keeps the interest rate at 11%.
+14. Somebody with a job in a company earns about 41,400 GHS a year ($3,545) on average. 3% of the people who want a job don't have one. About 39% of the people live on less than $3 a day.
+15. Prices rise 5% a year. The money is the Ghanaian cedi, 12 for one US dollar. Its central bank keeps the interest rate at 11%.
 
 ### The state
 
-16. The country makes $120 billion a year, $3,227 for each person. The state takes in 19% of that and spends 18%. Its debt is 49% of it.
+16. The country makes $118 billion a year, $3,224 for each person. The state takes in 19% of that and spends 18%. Its debt is 49% of it.
 
 ### The world around it
 

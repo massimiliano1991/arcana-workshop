@@ -26,8 +26,8 @@ This is Djibouti as a game we're building believes it will be on 1 January 2027,
 
 12. 1.21 million people live there, 73% of them in cities. A woman has 2.5 children on average.
 13. People live to 66 on average. Out of 1,000 babies, 40 die before their first birthday. There is one doctor for every 4,700 people, and 37% have safe water at home.
-14. Somebody with a job in a company earns about 1.94 million DJF a year ($10,976) on average. 26% of the people who want a job don't have one. About 25% of the people live on less than $3 a day.
-15. Prices are standing still. The money is the Djiboutian franc, 177 for one US dollar. Its central bank keeps the interest rate at 4.1%.
+14. Somebody with a job in a company earns about 1.95 million DJF a year ($10,976) on average. 26% of the people who want a job don't have one. About 25% of the people live on less than $3 a day.
+15. Prices are standing still. The money is the Djiboutian franc, 178 for one US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state
 

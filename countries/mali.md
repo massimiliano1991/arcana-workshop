@@ -12,13 +12,13 @@ This is Mali as a game we're building believes it will be on 1 January 2027, the
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 95%; in opposition: independents, against 4.8%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the military, business owners, the middle class, country people and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $6.69 billion a year. Goods: gold; cotton, rubber, tobacco. Services: business services; tourism.
-9. It buys abroad about $8.14 billion a year. Goods: fuels; processed food; machinery; chemicals and plastics; cars and trucks. Services: transport; business services.
+8. It sells abroad about $6.68 billion a year. Goods: gold; cotton, rubber, tobacco. Services: business services; tourism.
+9. It buys abroad about $8.15 billion a year. Goods: fuels; processed food; machinery; chemicals and plastics; cars and trucks. Services: transport; business services.
 10. It trades most with China, India, Ivory Coast, Senegal and Turkey.
 11. The companies everybody there would name: Moov Africa Malitel (phones and internet, owned from Morocco); Énergie du Mali (electricity, owned by the state); Compagnie Malienne pour le Développement des Textiles (cotton, owned by the state); Orange Mali (phones and internet, owned from France); Banque de Développement du Mali (banking); Barrick Loulo-Gounkoto (gold, owned from Canada); Resolute Syama (gold, owned from Australia); Brasseries du Mali (beer). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Mali as a game we're building believes it will be on 1 January 2027, the
 
 12. 26.5 million people live there, 32% of them in cities. A woman has 5.2 children on average.
 13. People live to 62 on average. Out of 1,000 babies, 45 die before their first birthday. There is one doctor for every 5,400 people, and 12% have safe water at home.
-14. Somebody with a job in a company earns about 1.44 million XOF a year ($2,511) on average. 2.8% of the people who want a job don't have one. About 36% of the people live on less than $3 a day.
-15. Prices rise 3.4% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
+14. Somebody with a job in a company earns about 1.45 million XOF a year ($2,511) on average. 2.8% of the people who want a job don't have one. About 36% of the people live on less than $3 a day.
+15. Prices rise 3.4% a year. The money is the West African CFA franc, 578 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 

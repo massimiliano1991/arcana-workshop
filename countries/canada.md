@@ -13,12 +13,12 @@ This is Canada as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: Liberal Party of Canada 51%; in opposition: Conservative Party of Canada 40%, Bloc Québécois (BQ) 6.1%, New Democratic Party (NDP) 2%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $710 billion a year. Goods: crude oil; cars and trucks; chemicals and plastics; gold; processed food. Services: tourism; business services.
-9. It buys abroad about $752 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; electronics; processed food. Services: business services; tourism.
+8. It sells abroad about $712 billion a year. Goods: crude oil; cars and trucks; chemicals and plastics; gold; processed food. Services: tourism; business services.
+9. It buys abroad about $754 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; electronics; processed food. Services: business services; tourism.
 10. It trades most with the United States, China, the United Kingdom, Mexico and Japan.
 11. The companies everybody there would name: Royal Bank of Canada (banking); TD Bank (banking); Enbridge (pipelines); Suncor (oil); Canadian National Railway (railways); Loblaw (shops); Bell Canada (phones and internet); Shopify (software). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,18 +26,18 @@ This is Canada as a game we're building believes it will be on 1 January 2027, t
 
 12. 40.7 million people live there, 83% of them in cities. A woman has 1.3 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 360 people, and 97% have safe water at home.
-14. Somebody with a job in a company earns about 94,000 CAD a year ($66,271) on average. 7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.2% a year. The money is the Canadian dollar, 1.42 for one US dollar. Its central bank keeps the interest rate at 2.8%.
+14. Somebody with a job in a company earns about 94,200 CAD a year ($66,417) on average. 7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.1% a year. The money is the Canadian dollar, 1.42 for one US dollar. Its central bank keeps the interest rate at 2.8%.
 
 ### The state
 
-16. The country makes $2.34 trillion a year, $57,327 for each person. The state takes in 44% of that and spends 45%. Its debt is 114% of it.
+16. The country makes $2.35 trillion a year, $57,332 for each person. The state takes in 44% of that and spends 45%. Its debt is 114% of it.
 
 ### The world around it
 
 17. It has 75,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Defence: NATO, Security agreements with Ukraine, Five Eyes; trade: USMCA, CPTPP; other clubs: G20, APEC, G7, IEA, Francophonie and 3 more.
+19. The pacts it is in. Defence: NATO, Security agreements with Ukraine, NORAD, Five Eyes; trade: USMCA, CPTPP; other clubs: G20, APEC, G7, IEA, Francophonie and 3 more.
 20. Sanctions on it: Belarus and Russia. Its own sanctions are on Guatemala, Israel, Sri Lanka, Moldova, Myanmar, Belarus, Nicaragua and 7 more.
 
 ---

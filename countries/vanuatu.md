@@ -18,7 +18,7 @@ This is Vanuatu as a game we're building believes it will be on 1 January 2027, 
 ### What it lives on
 
 8. It sells abroad about $339 million a year. Services: tourism; transport. Goods: fish; fruit and vegetables.
-9. It buys abroad about $655 million a year. Goods: fuels; processed food; cars and trucks; ships and trains; chemicals and plastics. Services: tourism; transport.
+9. It buys abroad about $656 million a year. Goods: fuels; processed food; cars and trucks; ships and trains; chemicals and plastics. Services: tourism; transport.
 10. It trades most with China, Thailand, Australia, Singapore and Japan.
 11. The companies everybody there would name: Unelco (electricity); Digicel Vanuatu (phones and internet, owned from Australia); TVL Vanuatu (phones and internet); National Bank of Vanuatu (banking); Vanuatu Brewing (beer); BRED Bank Vanuatu (banking). **Which one is missing, and which one shouldn't be here?**
 

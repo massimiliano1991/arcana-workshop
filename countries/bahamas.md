@@ -13,7 +13,7 @@ This is the Bahamas as a game we're building believes it will be on 1 January 20
 ### Who has power
 
 6. Seats in parliament. Leading the government: Progressive Liberal Party (PLP) 80%; in opposition: Free National Movement (FNM) 20%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is the Bahamas as a game we're building believes it will be on 1 January 20
 
 12. 406,000 people live there, 81% of them in cities. A woman has 1.4 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 10 die before their first birthday. There is one doctor for every 530 people, and 91% have safe water at home.
-14. Somebody with a job in a company earns about 35,800 BSD a year ($35,769) on average. 9.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1.1% a year. The money is the Bahamian dollar, 1.00 for one US dollar. Its central bank keeps the interest rate at 4.1%.
+14. Somebody with a job in a company earns about 35,800 BSD a year ($35,768) on average. 9.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 1.2% a year. The money is the Bahamian dollar, 1.00 for one US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state
 
-16. The country makes $15.9 billion a year, $39,135 for each person. The state takes in 24% of that and spends 24%. Its debt is 72% of it.
+16. The country makes $15.9 billion a year, $39,136 for each person. The state takes in 24% of that and spends 24%. Its debt is 72% of it.
 
 ### The world around it
 

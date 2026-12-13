@@ -18,7 +18,7 @@ This is Togo as a game we're building believes it will be on 1 January 2027, the
 ### What it lives on
 
 8. It sells abroad about $2.53 billion a year. Goods: gold; oilseeds; phosphate, potash and sulphur; fruit and vegetables; processed food. Services: transport; business services.
-9. It buys abroad about $3.62 billion a year. Goods: fuels; clothes and shoes; cars and trucks; processed food; yarn and fabric. Services: transport; business services.
+9. It buys abroad about $3.63 billion a year. Goods: fuels; clothes and shoes; cars and trucks; processed food; yarn and fabric. Services: transport; business services.
 10. It trades most with India, China, France, Turkey and the United States.
 11. The companies everybody there would name: Togocom (phones and internet); Moov Africa Togo (phones and internet); Ecobank Transnational (banking); Société Nouvelle des Phosphates du Togo (phosphates); Port Autonome de Lomé (port, owned by the state); Lomé Container Terminal (port); CEET (electricity); Wacem (cement). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Togo as a game we're building believes it will be on 1 January 2027, the
 
 12. 10.1 million people live there, 45% of them in cities. A woman has 3.9 children on average.
 13. People live to 64 on average. Out of 1,000 babies, 33 die before their first birthday. There is one doctor for every 13,000 people, and 21% have safe water at home.
-14. Somebody with a job in a company earns about 1.15 million XOF a year ($2,003) on average. 2% of the people who want a job don't have one. About 34% of the people live on less than $3 a day.
-15. Prices rise 0.6% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
+14. Somebody with a job in a company earns about 1.16 million XOF a year ($2,003) on average. 2% of the people who want a job don't have one. About 34% of the people live on less than $3 a day.
+15. Prices rise 0.6% a year. The money is the West African CFA franc, 578 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 
-16. The country makes $12.0 billion a year, $1,190 for each person. The state takes in 24% of that and spends 27%. Its debt is 66% of it.
+16. The country makes $12.0 billion a year, $1,189 for each person. The state takes in 24% of that and spends 27%. Its debt is 66% of it.
 
 ### The world around it
 
 17. It has 20,000 soldiers.
-18. It isn't at war with any country. Armed groups: JNIM (about 550 fighters, they want land). About 68 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: JNIM (about 550 fighters). About 68 people die in the fighting each year.
 19. The pacts it is in. Defence: ECOWAS defence; trade: AfCFTA, WAEMU, ECOWAS; other clubs: Francophonie, OIC, African Union, Commonwealth.
 20. Nobody has sanctions on it.
 

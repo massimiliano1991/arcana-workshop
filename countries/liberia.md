@@ -13,7 +13,7 @@ This is Liberia as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Unity Party (UP) 15%; in government with it: others 37%; in opposition: Congress for Democratic Change (CDC) 34%, Collaborating Political Parties (CPP) 8.2%, Movement for Democracy and Reconstruction (MDR) 5.5%.
-7. The groups a leader can't ignore, the strongest first: the military, city workers, business owners, other states and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: city workers, business owners, the military, other states and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 

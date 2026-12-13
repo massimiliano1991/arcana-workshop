@@ -12,13 +12,13 @@ This is Micronesia as a game we're building believes it will be on 1 January 202
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 93%; in opposition: independents, against 7.1%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: business owners, the middle class, country people, other states and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $136 million a year. Goods: fish. Services: tourism; transport.
-9. It buys abroad about $352 million a year. Goods: processed food; fuels; meat, milk and eggs; cars and trucks; electronics. Services: transport; business services.
+9. It buys abroad about $353 million a year. Goods: processed food; fuels; meat, milk and eggs; cars and trucks; electronics. Services: transport; business services.
 10. It trades most with the United States, China, Thailand, South Korea and Taiwan.
 11. The companies everybody there would name: FSM Telecommunications Corporation (phones and internet, owned by the state); Bank of the Federated States of Micronesia (banking); Pohnpei Utilities Corporation (electricity); Caroline Islands Air (airline); Kosrae Utilities Authority (electricity). **Which one is missing, and which one shouldn't be here?**
 
@@ -27,7 +27,7 @@ This is Micronesia as a game we're building believes it will be on 1 January 202
 12. 115,000 people live there, 23% of them in cities. A woman has 2.6 children on average.
 13. People live to 68 on average. Out of 1,000 babies, 19 die before their first birthday. There is one doctor for every 1,000 people, and 20% have safe water at home.
 14. Somebody with a job in a company earns about $8,836 a year on average. 5.5% of the people who want a job don't have one. About 26% of the people live on less than $3 a day.
-15. Prices rise 3.1% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
+15. Prices rise 3.2% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 

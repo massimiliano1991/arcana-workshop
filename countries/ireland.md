@@ -13,12 +13,12 @@ This is Ireland as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Fianna Fáil (FF) 28%; in government with it: Fine Gael (FG) 22%; in opposition: Sinn Féin (SF) 22%, Social Democrats (SD) 6.9%, Labour Party 6.3%, Independent Ireland (II) 2.3%, People Before Profit–Solidarity (PBP–S) 1.7%, Aontú 1.1%, others 9.8%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, civil servants and city workers. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, civil servants, city workers and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $944 billion a year. Services: business services; IT and software. Goods: medicines and vaccines; medical and precision instruments; chemicals and plastics.
-9. It buys abroad about $716 billion a year. Services: business services; research. Goods: medicines and vaccines; aircraft, satellites and rockets; chemicals and plastics; electronics.
+8. It sells abroad about $945 billion a year. Services: business services; IT and software. Goods: medicines and vaccines; medical and precision instruments; chemicals and plastics.
+9. It buys abroad about $717 billion a year. Services: business services; research. Goods: medicines and vaccines; aircraft, satellites and rockets; chemicals and plastics; electronics.
 10. It trades most with the United States, the United Kingdom, Germany, China and France.
 11. The companies everybody there would name: ESB (electricity, owned by the state); AIB (banking); Bank of Ireland (banking); Ryanair (airline); CRH (building materials); Kerry Group (food); Dunnes Stores (shops); Musgrave (shops). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Ireland as a game we're building believes it will be on 1 January 2027, 
 
 12. 5.39 million people live there, 65% of them in cities. A woman has 1.6 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 260 people, and 96% have safe water at home.
-14. Somebody with a job in a company earns about 96,300 EUR a year ($109,252) on average. 4.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.4% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 96,500 EUR a year ($109,573) on average. 4.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.5% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $739 billion a year, $136,648 for each person. The state takes in 25% of that and spends 22%. Its debt is 34% of it.
+16. The country makes $741 billion a year, $136,644 for each person. The state takes in 25% of that and spends 22%. Its debt is 34% of it.
 
 ### The world around it
 

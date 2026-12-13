@@ -26,8 +26,8 @@ This is Andorra as a game we're building believes it will be on 1 January 2027, 
 
 12. 84,400 people live there, 89% of them in cities. A woman has 1.1 children on average.
 13. People live to 85 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 200 people, and 91% have safe water at home.
-14. Somebody with a job in a company earns about 38,800 EUR a year ($44,095) on average. 1.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.6% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 38,800 EUR a year ($44,094) on average. 1.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.7% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 

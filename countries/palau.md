@@ -12,12 +12,12 @@ This is Palau as a game we're building believes it will be on 1 January 2027, th
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 94%; in opposition: independents, against 6.3%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $76.5 million a year. Services: tourism; transport.
+8. It sells abroad about $76.6 million a year. Services: tourism; transport.
 9. It buys abroad about $259 million a year. Goods: fuels; machinery; ships and trains; cars and trucks; processed food. Services: transport; tourism.
 10. It trades most with the United States, China, South Korea, Japan and Turkey.
 11. The companies everybody there would name: Palau Public Utilities Corporation (electricity); Palau National Communications Corporation (phones and internet); Palau Pacific Resort (hotels); Bank of Guam Palau (banking); Palau Royal Resort (hotels); Surangel and Sons Company (shops). **Which one is missing, and which one shouldn't be here?**

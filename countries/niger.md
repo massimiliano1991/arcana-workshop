@@ -12,13 +12,13 @@ This is Niger as a game we're building believes it will be on 1 January 2027, th
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 95%; in opposition: independents, against 5.2%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the military, business owners, country people, other states and the middle class. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $1.98 billion a year. Goods: oilseeds; fuels; gold; crude oil; uranium. Services: business services; tourism.
-9. It buys abroad about $3.38 billion a year. Goods: processed food; cereals; medicines and vaccines; cars and trucks; fuels. Services: transport; business services.
+9. It buys abroad about $3.39 billion a year. Goods: processed food; cereals; medicines and vaccines; cars and trucks; fuels. Services: transport; business services.
 10. It trades most with China, India, Nigeria, Turkey and the United States.
 11. The companies everybody there would name: NIGELEC (electricity, owned by the state); Orange Niger (phones and internet, owned from France); Airtel Niger (phones and internet, owned from India); Société de Raffinage de Zinder (fuel, owned by the state); Bank of Africa Niger (banking, owned from Morocco); Ecobank Niger (banking); SOMAIR (uranium, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Niger as a game we're building believes it will be on 1 January 2027, th
 
 12. 29.5 million people live there, 18% of them in cities. A woman has 5.5 children on average.
 13. People live to 62 on average. Out of 1,000 babies, 62 die before their first birthday. There is one doctor for every 27,000 people, and 9% have safe water at home.
-14. Somebody with a job in a company earns about 930,000 XOF a year ($1,622) on average. 1.8% of the people who want a job don't have one. About 60% of the people live on less than $3 a day.
-15. Prices fall 1.7% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
+14. Somebody with a job in a company earns about 937,000 XOF a year ($1,622) on average. 1.8% of the people who want a job don't have one. About 60% of the people live on less than $3 a day.
+15. Prices fall 1.7% a year. The money is the West African CFA franc, 578 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 

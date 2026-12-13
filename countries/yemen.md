@@ -17,8 +17,8 @@ This is Yemen as a game we're building believes it will be on 1 January 2027, th
 
 ### What it lives on
 
-8. It sells abroad about $918 million a year. Goods: fish; refined metals; steel; fruit and vegetables; processed food. Services: business services; tourism.
-9. It buys abroad about $6.04 billion a year. Goods: processed food; chemicals and plastics; cereals; cars and trucks; clothes and shoes. Services: transport; business services.
+8. It sells abroad about $917 million a year. Goods: fish; refined metals; steel; fruit and vegetables; processed food. Services: business services; tourism.
+9. It buys abroad about $6.03 billion a year. Goods: processed food; chemicals and plastics; cereals; cars and trucks; clothes and shoes. Services: transport; business services.
 10. It trades most with China, Saudi Arabia, the United Arab Emirates, India and Turkey.
 11. The companies everybody there would name: Hayel Saeed Anam Group (food and trade); Yemenia (airline); SabaFon (phones and internet); Yemen Mobile (phones and internet); PetroMasila (oil); Aden Refinery Company (fuel); Public Electricity Corporation Yemen (electricity); Tadhamon International Islamic Bank (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -31,12 +31,12 @@ This is Yemen as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $14.8 billion a year, $327 for each person. The state takes in 9% of that and spends 12%. Its debt is 70% of it.
+16. The country makes $14.8 billion a year, $327 for each person. The state takes in 14% of that and spends 12%. Its debt is 70% of it.
 
 ### The world around it
 
 17. It has 100,000 soldiers.
-18. Saudi Arabia has been striking the Houthis inside it, on the government's side, since 2026. It isn't at war with any country. Armed groups: Houthis (about 200,000 fighters, against the government). About 1,600 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Houthis (about 200,000 fighters, against the government). About 1,600 people die in the fighting each year.
 19. The pacts it is in. Defence: Red Sea maritime alliance, Arab joint defence; trade: Arab free trade area; other clubs: OIC, Arab League.
 20. Sanctions on it: the UN, the United States, Saudi Arabia and Israel. Its own sanctions are on Israel.
 

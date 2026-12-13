@@ -13,12 +13,12 @@ This is Georgia as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Georgian Dream (GD) 77%; in opposition: For Georgia 12%, People's Power 7.9%, European Socialists 3%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $13.8 billion a year. Services: tourism; transport. Goods: drinks and tobacco; clothes and shoes; fertilisers; chemicals and plastics; processed food.
-9. It buys abroad about $16.8 billion a year. Goods: cars and trucks; chemicals and plastics; processed food; machinery; gold. Services: transport; tourism.
+9. It buys abroad about $16.9 billion a year. Goods: cars and trucks; chemicals and plastics; processed food; machinery; gold. Services: transport; tourism.
 10. It trades most with Turkey, the United States, Germany, Russia and China.
 11. The companies everybody there would name: TBC Bank (banking); Bank of Georgia (banking); Georgian Railway (railways, owned by the state); Silknet (phones and internet); Magti (phones and internet); Georgian Oil and Gas Corporation (gas); Evex (hospitals); Wissol Petroleum (fuel). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Georgia as a game we're building believes it will be on 1 January 2027, 
 
 12. 3.80 million people live there, 61% of them in cities. A woman has 1.8 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 180 people, and 71% have safe water at home.
-14. Somebody with a job in a company earns about 27,200 GEL a year ($10,613) on average. 12% of the people who want a job don't have one. About 4.1% of the people live on less than $3 a day.
-15. Prices rise 4.1% a year. The money is the Georgian lari, 2.57 for one US dollar. Its central bank keeps the interest rate at 8.3%.
+14. Somebody with a job in a company earns about 27,300 GEL a year ($10,654) on average. 12% of the people who want a job don't have one. About 4.1% of the people live on less than $3 a day.
+15. Prices rise 5.7% a year. The money is the Georgian lari, 2.57 for one US dollar. Its central bank keeps the interest rate at 8.3%.
 
 ### The state
 
-16. The country makes $38.8 billion a year, $10,140 for each person. The state takes in 29% of that and spends 30%. Its debt is 35% of it.
+16. The country makes $38.9 billion a year, $10,141 for each person. The state takes in 29% of that and spends 30%. Its debt is 35% of it.
 
 ### The world around it
 
-17. It has 37,000 soldiers.
-18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
+17. It has 20,000 soldiers.
+18. It isn't at war with any country. Armed groups: Abkhaz and South Ossetian forces (about 7,000 fighters, holding 18% of the land under a truce).
 19. The pacts it is in. Trade: China's trade deals; other clubs: EU candidates, Council of Europe.
 20. Sanctions on it: Czechia, Germany, Estonia, the United Kingdom, Lithuania, Latvia, Poland and 2 more.
 

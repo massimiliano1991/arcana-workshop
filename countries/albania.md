@@ -13,12 +13,12 @@ This is Albania as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Socialist Party of Albania (PS) 58%; backing it from outside: Social Democratic Party of Albania (PSD) 2.1%; in opposition: Democratic Party of Albania (PD) 29%, Freedom Party of Albania (PL) 2.9%, others 7.9%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $10.8 billion a year. Services: tourism; transport. Goods: clothes and shoes.
-9. It buys abroad about $12.9 billion a year. Goods: cars and trucks; chemicals and plastics; fuels; processed food; clothes and shoes. Services: tourism; transport.
+9. It buys abroad about $13.0 billion a year. Goods: cars and trucks; chemicals and plastics; fuels; processed food; clothes and shoes. Services: tourism; transport.
 10. It trades most with Italy, Greece, Germany, Kosovo and China.
 11. The companies everybody there would name: Albpetrol (oil, owned by the state); OSHEE (electricity, owned by the state); Vodafone Albania (phones and internet, owned from the United Kingdom); Banka Kombëtare Tregtare (banking, owned from Turkey); Raiffeisen Bank Albania (banking, owned from Austria); Credins Bank (banking); Bankers Petroleum (oil). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,18 +26,18 @@ This is Albania as a game we're building believes it will be on 1 January 2027, 
 
 12. 2.74 million people live there, 59% of them in cities. A woman has 1.3 children on average.
 13. People live to 80 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 530 people, and 71% have safe water at home.
-14. Somebody with a job in a company earns about 1.03 million ALL a year ($12,794) on average. 11% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.2% a year. The money is the Albanian lek, 81 for one US dollar. Its central bank keeps the interest rate at 2.5%.
+14. Somebody with a job in a company earns about 1.04 million ALL a year ($12,834) on average. 11% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.5% a year. The money is the Albanian lek, 81 for one US dollar. Its central bank keeps the interest rate at 2.5%.
 
 ### The state
 
-16. The country makes $30.8 billion a year, $11,235 for each person. The state takes in 27% of that and spends 29%. Its debt is 54% of it.
+16. The country makes $30.9 billion a year, $11,236 for each person. The state takes in 27% of that and spends 29%. Its debt is 54% of it.
 
 ### The world around it
 
 17. It has 7,500 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Defence: NATO, Security agreements with Ukraine; other clubs: Board of Peace, EU candidates, Francophonie, OIC, Council of Europe.
+19. The pacts it is in. Defence: NATO, Security agreements with Ukraine; trade: CEFTA; other clubs: Board of Peace, EU candidates, Francophonie, OIC, Council of Europe.
 20. Sanctions on it: Russia. Its own sanctions are on Iran, Venezuela, Russia and Belarus.
 
 ---

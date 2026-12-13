@@ -13,7 +13,7 @@ This is El Salvador as a game we're building believes it will be on 1 January 20
 ### Who has power
 
 6. Seats in parliament. Leading the government: New Ideas 90%; in opposition: others 10%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, city workers, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, the military, business owners and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is El Salvador as a game we're building believes it will be on 1 January 20
 
 12. 6.41 million people live there, 76% of them in cities. A woman has 1.7 children on average.
 13. People live to 73 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 620 people, and 68% have safe water at home.
-14. Somebody with a job in a company earns about $7,185 a year on average. 3.3% of the people who want a job don't have one. About 4.6% of the people live on less than $3 a day.
-15. Prices rise 0.4% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
+14. Somebody with a job in a company earns about $7,224 a year on average. 3.3% of the people who want a job don't have one. About 4.6% of the people live on less than $3 a day.
+15. Prices rise 2.5% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 
-16. The country makes $38.2 billion a year, $5,958 for each person. The state takes in 27% of that and spends 29%. Its debt is 85% of it.
+16. The country makes $38.4 billion a year, $5,959 for each person. The state takes in 27% of that and spends 29%. Its debt is 85% of it.
 
 ### The world around it
 

@@ -13,12 +13,12 @@ This is Singapore as a game we're building believes it will be on 1 January 2027
 ### Who has power
 
 6. Seats in parliament. Leading the government: People's Action Party (PAP) 80%; in opposition: Workers' Party (WP) 11%, others 8.4%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $949 billion a year. Services: business services; transport. Goods: semiconductors; chemicals and plastics; fuels; machinery; electronics.
-9. It buys abroad about $742 billion a year. Services: business services; transport. Goods: semiconductors; electronics; chemicals and plastics; crude oil; machinery.
+8. It sells abroad about $952 billion a year. Services: business services; transport. Goods: semiconductors; chemicals and plastics; fuels; machinery; electronics.
+9. It buys abroad about $745 billion a year. Services: business services; transport. Goods: semiconductors; electronics; chemicals and plastics; crude oil; machinery.
 10. It trades most with China, the United States, Japan, Taiwan and Malaysia.
 11. The companies everybody there would name: DBS (banking); Singapore Airlines (airline, owned by the state); Singtel (phones and internet, owned by the state); PSA International (port, owned by the state); OCBC (banking); UOB (banking); ST Engineering (engineering and defence, owned by the state); Wilmar International (palm oil). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Singapore as a game we're building believes it will be on 1 January 2027
 
 12. 5.93 million people live there, 100% of them in cities. A woman has 1.0 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 350 people.
-14. Somebody with a job in a company earns about 100,000 SGD a year ($78,556) on average. 2.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1% a year. The money is the Singapore dollar, 1.28 for one US dollar. Its central bank keeps the interest rate at 3.2%.
+14. Somebody with a job in a company earns about 101,000 SGD a year ($78,827) on average. 2.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.4% a year. The money is the Singapore dollar, 1.28 for one US dollar. Its central bank keeps the interest rate at 3.2%.
 
 ### The state
 
-16. The country makes $613 billion a year, $103,328 for each person. The state takes in 19% of that and spends 16%. Its debt is 159% of it.
+16. The country makes $614 billion a year, $103,327 for each person. The state takes in 19% of that and spends 16%. Its debt is 159% of it.
 
 ### The world around it
 

@@ -13,11 +13,11 @@ This is North Macedonia as a game we're building believes it will be on 1 Januar
 ### Who has power
 
 6. Seats in parliament. Leading the government: VMRO-DPMNE 46%; in government with it: VLEN Coalition (VLEN) 9.2%, For Our Macedonia (ZNAM) 4.2%, Socialist Party of Macedonia (SPM) 1.7%; in opposition: Social Democratic Union of Macedonia (SDSM) 13%, Democratic Union for Integration (BDI) 7.6%, The Left (Levica) 5%, LSh 2.5%, Alliance for Albanians (ASh) 2.5%, New Social Democratic Party (NSDP) 1.7%, others 6.7%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $9.75 billion a year. Goods: chemicals and plastics; motors, cables and solar panels; cars and trucks; clothes and shoes; furniture and household goods. Services: business services; transport.
+8. It sells abroad about $9.73 billion a year. Goods: chemicals and plastics; motors, cables and solar panels; cars and trucks; clothes and shoes; furniture and household goods. Services: business services; transport.
 9. It buys abroad about $12.8 billion a year. Goods: silver and platinum; fuels; processed food; cars and trucks; machinery. Services: business services; transport.
 10. It trades most with Germany, Serbia, Greece, China and Bulgaria.
 11. The companies everybody there would name: Elektrani na Severna Makedonija (electricity, owned by the state); Makedonski Telekom (phones and internet, owned from Germany); Komercijalna Banka (banking); Stopanska Banka (banking, owned from Greece); Skopsko (beer); Alkaloid (medicines); Vero (shops); Makpetrol (fuel). **Which one is missing, and which one shouldn't be here?**
@@ -26,18 +26,18 @@ This is North Macedonia as a game we're building believes it will be on 1 Januar
 
 12. 1.80 million people live there, 63% of them in cities. A woman has 1.5 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 340 people, and 81% have safe water at home.
-14. Somebody with a job in a company earns about 833,000 MKD a year ($15,405) on average. 12% of the people who want a job don't have one. About 3.9% of the people live on less than $3 a day.
-15. Prices rise 4% a year. The money is the Macedonian denar, 54 for one US dollar. Its central bank keeps the interest rate at 4.3%.
+14. Somebody with a job in a company earns about 829,000 MKD a year ($15,337) on average. 12% of the people who want a job don't have one. About 3.9% of the people live on less than $3 a day.
+15. Prices rise 2.3% a year. The money is the Macedonian denar, 54 for one US dollar. Its central bank keeps the interest rate at 4.3%.
 
 ### The state
 
-16. The country makes $19.3 billion a year, $10,680 for each person. The state takes in 32% of that and spends 36%. Its debt is 53% of it.
+16. The country makes $19.3 billion a year, $10,679 for each person. The state takes in 32% of that and spends 36%. Its debt is 54% of it.
 
 ### The world around it
 
 17. It has 6,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Defence: NATO; other clubs: EU candidates, Francophonie, Council of Europe.
+19. The pacts it is in. Defence: NATO; trade: CEFTA; other clubs: EU candidates, Francophonie, Council of Europe.
 20. Nobody has sanctions on it. Its own sanctions are on Iran, Venezuela, Russia and Belarus.
 
 ---

@@ -13,12 +13,12 @@ This is Bolivia as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Christian Democratic Party (PDC) 38%; in opposition: LIBRE 30%, Unity 20%, Popular Alliance 6.2%, others 6.2%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, city workers, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, the military, business owners and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $12.3 billion a year. Goods: silver and platinum; natural gas; processed food; zinc and lead ore; gold. Services: tourism; transport.
-9. It buys abroad about $12.4 billion a year. Goods: fuels; chemicals and plastics; machinery; cars and trucks; processed food. Services: transport; business services.
+8. It sells abroad about $12.0 billion a year. Goods: silver and platinum; natural gas; processed food; zinc and lead ore; gold. Services: tourism; transport.
+9. It buys abroad about $12.0 billion a year. Goods: fuels; chemicals and plastics; machinery; cars and trucks; processed food. Services: transport; business services.
 10. It trades most with China, Brazil, Argentina, the United States and Peru.
 11. The companies everybody there would name: YPFB (gas, owned by the state); Entel Bolivia (phones and internet, owned by the state); Banco Unión (banking, owned by the state); Cervecería Boliviana Nacional (beer, owned from Belgium); Tigo Bolivia (phones and internet, owned from Luxembourg); Banco Mercantil Santa Cruz (banking); Boliviana de Aviación (airline, owned by the state); Soboce (cement). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Bolivia as a game we're building believes it will be on 1 January 2027, 
 
 12. 12.9 million people live there, 72% of them in cities. A woman has 2.4 children on average.
 13. People live to 70 on average. Out of 1,000 babies, 13 die before their first birthday. There is one doctor for every 780 people, and 39% have safe water at home.
-14. Somebody with a job in a company earns about 71,000 BOB a year ($5,939) on average. 3% of the people who want a job don't have one. About 2.1% of the people live on less than $3 a day.
-15. Prices rise 19.7% a year. The money is the Bolivian boliviano, 12 for one US dollar. Its central bank keeps the interest rate at 3.7%.
+14. Somebody with a job in a company earns about 69,100 BOB a year ($5,779) on average. 3% of the people who want a job don't have one. About 2.1% of the people live on less than $3 a day.
+15. Prices rise 7.2% a year. The money is the Bolivian boliviano, 12 for one US dollar. Its central bank keeps the interest rate at 3.7%.
 
 ### The state
 
-16. The country makes $67.7 billion a year, $5,097 for each person. The state takes in 29% of that and spends 39%. Its debt is 86% of it.
+16. The country makes $66.4 billion a year, $5,092 for each person. The state takes in 28% of that and spends 39%. Its debt is 86% of it.
 
 ### The world around it
 

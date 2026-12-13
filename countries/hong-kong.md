@@ -26,12 +26,12 @@ This is Hong Kong as a game we're building believes it will be on 1 January 2027
 
 12. 7.35 million people live there, 100% of them in cities. A woman has 0.8 children on average.
 13. People live to 86 on average. Out of 1,000 babies, 1.4 die before their first birthday. There is one doctor for every 490 people.
-14. Somebody with a job in a company earns about $55,532 a year on average. 2.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1.4% a year. The money is the Hong Kong dollar. The interest rate is 4.3%.
+14. Somebody with a job in a company earns about $55,573 a year on average. 2.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 1.7% a year. The money is the Hong Kong dollar. The interest rate is 4.3%.
 
 ### The state
 
-16. The country makes $430 billion a year, $58,239 for each person. The state takes in 20% of that and spends 24%. Its debt is 13% of it.
+16. The country makes $430 billion a year, $58,241 for each person. The state takes in 20% of that and spends 24%. Its debt is 13% of it.
 
 ### The world around it
 

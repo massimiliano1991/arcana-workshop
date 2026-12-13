@@ -13,12 +13,12 @@ This is Japan as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. Leading the government: Liberal Democratic Party (LDP) 68%; in government with it: Nippon Ishin no Kai (Ishin) 7.8%; in opposition: Centrist Reform Alliance (CRA) 10%, Democratic Party For the People (DPFP) 6%, Sanseitō 3.2%, Team Mirai 2.4%, others 2.6%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $917 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; semiconductors; electronics. Services: tourism; research.
-9. It buys abroad about $984 billion a year. Goods: crude oil; electronics; chemicals and plastics; medicines and vaccines; natural gas. Services: business services; research.
+8. It sells abroad about $914 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; semiconductors; electronics. Services: tourism; research.
+9. It buys abroad about $979 billion a year. Goods: crude oil; electronics; chemicals and plastics; medicines and vaccines; natural gas. Services: business services; research.
 10. It trades most with the United States, China, Singapore, South Korea and Taiwan.
 11. The companies everybody there would name: Toyota (cars); NTT (phones and internet); Honda (cars and motorbikes); Sony (electronics and games); MUFG (banking); Hitachi (machines and trains); Japan Post (post, owned by the state); Seven and i (shops). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Japan as a game we're building believes it will be on 1 January 2027, th
 
 12. 122 million people live there, 92% of them in cities. A woman has 1.2 children on average.
 13. People live to 85 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 380 people.
-14. Somebody with a job in a company earns about 5.41 million JPY a year ($34,407) on average. 2.5% of the people who want a job don't have one. About 1.2% of the people live on less than $3 a day.
-15. Prices rise 3.2% a year. The money is the Japanese yen, 157 for one US dollar. Its central bank keeps the interest rate at 1.3%.
+14. Somebody with a job in a company earns about 5.39 million JPY a year ($34,299) on average. 2.5% of the people who want a job don't have one. About 1.2% of the people live on less than $3 a day.
+15. Prices rise 1.9% a year. The money is the Japanese yen, 157 for one US dollar. Its central bank keeps the interest rate at 1.3%.
 
 ### The state
 
-16. The country makes $4.46 trillion a year, $36,408 for each person. The state takes in 39% of that and spends 39%. Its debt is 205% of it.
+16. The country makes $4.45 trillion a year, $36,407 for each person. The state takes in 39% of that and spends 39%. Its debt is 205% of it.
 
 ### The world around it
 

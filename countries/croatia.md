@@ -13,12 +13,12 @@ This is Croatia as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Croatian Democratic Union (HDZ) 37%; in government with it: Homeland Movement (DP) 5.3%; backing it from outside: Croatian Social Liberal Party (HSLS) 1.3%, others 13%; in opposition: Social Democratic Party of Croatia (SDP) 23%, We Can! (Možemo) 6.7%, The Bridge (Most) 4.7%, DOMiNO 2%, Independent Democratic Serb Party (SDSS) 2%, Centre (Centar) 1.3%, NPS 1.3% and smaller ones.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $46.9 billion a year. Services: tourism; business services. Goods: processed food; chemicals and plastics; machinery; wood products, paper and print; motors, cables and solar panels.
-9. It buys abroad about $53.8 billion a year. Goods: chemicals and plastics; cars and trucks; processed food; machinery; clothes and shoes. Services: tourism; business services.
+9. It buys abroad about $53.9 billion a year. Goods: chemicals and plastics; cars and trucks; processed food; machinery; clothes and shoes. Services: tourism; business services.
 10. It trades most with Germany, Italy, Slovenia, Austria and Bosnia and Herzegovina.
 11. The companies everybody there would name: INA (oil and gas); HEP (electricity, owned by the state); Fortenova (shops); Hrvatski Telekom (phones and internet, owned from Germany); Zagrebačka banka (banking, owned from Italy); Podravka (food); Atlantic Grupa (food); Končar (electrical equipment). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Croatia as a game we're building believes it will be on 1 January 2027, 
 
 12. 3.80 million people live there, 58% of them in cities. A woman has 1.5 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 260 people, and 87% have safe water at home.
-14. Somebody with a job in a company earns about 28,700 EUR a year ($32,548) on average. 5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.8% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 28,700 EUR a year ($32,563) on average. 5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 4% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $107 billion a year, $27,869 for each person. The state takes in 45% of that and spends 48%. Its debt is 57% of it.
+16. The country makes $107 billion a year, $27,868 for each person. The state takes in 45% of that and spends 48%. Its debt is 57% of it.
 
 ### The world around it
 

@@ -13,12 +13,12 @@ This is Poland as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: Civic Coalition (KO) 33%; in government with it: Polish People's Party (PSL) 7%, New Left (NL) 4.6%, Poland 2050 (PL2050) 3.3%, Centre (Centrum) 3.3%; in opposition: Law and Justice (PiS) 32%, Rozwoj Plus (R+) 8.7%, Confederation Liberty and Independence (Konfederacja) 3.7%, others 4.1%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $489 billion a year. Goods: cars and trucks; chemicals and plastics; processed food; furniture and household goods; machinery. Services: business services; transport.
-9. It buys abroad about $477 billion a year. Goods: chemicals and plastics; cars and trucks; machinery; electronics; clothes and shoes. Services: business services; IT and software.
+8. It sells abroad about $488 billion a year. Goods: cars and trucks; chemicals and plastics; processed food; furniture and household goods; machinery. Services: business services; transport.
+9. It buys abroad about $475 billion a year. Goods: chemicals and plastics; cars and trucks; machinery; electronics; clothes and shoes. Services: business services; IT and software.
 10. It trades most with Germany, China, France, the United Kingdom and the United States.
 11. The companies everybody there would name: Orlen (fuel, owned by the state); PKO Bank Polski (banking, owned by the state); PGE (electricity, owned by the state); KGHM (copper, owned by the state); Biedronka (shops, owned from Portugal); PZU (insurance, owned by the state); PKP (railways, owned by the state); Orange Polska (phones and internet, owned from France). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Poland as a game we're building believes it will be on 1 January 2027, t
 
 12. 37.7 million people live there, 60% of them in cities. A woman has 1.3 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 250 people, and 89% have safe water at home.
-14. Somebody with a job in a company earns about 123,000 PLN a year ($31,889) on average. 2.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.9% a year. The money is the Polish zloty, 3.85 for one US dollar. Its central bank keeps the interest rate at 3.8%.
+14. Somebody with a job in a company earns about 122,000 PLN a year ($31,820) on average. 2.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3% a year. The money is the Polish zloty, 3.85 for one US dollar. Its central bank keeps the interest rate at 3.8%.
 
 ### The state
 
-16. The country makes $1.05 trillion a year, $27,679 for each person. The state takes in 43% of that and spends 50%. Its debt is 61% of it.
+16. The country makes $1.05 trillion a year, $27,678 for each person. The state takes in 43% of that and spends 50%. Its debt is 61% of it.
 
 ### The world around it
 

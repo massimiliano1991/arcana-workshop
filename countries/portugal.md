@@ -13,7 +13,7 @@ This is Portugal as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Social Democratic Party (PSD) 39%; in opposition: Chega (CH) 26%, Socialist Party (PS) 25%, Liberal Initiative (IL) 3.9%, LIVRE 2.6%, Portuguese Communist Party (PCP) 1.3%, others 2.6%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,8 +26,8 @@ This is Portugal as a game we're building believes it will be on 1 January 2027,
 
 12. 10.4 million people live there, 62% of them in cities. A woman has 1.5 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 170 people, and 95% have safe water at home.
-14. Somebody with a job in a company earns about 28,900 EUR a year ($32,755) on average. 6.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.4% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 28,900 EUR a year ($32,811) on average. 6.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.1% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 

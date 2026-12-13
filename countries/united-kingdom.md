@@ -13,12 +13,12 @@ This is the United Kingdom as a game we're building believes it will be on 1 Jan
 ### Who has power
 
 6. Seats in parliament. Leading the government: Labour Party 62%; in opposition: Conservative Party 18%, Liberal Democrats (Lib Dem) 11%, Reform UK 1.2%, Scottish National Party (SNP) 1.2%, Sinn Féin (SF) 1.1%, others 5.2%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $1.13 trillion a year. Services: business services; banks and insurance. Goods: cars and trucks; machinery; aircraft, satellites and rockets; chemicals and plastics; medicines and vaccines.
-9. It buys abroad about $1.28 trillion a year. Goods: cars and trucks; chemicals and plastics; gold; machinery; processed food. Services: business services; tourism.
+9. It buys abroad about $1.27 trillion a year. Goods: cars and trucks; chemicals and plastics; machinery; gold; processed food. Services: business services; tourism.
 10. It trades most with the United States, Germany, Ireland, China and France.
 11. The companies everybody there would name: HSBC (banking); Tesco (shops); Shell (oil and gas); BP (oil and gas); BT Group (phones and internet); Lloyds Banking Group (banking); Unilever (food and soap); AstraZeneca (medicines). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is the United Kingdom as a game we're building believes it will be on 1 Jan
 
 12. 70.2 million people live there, 83% of them in cities. A woman has 1.5 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 300 people.
-14. Somebody with a job in a company earns about 49,800 GBP a year ($66,252) on average. 4.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 4% a year. The money is the British pound, 0.75 for one US dollar. Its central bank keeps the interest rate at 4%.
+14. Somebody with a job in a company earns about 49,700 GBP a year ($66,124) on average. 4.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.2% a year. The money is the British pound, 0.75 for one US dollar. Its central bank keeps the interest rate at 4%.
 
 ### The state
 
-16. The country makes $4.04 trillion a year, $57,149 for each person. The state takes in 42% of that and spends 46%. Its debt is 103% of it.
+16. The country makes $4.03 trillion a year, $57,147 for each person. The state takes in 42% of that and spends 46%. Its debt is 103% of it.
 
 ### The world around it
 

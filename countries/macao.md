@@ -26,12 +26,12 @@ This is Macao as a game we're building believes it will be on 1 January 2027, th
 
 12. 724,000 people live there, 100% of them in cities. A woman has 0.7 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 330 people.
-14. Somebody with a job in a company earns about $47,962 a year on average. 2.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about $47,961 a year on average. 2.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 0.3% a year. The money is the Macanese pataca. The interest rate is 4.3%.
 
 ### The state
 
-16. The country makes $52.3 billion a year, $72,172 for each person. The state takes in 31% of that and spends 23%. Its debt is 0% of it.
+16. The country makes $52.3 billion a year, $72,174 for each person. The state takes in 31% of that and spends 23%. Its debt is 0% of it.
 
 ### The world around it
 

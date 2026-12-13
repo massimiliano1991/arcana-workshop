@@ -13,12 +13,12 @@ This is Germany as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Christian Democratic Union of Germany (CDU) 26%; in government with it: Social Democratic Party of Germany (SPD) 19%, Christian Social Union in Bavaria (CSU) 7%; in opposition: Alternative for Germany (AfD) 24%, Alliance 90/The Greens (Greens) 13%, The Left (Linke) 10%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $1.89 trillion a year. Goods: cars and trucks; machinery; chemicals and plastics; medicines and vaccines; medical and precision instruments. Services: business services; transport.
-9. It buys abroad about $1.86 trillion a year. Goods: cars and trucks; chemicals and plastics; machinery; electronics; motors, cables and solar panels. Services: business services; tourism.
+9. It buys abroad about $1.87 trillion a year. Goods: cars and trucks; chemicals and plastics; machinery; electronics; motors, cables and solar panels. Services: business services; tourism.
 10. It trades most with the United States, China, France, the Netherlands and Poland.
 11. The companies everybody there would name: Volkswagen (cars); Mercedes-Benz (cars); BMW (cars); Siemens (machines and trains); Deutsche Telekom (phones and internet); Deutsche Bahn (railways, owned by the state); BASF (chemicals); Allianz (insurance). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Germany as a game we're building believes it will be on 1 January 2027, 
 
 12. 83.5 million people live there, 82% of them in cities. A woman has 1.5 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 220 people.
-14. Somebody with a job in a company earns about 61,500 EUR a year ($69,796) on average. 3.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.3% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 61,600 EUR a year ($69,881) on average. 3.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.8% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 

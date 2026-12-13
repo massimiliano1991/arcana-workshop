@@ -17,8 +17,8 @@ This is Kyrgyzstan as a game we're building believes it will be on 1 January 202
 
 ### What it lives on
 
-8. It sells abroad about $9.45 billion a year. Goods: gold; fruit and vegetables. Services: tourism; business services.
-9. It buys abroad about $18.4 billion a year. Goods: cars and trucks; clothes and shoes; furniture and household goods; machinery; chemicals and plastics. Services: transport; tourism.
+8. It sells abroad about $9.50 billion a year. Goods: gold; fruit and vegetables. Services: tourism; business services.
+9. It buys abroad about $18.6 billion a year. Goods: cars and trucks; clothes and shoes; furniture and household goods; machinery; chemicals and plastics. Services: transport; tourism.
 10. It trades most with China, Russia, Kazakhstan, Turkey and the United Kingdom.
 11. The companies everybody there would name: Kumtor Gold Company (gold, owned by the state); National Electric Grid of Kyrgyzstan (electricity); Mega (phones and internet, owned by the state); O! (phones and internet); Optima Bank (banking); Gazprom Kyrgyzstan (gas); Beeline Kyrgyzstan (phones and internet). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Kyrgyzstan as a game we're building believes it will be on 1 January 202
 
 12. 7.48 million people live there, 35% of them in cities. A woman has 2.7 children on average.
 13. People live to 72 on average. Out of 1,000 babies, 13 die before their first birthday. There is one doctor for every 640 people, and 74% have safe water at home.
-14. Somebody with a job in a company earns about 449,000 KGS a year ($5,134) on average. 3.5% of the people who want a job don't have one. About 2.2% of the people live on less than $3 a day.
-15. Prices rise 8.4% a year. The money is the Kyrgyz som, 87 for one US dollar. Its central bank keeps the interest rate at 12%.
+14. Somebody with a job in a company earns about 452,000 KGS a year ($5,173) on average. 3.5% of the people who want a job don't have one. About 2.2% of the people live on less than $3 a day.
+15. Prices rise 11.7% a year. The money is the Kyrgyz som, 87 for one US dollar. Its central bank keeps the interest rate at 12%.
 
 ### The state
 
-16. The country makes $24.4 billion a year, $3,221 for each person. The state takes in 35% of that and spends 31%. Its debt is 37% of it.
+16. The country makes $24.6 billion a year, $3,221 for each person. The state takes in 35% of that and spends 32%. Its debt is 37% of it.
 
 ### The world around it
 

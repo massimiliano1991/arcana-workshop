@@ -13,12 +13,12 @@ This is Bangladesh as a game we're building believes it will be on 1 January 202
 ### Who has power
 
 6. Seats in parliament. Leading the government: Bangladesh Nationalist Party (BNP) 71%; in opposition: Bangladesh Jamaat-e-Islami (Jamaat) 22%, National Citizen Party (NCP) 2.3%, others 5.2%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, country people and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, country people and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $52.3 billion a year. Goods: clothes and shoes; yarn and fabric. Services: business services; research.
-9. It buys abroad about $83.8 billion a year. Goods: yarn and fabric; chemicals and plastics; fuels; processed food; machinery. Services: transport; business services.
+9. It buys abroad about $83.6 billion a year. Goods: yarn and fabric; chemicals and plastics; fuels; processed food; machinery. Services: transport; business services.
 10. It trades most with China, India, the United States, Singapore and Germany.
 11. The companies everybody there would name: Petrobangla (gas, owned by the state); Bangladesh Power Development Board (electricity, owned by the state); Grameenphone (phones and internet, owned from Norway); Robi Axiata (phones and internet, owned from Malaysia); Square Pharmaceuticals (medicines); Pran-RFL Group (food); Walton Hi-Tech Industries (home appliances); Islami Bank Bangladesh (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Bangladesh as a game we're building believes it will be on 1 January 202
 
 12. 179 million people live there, 33% of them in cities. A woman has 2.1 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 21 die before their first birthday. There is one doctor for every 1,400 people, and 59% have safe water at home.
-14. Somebody with a job in a company earns about 423,000 BDT a year ($3,414) on average. 3.8% of the people who want a job don't have one. About 5.7% of the people live on less than $3 a day.
-15. Prices rise 9% a year. The money is the Bangladeshi taka, 124 for one US dollar. Its central bank keeps the interest rate at 9.5%.
+14. Somebody with a job in a company earns about 423,000 BDT a year ($3,410) on average. 3.8% of the people who want a job don't have one. About 5.7% of the people live on less than $3 a day.
+15. Prices rise 8.5% a year. The money is the Bangladeshi taka, 124 for one US dollar. Its central bank keeps the interest rate at 9.5%.
 
 ### The state
 
-16. The country makes $469 billion a year, $2,574 for each person. The state takes in 9.9% of that and spends 13%. Its debt is 43% of it.
+16. The country makes $468 billion a year, $2,574 for each person. The state takes in 9.9% of that and spends 13%. Its debt is 43% of it.
 
 ### The world around it
 

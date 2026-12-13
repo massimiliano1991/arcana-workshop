@@ -13,7 +13,7 @@ This is Morocco as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Authenticity and Modernity Party (PAM) 25%; in government with it: Istiqlal Party (PI) 16%, Socialist Union of Popular Forces (USFP) 6.6%, Party of Progress and Socialism (PPS) 4.8%; backing it from outside: Constitutional Union (UC) 4.3%, Social Democratic Movement (MDS) 2%; in opposition: National Rally of Independents (RNI) 17%, Justice and Development Party (PJD) 14%, Popular Movement (MP) 7.3%, Left Alliance (AG) 2%, others 1.5%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,8 +26,8 @@ This is Morocco as a game we're building believes it will be on 1 January 2027, 
 
 12. 39.0 million people live there, 63% of them in cities. A woman has 2.1 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 13 die before their first birthday. There is one doctor for every 1,400 people, and 80% have safe water at home.
-14. Somebody with a job in a company earns about 67,300 MAD a year ($6,956) on average. 9% of the people who want a job don't have one. About 3.7% of the people live on less than $3 a day.
-15. Prices rise 0.8% a year. The money is the Moroccan dirham, 9.67 for one US dollar. Its central bank keeps the interest rate at 2.3%.
+14. Somebody with a job in a company earns about 67,100 MAD a year ($6,935) on average. 9% of the people who want a job don't have one. About 3.7% of the people live on less than $3 a day.
+15. Prices fall 0.4% a year. The money is the Moroccan dirham, 9.67 for one US dollar. Its central bank keeps the interest rate at 2.3%.
 
 ### The state
 
@@ -36,7 +36,7 @@ This is Morocco as a game we're building believes it will be on 1 January 2027, 
 ### The world around it
 
 17. It has 200,000 soldiers.
-18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
+18. It isn't at war with any country. Armed groups: Polisario Front (about 6,000 fighters, holding 13% of the land under a truce).
 19. The pacts it is in. Defence: US major non-NATO allies; trade: AfCFTA, Arab free trade area, US trade deals; other clubs: Board of Peace, Abraham Accords, Arab Maghreb Union, Francophonie, OIC and 2 more.
 20. Sanctions on it: Algeria.
 

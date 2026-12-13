@@ -13,12 +13,12 @@ This is Taiwan as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: Democratic Progressive Party (DPP) 45%; in opposition: Kuomintang (KMT) 47%, Taiwan People's Party (TPP) 7.1%, others less than 1%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $634 billion a year. Goods: semiconductors; electronics; chemicals and plastics; machinery. Services: business services.
-9. It buys abroad about $481 billion a year. Goods: semiconductors; electronics; machinery; chemicals and plastics; crude oil. Services: business services; tourism.
+8. It sells abroad about $635 billion a year. Goods: semiconductors; electronics; chemicals and plastics; machinery. Services: business services.
+9. It buys abroad about $482 billion a year. Goods: semiconductors; electronics; machinery; chemicals and plastics; crude oil. Services: business services; tourism.
 10. It trades most with China, the United States, Singapore, Japan and South Korea.
 11. The companies everybody there would name: TSMC (chips); Foxconn (electronics); Taipower (electricity, owned by the state); CPC Corporation (fuel, owned by the state); MediaTek (chips); Chunghwa Telecom (phones and internet); Formosa Plastics (chemicals); Cathay Financial (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Taiwan as a game we're building believes it will be on 1 January 2027, t
 
 12. 22.9 million people live there, 80% of them in cities. A woman has 0.9 children on average.
 13. People live to 81 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 430 people, and 97% have safe water at home.
-14. Somebody with a job in a company earns about 1.01 million TWD a year ($31,651) on average. 3.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1.8% a year. The money is the New Taiwan dollar, 32 for one US dollar. Its central bank keeps the interest rate at 2%.
+14. Somebody with a job in a company earns about 1.01 million TWD a year ($31,713) on average. 3.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.6% a year. The money is the New Taiwan dollar, 32 for one US dollar. Its central bank keeps the interest rate at 2%.
 
 ### The state
 
-16. The country makes $933 billion a year, $40,597 for each person. The state takes in 20% of that and spends 20%. Its debt is 27% of it.
+16. The country makes $934 billion a year, $40,598 for each person. The state takes in 20% of that and spends 20%. Its debt is 27% of it.
 
 ### The world around it
 

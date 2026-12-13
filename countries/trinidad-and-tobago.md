@@ -13,7 +13,7 @@ This is Trinidad and Tobago as a game we're building believes it will be on 1 Ja
 ### Who has power
 
 6. Seats in parliament. Leading the government: United National Congress (UNC) 63%; in opposition: People's National Movement (PNM) 32%, Tobago People's Party (TPP) 4.9%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Trinidad and Tobago as a game we're building believes it will be on 1 Ja
 
 12. 1.51 million people live there, 54% of them in cities. A woman has 1.5 children on average.
 13. People live to 74 on average. Out of 1,000 babies, 16 die before their first birthday. There is one doctor for every 240 people, and 69% have safe water at home.
-14. Somebody with a job in a company earns about 95,400 TTD a year ($14,148) on average. 3.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1% a year. The money is the Trinidad and Tobago dollar, 6.74 for one US dollar. Its central bank keeps the interest rate at 4.1%.
+14. Somebody with a job in a company earns about 95,200 TTD a year ($14,123) on average. 3.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 0.3% a year. The money is the Trinidad and Tobago dollar, 6.74 for one US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state
 
-16. The country makes $25.9 billion a year, $17,074 for each person. The state takes in 29% of that and spends 33%. Its debt is 85% of it.
+16. The country makes $25.8 billion a year, $17,074 for each person. The state takes in 29% of that and spends 33%. Its debt is 85% of it.
 
 ### The world around it
 

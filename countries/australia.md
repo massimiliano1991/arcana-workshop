@@ -13,7 +13,7 @@ This is Australia as a game we're building believes it will be on 1 January 2027
 ### Who has power
 
 6. Seats in parliament. Leading the government: Australian Labor Party (ALP) 63%; in opposition: Liberal Party of Australia 18%, National Party of Australia (Nationals) 9.3%, One Nation (PHON) 1.3%, Community Strong 1.3%, others 7.3%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Australia as a game we're building believes it will be on 1 January 2027
 
 12. 27.4 million people live there, 88% of them in cities. A woman has 1.6 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 250 people.
-14. Somebody with a job in a company earns about 103,000 AUD a year ($71,498) on average. 4.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 103,000 AUD a year ($71,497) on average. 4.2% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 3% a year. The money is the Australian dollar, 1.44 for one US dollar. Its central bank keeps the interest rate at 4.8%.
 
 ### The state
 
-16. The country makes $1.82 trillion a year, $66,060 for each person. The state takes in 41% of that and spends 43%. Its debt is 52% of it.
+16. The country makes $1.82 trillion a year, $66,061 for each person. The state takes in 41% of that and spends 43%. Its debt is 52% of it.
 
 ### The world around it
 

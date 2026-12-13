@@ -13,12 +13,12 @@ This is Hungary as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Tisza Party 71%; in opposition: Fidesz–KDNP 26%, Our Homeland Movement (Mi Hazánk) 3%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $166 billion a year. Goods: cars and trucks; electronics; chemicals and plastics; machinery; motors, cables and solar panels. Services: transport; business services.
-9. It buys abroad about $160 billion a year. Goods: cars and trucks; chemicals and plastics; electronics; machinery; motors, cables and solar panels. Services: business services; transport.
+8. It sells abroad about $164 billion a year. Goods: cars and trucks; electronics; chemicals and plastics; machinery; motors, cables and solar panels. Services: transport; business services.
+9. It buys abroad about $158 billion a year. Goods: cars and trucks; chemicals and plastics; electronics; machinery; motors, cables and solar panels. Services: business services; transport.
 10. It trades most with Germany, Austria, Poland, China and the United States.
 11. The companies everybody there would name: MOL (oil and gas); OTP Bank (banking); MVM Group (electricity, owned by the state); Audi Hungaria (cars, owned from Germany); Magyar Telekom (phones and internet, owned from Germany); Richter Gedeon (medicines); Spar Magyarország (shops, owned from Austria); MAV Group (railways, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Hungary as a game we're building believes it will be on 1 January 2027, 
 
 12. 9.56 million people live there, 71% of them in cities. A woman has 1.5 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 290 people.
-14. Somebody with a job in a company earns about 8.63 million HUF a year ($26,775) on average. 4.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 4.5% a year. The money is the Hungarian forint, 322 for one US dollar. Its central bank keeps the interest rate at 5.5%.
+14. Somebody with a job in a company earns about 8.56 million HUF a year ($26,560) on average. 4.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 1.2% a year. The money is the Hungarian forint, 322 for one US dollar. Its central bank keeps the interest rate at 5.5%.
 
 ### The state
 
-16. The country makes $249 billion a year, $25,920 for each person. The state takes in 43% of that and spends 47%. Its debt is 75% of it.
+16. The country makes $248 billion a year, $25,916 for each person. The state takes in 43% of that and spends 47%. Its debt is 75% of it.
 
 ### The world around it
 

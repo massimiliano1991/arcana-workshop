@@ -13,11 +13,11 @@ This is Barbados as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Barbados Labour Party (BLP) 100%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $2.91 billion a year. Services: tourism; banks and insurance. Goods: drinks and tobacco.
+8. It sells abroad about $2.92 billion a year. Services: tourism; banks and insurance. Goods: drinks and tobacco.
 9. It buys abroad about $3.33 billion a year. Goods: fuels; processed food; chemicals and plastics; cars and trucks; machinery. Services: banks and insurance; business services.
 10. It trades most with the United States, France, China, the Netherlands and Canada.
 11. The companies everybody there would name: Banks Holdings (beer, owned from Brazil); Goddard Enterprises (food); Massy Stores Barbados (shops); Barbados Light and Power (electricity, owned from Canada); Flow Barbados (phones and internet); CIBC Caribbean (banking); Barbados Water Authority (water). **Which one is missing, and which one shouldn't be here?**
@@ -26,12 +26,12 @@ This is Barbados as a game we're building believes it will be on 1 January 2027,
 
 12. 283,000 people live there, 60% of them in cities. A woman has 1.7 children on average.
 13. People live to 77 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 340 people, and 78% have safe water at home.
-14. Somebody with a job in a company earns about 47,200 BBD a year ($23,357) on average. 6.4% of the people who want a job don't have one. About 1.7% of the people live on less than $3 a day.
-15. Prices rise 0.8% a year. The money is the Barbados dollar, 2.02 for one US dollar. Its central bank keeps the interest rate at 4.1%.
+14. Somebody with a job in a company earns about 46,700 BBD a year ($23,357) on average. 6.4% of the people who want a job don't have one. About 1.7% of the people live on less than $3 a day.
+15. Prices rise 0.8% a year. The money is the Barbados dollar, 2.00 for one US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state
 
-16. The country makes $8.07 billion a year, $28,505 for each person. The state takes in 33% of that and spends 32%. Its debt is 96% of it.
+16. The country makes $8.07 billion a year, $28,506 for each person. The state takes in 33% of that and spends 32%. Its debt is 96% of it.
 
 ### The world around it
 

@@ -13,7 +13,7 @@ This is Norway as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: Labour Party (Ap) 31%; backing it from outside: Socialist Left Party (SV) 5.3%, Centre Party (Sp) 5.3%, Red Party 5.3%, Green Party (MDG) 4.7%; in opposition: Progress Party (FrP) 28%, Conservative Party 14%, Christian Democratic Party (KrF) 4.1%, Liberal Party 1.8%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,12 +26,12 @@ This is Norway as a game we're building believes it will be on 1 January 2027, t
 
 12. 5.67 million people live there, 84% of them in cities. A woman has 1.4 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 200 people.
-14. Somebody with a job in a company earns about 834,000 NOK a year ($86,941) on average. 4.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.1% a year. The money is the Norwegian krone, 9.59 for one US dollar. Its central bank keeps the interest rate at 4.5%.
+14. Somebody with a job in a company earns about 834,000 NOK a year ($86,939) on average. 4.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3% a year. The money is the Norwegian krone, 9.59 for one US dollar. Its central bank keeps the interest rate at 4.5%.
 
 ### The state
 
-16. The country makes $536 billion a year, $93,978 for each person. The state takes in 59% of that and spends 48%. Its debt is 52% of it.
+16. The country makes $536 billion a year, $93,979 for each person. The state takes in 59% of that and spends 48%. Its debt is 52% of it.
 
 ### The world around it
 

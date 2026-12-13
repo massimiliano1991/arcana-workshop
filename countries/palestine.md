@@ -17,17 +17,17 @@ This is Palestine as a game we're building believes it will be on 1 January 2027
 
 ### What it lives on
 
-8. It sells abroad about $3.56 billion a year. Goods: furniture and household goods; processed food; cement, glass and ceramics; sand, stone and salt; fruit and vegetables. Services: business services; tourism.
-9. It buys abroad about $9.32 billion a year. Goods: processed food; fuels; electricity; chemicals and plastics; cement, glass and ceramics. Services: transport; tourism.
+8. It sells abroad about $3.55 billion a year. Goods: furniture and household goods; processed food; cement, glass and ceramics; sand, stone and salt; fruit and vegetables. Services: business services; tourism.
+9. It buys abroad about $9.28 billion a year. Goods: processed food; fuels; electricity; chemicals and plastics; cement, glass and ceramics. Services: transport; tourism.
 10. It trades most with Israel, Turkey, China, Egypt and the United States.
 11. The companies everybody there would name: Paltel Group (phones and internet); Bank of Palestine (banking); Palestine Investment Fund (investments); Jawwal (phones and internet); Arab Islamic Bank (banking); Siniora Food Industries (meat); Jerusalem Pharmaceuticals (medicines); Birzeit Pharmaceutical Company (medicines). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there
 
 12. 5.77 million people live there, 87% of them in cities. A woman has 3.1 children on average.
-13. People live to 78 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 460 people, and 81% have safe water at home.
+13. People live to 77 on average. Out of 1,000 babies, 16 die before their first birthday. There is one doctor for every 460 people, and 81% have safe water at home.
 14. Somebody with a job in a company earns about 25,200 ILS a year ($8,205) on average. 24% of the people who want a job don't have one. About 2.1% of the people live on less than $3 a day.
-15. Prices rise 9.6% a year. The money is the new shekel, 3.07 for one US dollar. The interest rate, 3.3%, is set by the Bank of Israel.
+15. Prices rise 9.5% a year. The money is the new shekel, 3.07 for one US dollar. The interest rate, 3.3%, is set by the Bank of Israel.
 
 ### The state
 
@@ -36,7 +36,7 @@ This is Palestine as a game we're building believes it will be on 1 January 2027
 ### The world around it
 
 17. It has no soldiers.
-18. It isn't at war with any country. Armed groups: Hamas (about 20,000 fighters, they want land). About 17,000 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Hamas (about 20,000 fighters). About 17,000 people die in the fighting each year.
 19. The pacts it is in. Trade: Arab free trade area, Israel-Palestine; other clubs: OIC, Arab League.
 20. Sanctions on it: the United States and Israel.
 

@@ -13,12 +13,12 @@ This is Austria as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: Austrian People's Party (ÖVP) 28%; in government with it: Social Democratic Party of Austria (SPÖ) 22%, NEOS 9.3%; in opposition: Freedom Party of Austria (FPÖ) 31%, The Greens (Greens) 8.7%, others less than 1%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $290 billion a year. Goods: machinery; cars and trucks; chemicals and plastics; wood products, paper and print; motors, cables and solar panels. Services: tourism; transport.
-9. It buys abroad about $291 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; electronics; processed food. Services: business services; transport.
+9. It buys abroad about $292 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; electronics; processed food. Services: business services; transport.
 10. It trades most with Germany, Italy, the United States, China and Switzerland.
 11. The companies everybody there would name: OMV (oil and gas); Erste Group (banking); Voestalpine (steel); Red Bull (energy drinks); Verbund (electricity, owned by the state); ÖBB (railways, owned by the state); Spar Österreich (shops); A1 Telekom Austria (phones and internet, owned from Mexico). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Austria as a game we're building believes it will be on 1 January 2027, 
 
 12. 9.10 million people live there, 70% of them in cities. A woman has 1.3 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 180 people.
-14. Somebody with a job in a company earns about 67,900 EUR a year ($77,029) on average. 5.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.5% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 67,800 EUR a year ($76,914) on average. 5.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $585 billion a year, $63,913 for each person. The state takes in 52% of that and spends 55%. Its debt is 82% of it.
+16. The country makes $584 billion a year, $63,910 for each person. The state takes in 51% of that and spends 55%. Its debt is 82% of it.
 
 ### The world around it
 

@@ -13,12 +13,12 @@ This is Namibia as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. Leading the government: South West Africa People's Organisation (SWAPO) 50%; in opposition: Independent Patriots for Change (IPC) 19%, Affirmative Repositioning (AR) 5.8%, Popular Democratic Movement (PDM) 4.9%, Landless People's Movement (LPM) 4.9%, others 16%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and other states. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $6.08 billion a year. Goods: uranium; fish; gold; refined metals; furniture and household goods. Services: tourism; business services.
-9. It buys abroad about $9.85 billion a year. Goods: fuels; machinery; chemicals and plastics; cars and trucks; processed food. Services: business services; banks and insurance.
+9. It buys abroad about $9.86 billion a year. Goods: fuels; machinery; chemicals and plastics; cars and trucks; processed food. Services: business services; banks and insurance.
 10. It trades most with South Africa, China, India, the United States and DR Congo.
 11. The companies everybody there would name: Namdeb Diamond Corporation (diamonds); NamPower (electricity, owned by the state); Namibia Breweries (beer); First National Bank Namibia (banking, owned from South Africa); Bank Windhoek (banking); Telecom Namibia (phones and internet, owned by the state); Rossing Uranium (uranium, owned from China); MTC (phones and internet, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Namibia as a game we're building believes it will be on 1 January 2027, 
 
 12. 3.20 million people live there, 51% of them in cities. A woman has 3.1 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 35 die before their first birthday. There is one doctor for every 1,800 people, and 42% have safe water at home.
-14. Somebody with a job in a company earns about 103,000 NAD a year ($6,267) on average. 19% of the people who want a job don't have one. About 23% of the people live on less than $3 a day.
-15. Prices rise 3.4% a year. The money is the Namibian dollar, 16 for one US dollar. Its central bank keeps the interest rate at 7%.
+14. Somebody with a job in a company earns about 103,000 NAD a year ($6,281) on average. 19% of the people who want a job don't have one. About 23% of the people live on less than $3 a day.
+15. Prices rise 4.3% a year. The money is the Namibian dollar, 16 for one US dollar. Its central bank keeps the interest rate at 7%.
 
 ### The state
 

@@ -13,12 +13,12 @@ This is India as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. Leading the government: Bharatiya Janata Party (BJP) 45%; in government with it: Nationalist Citizens Party of India 3.7%, Telugu Desam Party (TDP) 3%, Shiv Sena 2.4%, Janata Dal (United) (JD(U)) 2.2%; in opposition: Indian National Congress (INC) 18%, Samajwadi Party (SP) 6.9%, Dravida Munnetra Kazhagam (DMK) 4.1%, All India Trinamool Congress (AITC) 1.5%, Nationalist Congress Party – Sharadchandra Pawar (NCP(SP)) 1.5%, others 12%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, country people and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, country people, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $814 billion a year. Goods: fuels; chemicals and plastics; medicines and vaccines; furniture and household goods; machinery. Services: business services; IT and software.
-9. It buys abroad about $985 billion a year. Goods: crude oil; chemicals and plastics; gold; electronics; machinery. Services: business services; tourism.
+8. It sells abroad about $817 billion a year. Goods: fuels; chemicals and plastics; medicines and vaccines; furniture and household goods; machinery. Services: business services; IT and software.
+9. It buys abroad about $990 billion a year. Goods: crude oil; chemicals and plastics; gold; electronics; machinery. Services: business services; tourism.
 10. It trades most with the United States, China, Russia, the United Arab Emirates and the United Kingdom.
 11. The companies everybody there would name: Reliance Industries (fuel and phones); State Bank of India (banking, owned by the state); Indian Oil Corporation (fuel, owned by the state); Tata Consultancy Services (software); Life Insurance Corporation (insurance, owned by the state); Indian Railways (railways, owned by the state); HDFC Bank (banking); Bharti Airtel (phones and internet). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is India as a game we're building believes it will be on 1 January 2027, th
 
 12. 1.49 billion people live there, 36% of them in cities. A woman has 1.9 children on average.
 13. People live to 73 on average. Out of 1,000 babies, 21 die before their first birthday. There is one doctor for every 1,400 people, and 76% have safe water at home.
-14. Somebody with a job in a company earns about 386,000 INR a year ($4,033) on average. 4.2% of the people who want a job don't have one. About 2.5% of the people live on less than $3 a day.
-15. Prices rise 2.6% a year. The money is the Indian rupee, 96 for one US dollar. Its central bank keeps the interest rate at 6%.
+14. Somebody with a job in a company earns about 388,000 INR a year ($4,053) on average. 4.2% of the people who want a job don't have one. About 2.5% of the people live on less than $3 a day.
+15. Prices rise 4.6% a year. The money is the Indian rupee, 96 for one US dollar. Its central bank keeps the interest rate at 6%.
 
 ### The state
 
-16. The country makes $4.01 trillion a year, $2,690 for each person. The state takes in 22% of that and spends 29%. Its debt is 86% of it.
+16. The country makes $4.02 trillion a year, $2,690 for each person. The state takes in 22% of that and spends 29%. Its debt is 86% of it.
 
 ### The world around it
 
 17. It has 1.50 million soldiers and 190 nuclear warheads.
-18. It isn't at war with any country. Armed groups: Maoists and Kashmir (about 3,000 fighters, they want land). About 550 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Maoists and Kashmir (about 300 fighters). About 550 people die in the fighting each year.
 19. The pacts it is in. Defence: India-Bhutan, US major defence partners; trade: Pax Silica, SAFTA, India's trade deals; other clubs: Quad, BRICS, SCO, G20, BIMSTEC and 3 more.
 20. Sanctions on it: Pakistan. Its own sanctions are on China and Pakistan.
 

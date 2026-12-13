@@ -12,13 +12,13 @@ This is Qatar as a game we're building believes it will be on 1 January 2027, th
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 96%; in opposition: independents, against 4.1%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $106 billion a year. Goods: natural gas; crude oil; fuels; chemicals and plastics. Services: transport; tourism.
-9. It buys abroad about $64.3 billion a year. Goods: machinery; aircraft, satellites and rockets; cars and trucks; chemicals and plastics; electronics. Services: tourism; transport.
+9. It buys abroad about $64.5 billion a year. Goods: machinery; aircraft, satellites and rockets; cars and trucks; chemicals and plastics; electronics. Services: tourism; transport.
 10. It trades most with China, India, South Korea, the United States and the United Arab Emirates.
 11. The companies everybody there would name: QatarEnergy (oil and gas, owned by the state); Qatar National Bank (banking, owned by the state); Qatar Airways (airline, owned by the state); Ooredoo (phones and internet, owned by the state); Industries Qatar (chemicals and steel, owned by the state); Qatar Electricity and Water Company (electricity and water, owned by the state); Commercial Bank Qatar (banking); Mannai Corporation (a bit of everything). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Qatar as a game we're building believes it will be on 1 January 2027, th
 
 12. 3.21 million people live there, 99% of them in cities. A woman has 1.7 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 330 people, and 95% have safe water at home.
-14. Somebody with a job in a company earns about 107,000 QAR a year ($29,408) on average. 1.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices fall 1.2% a year. The money is the Qatari riyal, 3.64 for one US dollar. Its central bank keeps the interest rate at 4.8%.
+14. Somebody with a job in a company earns about 108,000 QAR a year ($29,576) on average. 1.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 2.9% a year. The money is the Qatari riyal, 3.64 for one US dollar. Its central bank keeps the interest rate at 4.8%.
 
 ### The state
 
-16. The country makes $209 billion a year, $65,661 for each person. The state takes in 25% of that and spends 27%. Its debt is 42% of it.
+16. The country makes $211 billion a year, $65,668 for each person. The state takes in 25% of that and spends 27%. Its debt is 42% of it.
 
 ### The world around it
 

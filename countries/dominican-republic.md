@@ -13,12 +13,12 @@ This is the Dominican Republic as a game we're building believes it will be on 1
 ### Who has power
 
 6. Seats in parliament. Leading the government: Modern Revolutionary Party (PRM) 74%; in government with it: Dominicans for Change (DxC) 1.1%, others 3.7%; in opposition: People's Force (FP) 15%, Dominican Liberation Party (PLD) 6.8%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $28.9 billion a year. Goods: medical and precision instruments; gold; drinks and tobacco; processed food; clothes and shoes. Services: tourism; transport.
-9. It buys abroad about $35.5 billion a year. Goods: chemicals and plastics; fuels; cars and trucks; processed food; machinery. Services: transport; tourism.
+8. It sells abroad about $29.0 billion a year. Goods: medical and precision instruments; gold; drinks and tobacco; processed food; clothes and shoes. Services: tourism; transport.
+9. It buys abroad about $35.7 billion a year. Goods: chemicals and plastics; fuels; cars and trucks; processed food; machinery. Services: transport; tourism.
 10. It trades most with the United States, China, Spain, India and Haiti.
 11. The companies everybody there would name: Banco de Reservas (banking, owned by the state); Banco Popular Dominicano (banking); Cervecería Nacional Dominicana (beer, owned from Belgium); Claro Dominicana (phones and internet, owned from Mexico); Altice Dominicana (phones and internet); La Sirena (shops); Brugal (rum); Pueblo Viejo (gold, owned from Canada). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is the Dominican Republic as a game we're building believes it will be on 1
 
 12. 11.7 million people live there, 73% of them in cities. A woman has 2.1 children on average.
 13. People live to 74 on average. Out of 1,000 babies, 26 die before their first birthday. There is one doctor for every 410 people, and 45% have safe water at home.
-14. Somebody with a job in a company earns about 512,000 DOP a year ($8,647) on average. 5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 4% a year. The money is the Dominican peso, 59 for one US dollar. Its central bank keeps the interest rate at 5.5%.
+14. Somebody with a job in a company earns about 514,000 DOP a year ($8,680) on average. 5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 5.6% a year. The money is the Dominican peso, 59 for one US dollar. Its central bank keeps the interest rate at 5.5%.
 
 ### The state
 
-16. The country makes $129 billion a year, $11,000 for each person. The state takes in 17% of that and spends 19%. Its debt is 60% of it.
+16. The country makes $130 billion a year, $11,001 for each person. The state takes in 17% of that and spends 19%. Its debt is 60% of it.
 
 ### The world around it
 

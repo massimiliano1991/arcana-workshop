@@ -13,12 +13,12 @@ This is Belarus as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. In the government: Belaya Rus party 46%, Republican Party of Labour and Justice 7.3%, Communist Party of Belarus 6.4%, others 40%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $50.7 billion a year. Goods: meat, milk and eggs; processed food; machinery; chemicals and plastics; cars and trucks. Services: transport; business services.
-9. It buys abroad about $52.7 billion a year. Goods: crude oil; cars and trucks; chemicals and plastics; natural gas; steel. Services: transport; business services.
+8. It sells abroad about $50.4 billion a year. Goods: meat, milk and eggs; processed food; machinery; chemicals and plastics; cars and trucks. Services: transport; business services.
+9. It buys abroad about $52.3 billion a year. Goods: crude oil; cars and trucks; chemicals and plastics; natural gas; steel. Services: transport; business services.
 10. It trades most with Russia, China, Poland, Germany and Lithuania.
 11. The companies everybody there would name: Belaruskali (potash, owned by the state); Belarusbank (banking, owned by the state); Naftan (fuel, owned by the state); MAZ (trucks, owned by the state); BelAZ (mining trucks, owned by the state); Minsk Tractor Works (tractors, owned by the state); Grodno Azot (fertiliser, owned by the state); Beltelecom (phones and internet, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Belarus as a game we're building believes it will be on 1 January 2027, 
 
 12. 8.89 million people live there, 80% of them in cities. A woman has 1.2 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 210 people, and 93% have safe water at home.
-14. Somebody with a job in a company earns about 33,600 BYN a year ($11,080) on average. 3.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 6.7% a year. The money is the Belarusian ruble, 3.03 for one US dollar. Its central bank keeps the interest rate at 9.3%.
+14. Somebody with a job in a company earns about 33,400 BYN a year ($11,026) on average. 3.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 4.6% a year. The money is the Belarusian ruble, 3.03 for one US dollar. Its central bank keeps the interest rate at 9.3%.
 
 ### The state
 
-16. The country makes $94.6 billion a year, $10,539 for each person. The state takes in 41% of that and spends 41%. Its debt is 31% of it.
+16. The country makes $94.2 billion a year, $10,537 for each person. The state takes in 41% of that and spends 41%. Its debt is 31% of it.
 
 ### The world around it
 

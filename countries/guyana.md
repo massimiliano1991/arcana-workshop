@@ -13,7 +13,7 @@ This is Guyana as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: People's Progressive Party/Civic (PPP/C) 55%; in opposition: We Invest in Nationhood (WIN) 25%, People's National Congress Reform (PNCR) 18%, Forward Guyana Movement (FGM) 1.5%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, country people and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, country people, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -27,7 +27,7 @@ This is Guyana as a game we're building believes it will be on 1 January 2027, t
 12. 844,000 people live there, 27% of them in cities. A woman has 2.3 children on average.
 13. People live to 70 on average. Out of 1,000 babies, 22 die before their first birthday. There is one doctor for every 720 people, and 67% have safe water at home.
 14. Somebody with a job in a company earns about 4.01 million GYD a year ($18,671) on average. 12% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.2% a year. The money is the Guyanese dollar, 215 for one US dollar. Its central bank keeps the interest rate at 5%.
+15. Prices rise 3.3% a year. The money is the Guyanese dollar, 215 for one US dollar. Its central bank keeps the interest rate at 5%.
 
 ### The state
 

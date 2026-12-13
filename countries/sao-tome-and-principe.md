@@ -13,7 +13,7 @@ This is Sao Tome and Principe as a game we're building believes it will be on 1 
 ### Who has power
 
 6. Seats in parliament. In the government: Independent Democratic Action (ADI) 40%; backing it from outside: Movement of Citizens Independent - Social Party (MCI-PS) 11%; in opposition: Movement for the Liberation of Sao Tome and Principe -... (MLSTP-PSD) 46%, Basta 3.5%.
-7. The groups a leader can't ignore, the strongest first: the military, city workers, business owners, the middle class and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: city workers, business owners, the military, the middle class and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -27,7 +27,7 @@ This is Sao Tome and Principe as a game we're building believes it will be on 1 
 12. 249,000 people live there, 69% of them in cities. A woman has 3.4 children on average.
 13. People live to 71 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 2,200 people, and 37% have safe water at home.
 14. Somebody with a job in a company earns about 119,000 STN a year ($5,496) on average. 9.1% of the people who want a job don't have one. About 13% of the people live on less than $3 a day.
-15. Prices rise 10.6% a year. The money is the São Tomé and Príncipe dobra, 22 for one US dollar. Its central bank keeps the interest rate at 10%.
+15. Prices rise 10.7% a year. The money is the São Tomé and Príncipe dobra, 22 for one US dollar. Its central bank keeps the interest rate at 10%.
 
 ### The state
 

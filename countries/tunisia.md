@@ -5,15 +5,15 @@ This is Tunisia as a game we're building believes it will be on 1 January 2027, 
 ### How it is run
 
 1. The people vote for the leader, who stays for a fixed term.
-2. Parliament makes the laws, and the leader can stop them. The government answers to the leader, not to parliament.
+2. Parliament makes the laws, and the president can stop them. The government answers to the president. The two houses together can force it out, with two thirds of all their members.
 3. The judges depend on whoever governs. The army takes its orders from the leader.
 4. More than one party is allowed. The government controls much of the press. About 42 people in 100 are afraid to say what they think of the government.
 5. The next vote that decides who leads is in October 2029.
 
 ### Who has power
 
-6. Seats in parliament. Backing it from outside: independents, with the government 95%; in opposition: independents, against 5.2%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,8 +26,8 @@ This is Tunisia as a game we're building believes it will be on 1 January 2027, 
 
 12. 12.5 million people live there, 71% of them in cities. A woman has 1.8 children on average.
 13. People live to 77 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 760 people, and 65% have safe water at home.
-14. Somebody with a job in a company earns about 16,200 TND a year ($5,431) on average. 15% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 5.4% a year. The money is the Tunisian dinar, 2.97 for one US dollar. Its central bank keeps the interest rate at 7%.
+14. Somebody with a job in a company earns about 16,100 TND a year ($5,430) on average. 15% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 5.3% a year. The money is the Tunisian dinar, 2.97 for one US dollar. Its central bank keeps the interest rate at 7%.
 
 ### The state
 

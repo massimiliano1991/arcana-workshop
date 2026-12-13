@@ -13,12 +13,12 @@ This is Botswana as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: Umbrella for Democratic Change (UDC) 52%; in government with it: Botswana Patriotic Front (BPF) 7.2%, others 13%; in opposition: Botswana Congress Party (BCP) 22%, Botswana Democratic Party (BDP) 5.8%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $5.86 billion a year. Goods: diamonds; furniture and household goods; copper ore; chemicals and plastics; meat, milk and eggs. Services: tourism; research.
-9. It buys abroad about $6.83 billion a year. Goods: fuels; chemicals and plastics; processed food; machinery; cars and trucks. Services: transport; banks and insurance.
+8. It sells abroad about $5.93 billion a year. Goods: diamonds; furniture and household goods; copper ore; chemicals and plastics; meat, milk and eggs. Services: tourism; research.
+9. It buys abroad about $6.95 billion a year. Goods: fuels; chemicals and plastics; processed food; machinery; cars and trucks. Services: transport; banks and insurance.
 10. It trades most with South Africa, India, China, the United States and the United Kingdom.
 11. The companies everybody there would name: Debswana (diamonds); Botswana Power Corporation (electricity, owned by the state); Choppies (shops); Botswana Telecommunications Corporation (phones and internet, owned by the state); First National Bank Botswana (banking, owned from South Africa); Sechaba Breweries (beer); Sefalana (shops); Mascom Wireless (phones and internet). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Botswana as a game we're building believes it will be on 1 January 2027,
 
 12. 2.63 million people live there, 68% of them in cities. A woman has 2.6 children on average.
 13. People live to 69 on average. Out of 1,000 babies, 30 die before their first birthday. There is one doctor for every 2,600 people, and 63% have safe water at home.
-14. Somebody with a job in a company earns about 133,000 BWP a year ($9,591) on average. 24% of the people who want a job don't have one. About 21% of the people live on less than $3 a day.
-15. Prices rise 2.8% a year. The money is the Botswana pula, 14 for one US dollar. Its central bank keeps the interest rate at 5.5%.
+14. Somebody with a job in a company earns about 135,000 BWP a year ($9,747) on average. 24% of the people who want a job don't have one. About 21% of the people live on less than $3 a day.
+15. Prices rise 9.6% a year. The money is the Botswana pula, 14 for one US dollar. Its central bank keeps the interest rate at 5.5%.
 
 ### The state
 
-16. The country makes $20.1 billion a year, $7,598 for each person. The state takes in 26% of that and spends 33%. Its debt is 36% of it.
+16. The country makes $20.3 billion a year, $7,600 for each person. The state takes in 27% of that and spends 33%. Its debt is 36% of it.
 
 ### The world around it
 

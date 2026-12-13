@@ -13,11 +13,11 @@ This is Suriname as a game we're building believes it will be on 1 January 2027,
 ### Who has power
 
 6. Seats in parliament. Leading the government: National Democratic Party (NDP) 35%; in government with it: National Party of Suriname (NPS) 12%, General Liberation and Development Party (ABOP) 12%, others 7.8%; in opposition: Progressive Reform Party (VHP) 33%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $2.91 billion a year. Goods: gold; fish; timber. Services: business services.
+8. It sells abroad about $2.90 billion a year. Goods: gold; fish; timber. Services: business services.
 9. It buys abroad about $2.71 billion a year. Services: telecoms and media; business services. Goods: machinery; chemicals and plastics; cars and trucks; processed food; drinks and tobacco.
 10. It trades most with China, India, the Netherlands, the United States and the United Kingdom.
 11. The companies everybody there would name: Staatsolie (oil, owned by the state); EBS Suriname (electricity, owned by the state); Telesur (phones and internet, owned by the state); Newmont Merian (gold, owned from the United States); Rosebel Gold Mines (gold, owned from China); Hakrinbank (banking); Surinam Airways (airline); De Surinaamsche Bank (banking). **Which one is missing, and which one shouldn't be here?**
@@ -31,7 +31,7 @@ This is Suriname as a game we're building believes it will be on 1 January 2027,
 
 ### The state
 
-16. The country makes $4.64 billion a year, $6,992 for each person. The state takes in 23% of that and spends 31%. Its debt is 109% of it.
+16. The country makes $4.63 billion a year, $6,992 for each person. The state takes in 23% of that and spends 31%. Its debt is 109% of it.
 
 ### The world around it
 

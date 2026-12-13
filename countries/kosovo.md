@@ -13,12 +13,12 @@ This is Kosovo as a game we're building believes it will be on 1 January 2027, t
 ### Who has power
 
 6. Seats in parliament. Leading the government: Vetevendosje (Self-Determination Movement) (LVV) 41%; in government with it: Guxo 2.5%, others 10%; in opposition: Democratic Party of Kosovo (PDK) 18%, Democratic League of Kosovo (LDK) 15%, Serbian List (SL) 7.5%, Alliance for the Future of Kosovo (AAK) 5.8%.
-7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the military. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $5.82 billion a year. Services: tourism; telecoms and media. Goods: furniture and household goods; refined metals; metal products.
-9. It buys abroad about $9.71 billion a year. Goods: cars and trucks; fuels; chemicals and plastics; processed food; clothes and shoes. Services: tourism; transport.
+9. It buys abroad about $9.72 billion a year. Goods: cars and trucks; fuels; chemicals and plastics; processed food; clothes and shoes. Services: tourism; transport.
 10. It trades most with Italy, Germany, Albania, China and Greece.
 11. The companies everybody there would name: KEK (electricity, owned by the state); Telekomi i Kosovës (phones and internet, owned by the state); KEDS (electricity); Raiffeisen Bank Kosovo (banking, owned from Austria); Limak Kosovo International Airport (airport); Birra Peja (beer); ProCredit Bank Kosovo (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -27,7 +27,7 @@ This is Kosovo as a game we're building believes it will be on 1 January 2027, t
 12. 1.66 million people live there, 51% of them in cities. A woman has 1.5 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 480 people, and 70% have safe water at home.
 14. Somebody with a job in a company earns about 9,780 EUR a year ($11,098) on average. 11% of the people who want a job don't have one. About 10% of the people live on less than $3 a day.
-15. Prices rise 3.9% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+15. Prices rise 4% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
@@ -37,7 +37,7 @@ This is Kosovo as a game we're building believes it will be on 1 January 2027, t
 
 17. It has 2,500 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Other clubs: Board of Peace.
+19. The pacts it is in. Trade: CEFTA; other clubs: Board of Peace.
 20. Sanctions on it: Serbia.
 
 ---

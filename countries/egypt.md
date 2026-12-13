@@ -13,7 +13,7 @@ This is Egypt as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. In the government: Nation's Future Party 39%, Homeland Defenders Party 15%, National Front Party 12%, Republican People's Party 4.7%, New Wafd Party (Wafd) 2%, Al-Nour Party (Al-Nour) 1%; in opposition: Egyptian Social Democratic Party 2%, Reform and Development Party 1.8%, Justice Party 1.8%, others 21%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, civil servants and country people. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, civil servants and country people. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,8 +26,8 @@ This is Egypt as a game we're building believes it will be on 1 January 2027, th
 
 12. 121 million people live there, 43% of them in cities. A woman has 2.6 children on average.
 13. People live to 72 on average. Out of 1,000 babies, 18 die before their first birthday. There is one doctor for every 1,500 people, and 79% have safe water at home.
-14. Somebody with a job in a company earns about 171,000 EGP a year ($3,299) on average. 6.8% of the people who want a job don't have one. About 1.4% of the people live on less than $3 a day.
-15. Prices rise 14.5% a year. The money is the Egyptian pound, 52 for one US dollar. Its central bank keeps the interest rate at 20%.
+14. Somebody with a job in a company earns about 171,000 EGP a year ($3,305) on average. 6.8% of the people who want a job don't have one. About 1.4% of the people live on less than $3 a day.
+15. Prices rise 15.3% a year. The money is the Egyptian pound, 52 for one US dollar. Its central bank keeps the interest rate at 20%.
 
 ### The state
 

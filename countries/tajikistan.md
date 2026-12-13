@@ -18,7 +18,7 @@ This is Tajikistan as a game we're building believes it will be on 1 January 202
 ### What it lives on
 
 8. It sells abroad about $1.89 billion a year. Goods: gold; refined metals; zinc and lead ore; cotton, rubber, tobacco; fruit and vegetables. Services: transport.
-9. It buys abroad about $8.48 billion a year. Goods: cars and trucks; clothes and shoes; machinery; yarn and fabric; chemicals and plastics. Services: transport; business services.
+9. It buys abroad about $8.49 billion a year. Goods: cars and trucks; clothes and shoes; machinery; yarn and fabric; chemicals and plastics. Services: transport; business services.
 10. It trades most with China, Kazakhstan, Uzbekistan, Turkey and India.
 11. The companies everybody there would name: Talco (aluminium, owned by the state); Barqi Tojik (electricity, owned by the state); Tcell (phones and internet); Megafon Tajikistan (phones and internet); Babilon-Mobile (phones and internet); Orienbank (banking); Amonatbonk (banking); Zeravshan (gold). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,8 +26,8 @@ This is Tajikistan as a game we're building believes it will be on 1 January 202
 
 12. 11.1 million people live there, 26% of them in cities. A woman has 2.9 children on average.
 13. People live to 72 on average. Out of 1,000 babies, 22 die before their first birthday. There is one doctor for every 540 people, and 65% have safe water at home.
-14. Somebody with a job in a company earns about 31,900 TJS a year ($3,485) on average. 6.9% of the people who want a job don't have one. About 6.1% of the people live on less than $3 a day.
-15. Prices rise 3.7% a year. The money is the Tajik somoni, 9.16 for one US dollar. Its central bank keeps the interest rate at 7%.
+14. Somebody with a job in a company earns about 32,000 TJS a year ($3,490) on average. 6.9% of the people who want a job don't have one. About 6.2% of the people live on less than $3 a day.
+15. Prices rise 4.3% a year. The money is the Tajik somoni, 9.16 for one US dollar. Its central bank keeps the interest rate at 7%.
 
 ### The state
 

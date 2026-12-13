@@ -36,7 +36,7 @@ This is Cameroon as a game we're building believes it will be on 1 January 2027,
 ### The world around it
 
 17. It has 45,000 soldiers.
-18. It isn't at war with any country. Armed groups: Anglophone separatists (about 4,000 fighters, they want land). About 390 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Anglophone separatists (about 4,000 fighters). About 390 people die in the fighting each year.
 19. The pacts it is in. Trade: AfCFTA, CEMAC; other clubs: ECCAS, Francophonie, OIC, African Union, Commonwealth.
 20. Nobody has sanctions on it.
 

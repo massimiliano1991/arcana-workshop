@@ -18,7 +18,7 @@ This is North Korea as a game we're building believes it will be on 1 January 20
 ### What it lives on
 
 8. It sells abroad about $2.55 billion a year. Goods: furniture and household goods; tungsten and molybdenum; steel; chemicals and plastics; electricity. Services: tourism; transport.
-9. It buys abroad about $8.15 billion a year. Goods: chemicals and plastics; yarn and fabric; furniture and household goods; processed food; clothes and shoes. Services: transport; business services.
+9. It buys abroad about $8.14 billion a year. Goods: chemicals and plastics; yarn and fabric; furniture and household goods; processed food; clothes and shoes. Services: transport; business services.
 10. It trades most with China, South Korea, Papua New Guinea, India and Singapore.
 11. The companies everybody there would name: Korea National Insurance Corporation (insurance); Air Koryo (airline, owned by the state); Koryolink (phones and internet); Korea Mining Development Trading Corporation (weapons); Korea Ryonbong General Corporation (weapons); Korean State Railways (railways); Taedonggang Brewery (beer). **Which one is missing, and which one shouldn't be here?**
 

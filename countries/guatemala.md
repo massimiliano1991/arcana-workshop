@@ -13,12 +13,12 @@ This is Guatemala as a game we're building believes it will be on 1 January 2027
 ### Who has power
 
 6. Seats in parliament. In the government: Seed Movement (Semilla) 15%; in opposition: Let's Go for a Different Guatemala (VAMOS) 25%, National Unity of Hope (UNE) 17%, CABAL 11%, VALOR 6.9%, Vision with Values (VIVA) 5.6%, Everyone Together (TODOS) 3.8%, Nueva Nación Party (PPN) 3.1% and smaller ones.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $18.5 billion a year. Goods: processed food; fruit and vegetables; clothes and shoes; chemicals and plastics; coffee, tea and cocoa. Services: tourism; transport.
-9. It buys abroad about $38.4 billion a year. Goods: chemicals and plastics; fuels; processed food; cars and trucks; electronics. Services: transport; tourism.
+9. It buys abroad about $38.6 billion a year. Goods: chemicals and plastics; fuels; processed food; cars and trucks; electronics. Services: transport; tourism.
 10. It trades most with the United States, China, Mexico, El Salvador and Honduras.
 11. The companies everybody there would name: Cervecería Centro Americana (beer); Cementos Progreso (cement); Banco Industrial (banking); Multi Inversiones (food); Walmart Guatemala (shops, owned from the United States); Tigo Guatemala (phones and internet, owned from Luxembourg); Claro Guatemala (phones and internet, owned from Mexico); Pantaleon (sugar). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Guatemala as a game we're building believes it will be on 1 January 2027
 
 12. 19.2 million people live there, 56% of them in cities. A woman has 2.2 children on average.
 13. People live to 73 on average. Out of 1,000 babies, 16 die before their first birthday. There is one doctor for every 780 people, and 49% have safe water at home.
-14. Somebody with a job in a company earns about 57,300 GTQ a year ($7,510) on average. 2.6% of the people who want a job don't have one. About 9.7% of the people live on less than $3 a day.
-15. Prices rise 1.6% a year. The money is the Guatemalan quetzal, 7.63 for one US dollar. Its central bank keeps the interest rate at 4%.
+14. Somebody with a job in a company earns about 57,500 GTQ a year ($7,532) on average. 2.6% of the people who want a job don't have one. About 9.7% of the people live on less than $3 a day.
+15. Prices rise 2.8% a year. The money is the Guatemalan quetzal, 7.63 for one US dollar. Its central bank keeps the interest rate at 4%.
 
 ### The state
 
-16. The country makes $124 billion a year, $6,471 for each person. The state takes in 16% of that and spends 17%. Its debt is 27% of it.
+16. The country makes $125 billion a year, $6,472 for each person. The state takes in 16% of that and spends 17%. Its debt is 27% of it.
 
 ### The world around it
 

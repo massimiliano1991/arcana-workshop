@@ -13,7 +13,7 @@ This is Ivory Coast as a game we're building believes it will be on 1 January 20
 ### Who has power
 
 6. Seats in parliament. Leading the government: Rally of Houphouëtists for Democracy and Peace (RHDP) 77%; in opposition: Democratic Party of Ivory Coast (PDCI-RDA) 13%, others 11%.
-7. The groups a leader can't ignore, the strongest first: the military, business owners, the middle class, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: business owners, the middle class, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
@@ -26,8 +26,8 @@ This is Ivory Coast as a game we're building believes it will be on 1 January 20
 
 12. 34.1 million people live there, 55% of them in cities. A woman has 4.0 children on average.
 13. People live to 63 on average. Out of 1,000 babies, 43 die before their first birthday. There is one doctor for every 6,100 people, and 36% have safe water at home.
-14. Somebody with a job in a company earns about 2.30 million XOF a year ($4,004) on average. 2.4% of the people who want a job don't have one. About 20% of the people live on less than $3 a day.
-15. Prices rise 0.3% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
+14. Somebody with a job in a company earns about 2.31 million XOF a year ($4,004) on average. 2.4% of the people who want a job don't have one. About 20% of the people live on less than $3 a day.
+15. Prices rise 0.3% a year. The money is the West African CFA franc, 578 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 

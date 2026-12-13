@@ -13,12 +13,12 @@ This is Peru as a game we're building believes it will be on 1 January 2027, the
 ### Who has power
 
 6. Seats in parliament. Leading the government: Popular Force (FP) 32%; backing it from outside: Popular Renewal (RP) 12%; in opposition: Together for Peru (JP) 25%, Party of Good Government 14%, Civic Party Obras 11%, Now Nation (AN) 7.7%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, city workers, business owners and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
 8. It sells abroad about $103 billion a year. Goods: copper ore; gold; fruit and vegetables; refined metals; processed food. Services: tourism; transport.
-9. It buys abroad about $75.5 billion a year. Goods: chemicals and plastics; machinery; fuels; cars and trucks; electronics. Services: transport; tourism.
+9. It buys abroad about $76.1 billion a year. Goods: chemicals and plastics; machinery; fuels; cars and trucks; electronics. Services: transport; tourism.
 10. It trades most with China, the United States, India, Brazil and Japan.
 11. The companies everybody there would name: Petroperú (fuel, owned by the state); Southern Peru Copper (copper, owned from Mexico); Banco de Crédito del Perú (banking); Backus (beer, owned from Belgium); Alicorp (food); Movistar Perú (phones and internet); Cencosud Perú (shops, owned from Chile); Antamina (copper). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Peru as a game we're building believes it will be on 1 January 2027, the
 
 12. 35.2 million people live there, 86% of them in cities. A woman has 1.9 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 10 die before their first birthday. There is one doctor for every 590 people, and 49% have safe water at home.
-14. Somebody with a job in a company earns about 30,000 PEN a year ($8,718) on average. 5.2% of the people who want a job don't have one. About 5.1% of the people live on less than $3 a day.
-15. Prices rise 1.6% a year. The money is the Peruvian sol, 3.44 for one US dollar. Its central bank keeps the interest rate at 4.5%.
+14. Somebody with a job in a company earns about 30,200 PEN a year ($8,774) on average. 5.2% of the people who want a job don't have one. About 5.1% of the people live on less than $3 a day.
+15. Prices rise 4.2% a year. The money is the Peruvian sol, 3.44 for one US dollar. Its central bank keeps the interest rate at 4.5%.
 
 ### The state
 
-16. The country makes $338 billion a year, $9,565 for each person. The state takes in 20% of that and spends 23%. Its debt is 31% of it.
+16. The country makes $339 billion a year, $9,566 for each person. The state takes in 20% of that and spends 23%. Its debt is 31% of it.
 
 ### The world around it
 

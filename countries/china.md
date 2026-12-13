@@ -5,7 +5,7 @@ This is China as a game we're building believes it will be on 1 January 2027, th
 ### How it is run
 
 1. The party in power picks the leader, for a fixed term.
-2. Parliament makes the laws, and the leader can stop them. The government answers to the leader, not to parliament.
+2. The National People's Congress makes the laws. The government reports to it, and to its Standing Committee between sessions.
 3. The judges depend on whoever governs. The army takes its orders from the leader.
 4. Only one party is allowed. The government controls much of the press. About 78 people in 100 are afraid to say what they think of the government.
 5. No vote that could change who leads is due.
@@ -26,8 +26,8 @@ This is China as a game we're building believes it will be on 1 January 2027, th
 
 12. 1.41 billion people live there, 66% of them in cities. A woman has 1.0 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 320 people, and 94% have safe water at home.
-14. Somebody with a job in a company earns about 86,100 CNY a year ($12,848) on average. 4.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 0.2% a year. The money is the Chinese yuan, 6.71 for one US dollar. Its central bank keeps the interest rate at 3%.
+14. Somebody with a job in a company earns about 86,200 CNY a year ($12,861) on average. 4.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 0.6% a year. The money is the Chinese yuan, 6.71 for one US dollar. Its central bank keeps the interest rate at 3%.
 
 ### The state
 

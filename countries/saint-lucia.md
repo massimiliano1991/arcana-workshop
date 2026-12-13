@@ -37,7 +37,7 @@ This is Saint Lucia as a game we're building believes it will be on 1 January 20
 
 17. It has no soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
-19. The pacts it is in. Defence: Caribbean security (RSS); trade: CARICOM; other clubs: CELAC, Francophonie, OAS, Commonwealth.
+19. The pacts it is in. Defence: Caribbean security (RSS); trade: CARICOM; other clubs: CELAC, ALBA, OECS, Francophonie, OAS and 1 more.
 20. Nobody has sanctions on it.
 
 ---

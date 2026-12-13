@@ -17,8 +17,8 @@ This is Cambodia as a game we're building believes it will be on 1 January 2027,
 
 ### What it lives on
 
-8. It sells abroad about $33.3 billion a year. Goods: clothes and shoes; motors, cables and solar panels; cereals; fruit and vegetables; chemicals and plastics. Services: tourism; transport.
-9. It buys abroad about $37.6 billion a year. Goods: gold; yarn and fabric; chemicals and plastics; fuels; machinery. Services: transport.
+8. It sells abroad about $33.5 billion a year. Goods: clothes and shoes; motors, cables and solar panels; cereals; fruit and vegetables; chemicals and plastics. Services: tourism; transport.
+9. It buys abroad about $37.9 billion a year. Goods: gold; yarn and fabric; chemicals and plastics; fuels; machinery. Services: transport.
 10. It trades most with China, the United States, Vietnam, Thailand and Singapore.
 11. The companies everybody there would name: ACLEDA Bank (banking); Electricité du Cambodge (electricity, owned by the state); Cellcard (phones and internet); Metfone (phones and internet, owned from Vietnam); Smart Axiata (phones and internet, owned from Malaysia); NagaWorld (casino); Cambrew (beer, owned from Denmark); Phnom Penh Autonomous Port (port, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,16 +26,16 @@ This is Cambodia as a game we're building believes it will be on 1 January 2027,
 
 12. 18.2 million people live there, 41% of them in cities. A woman has 2.5 children on average.
 13. People live to 71 on average. Out of 1,000 babies, 15 die before their first birthday. There is one doctor for every 4,800 people, and 30% have safe water at home.
-14. Somebody with a job in a company earns about 14.2 million KHR a year ($3,514) on average. 1.1% of the people who want a job don't have one. About 5.8% of the people live on less than $3 a day.
-15. Prices rise 2.8% a year. The money is the Cambodian riel, 4,050 for one US dollar. Its central bank keeps the interest rate at 5.1%.
+14. Somebody with a job in a company earns about 14.3 million KHR a year ($3,541) on average. 1.1% of the people who want a job don't have one. About 5.8% of the people live on less than $3 a day.
+15. Prices rise 5.9% a year. The money is the Cambodian riel, 4,050 for one US dollar. Its central bank keeps the interest rate at 5.1%.
 
 ### The state
 
-16. The country makes $52.8 billion a year, $2,890 for each person. The state takes in 18% of that and spends 19%. Its debt is 26% of it.
+16. The country makes $53.1 billion a year, $2,890 for each person. The state takes in 18% of that and spends 19%. Its debt is 26% of it.
 
 ### The world around it
 
-17. It has 200,000 soldiers.
+17. It has 125,000 soldiers.
 18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
 19. The pacts it is in. Trade: RCEP, China's trade deals, India's trade deals, ASEAN free trade area; other clubs: Board of Peace, Francophonie, ASEAN.
 20. Sanctions on it: Thailand. Its own sanctions are on Thailand.

@@ -13,12 +13,12 @@ This is Indonesia as a game we're building believes it will be on 1 January 2027
 ### Who has power
 
 6. Seats in parliament. Leading the government: Great Indonesia Movement (Gerindra) 15%; in government with it: Party of Functional Groups (Golkar) 18%, National Democratic Party (NasDem) 12%, National Awakening Party (PKB) 12%, Prosperous Justice Party (PKS) 9.1%, National Mandate Party (PAN) 8.3%, Democratic Party (PD) 7.6%; in opposition: Indonesian Democratic Party - Struggle (PDI-P) 19%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $313 billion a year. Goods: processed food; coal; chemicals and plastics; clothes and shoes; steel. Services: tourism; business services.
-9. It buys abroad about $294 billion a year. Goods: chemicals and plastics; fuels; machinery; electronics; processed food. Services: business services; tourism.
+8. It sells abroad about $314 billion a year. Goods: processed food; coal; chemicals and plastics; clothes and shoes; steel. Services: tourism; business services.
+9. It buys abroad about $295 billion a year. Goods: chemicals and plastics; fuels; machinery; electronics; processed food. Services: business services; tourism.
 10. It trades most with China, Singapore, the United States, Japan and India.
 11. The companies everybody there would name: Pertamina (oil and gas, owned by the state); PLN (electricity, owned by the state); Telkom Indonesia (phones and internet, owned by the state); Bank Rakyat Indonesia (banking, owned by the state); Bank Mandiri (banking, owned by the state); Bank Central Asia (banking); Astra International (cars and motorbikes); Indofood (food). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,17 +26,17 @@ This is Indonesia as a game we're building believes it will be on 1 January 2027
 
 12. 289 million people live there, 60% of them in cities. A woman has 2.1 children on average.
 13. People live to 72 on average. Out of 1,000 babies, 14 die before their first birthday. There is one doctor for every 1,900 people, and 30% have safe water at home.
-14. Somebody with a job in a company earns about 71.3 million IDR a year ($3,989) on average. 3.2% of the people who want a job don't have one. About 3.6% of the people live on less than $3 a day.
-15. Prices rise 2% a year. The money is the Indonesian rupiah, 17,900 for one US dollar. Its central bank keeps the interest rate at 6%.
+14. Somebody with a job in a company earns about 71.4 million IDR a year ($3,999) on average. 3.2% of the people who want a job don't have one. About 3.6% of the people live on less than $3 a day.
+15. Prices rise 3% a year. The money is the Indonesian rupiah, 17,900 for one US dollar. Its central bank keeps the interest rate at 6%.
 
 ### The state
 
-16. The country makes $1.46 trillion a year, $5,039 for each person. The state takes in 15% of that and spends 17%. Its debt is 42% of it.
+16. The country makes $1.47 trillion a year, $5,039 for each person. The state takes in 15% of that and spends 17%. Its debt is 42% of it.
 
 ### The world around it
 
 17. It has 400,000 soldiers.
-18. It isn't at war with any country. Armed groups: West Papua National Liberation Army (about 1,400 fighters, they want land). About 110 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: West Papua National Liberation Army (about 1,400 fighters). About 110 people die in the fighting each year.
 19. The pacts it is in. Defence: Badr memorandum; trade: RCEP, China's trade deals, India's trade deals, ASEAN free trade area; other clubs: Board of Peace, BRICS, G20, APEC, OIC and 1 more.
 20. Nobody has sanctions on it.
 

@@ -13,7 +13,7 @@ This is Ukraine as a game we're building believes it will be on 1 January 2027, 
 ### Who has power
 
 6. Seats in parliament. In the government: Servant of the People (SN) 58%; backing it from outside: Platform for Life and Peace 5.3%, Dovira 4.8%, For the Future 4.6%, Restoration of Ukraine 4.3%; in opposition: European Solidarity 6.6%, Batkivshchyna 6.1%, Holos 5.1%, others 4.8%.
-7. The groups a leader can't ignore, the strongest first: the military, the middle class, business owners, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
 

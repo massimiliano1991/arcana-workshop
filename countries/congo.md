@@ -18,7 +18,7 @@ This is Congo as a game we're building believes it will be on 1 January 2027, th
 ### What it lives on
 
 8. It sells abroad about $8.73 billion a year. Goods: crude oil; refined metals; fuels.
-9. It buys abroad about $7.23 billion a year. Goods: machinery; chemicals and plastics; processed food; meat, milk and eggs; ships and trains. Services: business services; transport.
+9. It buys abroad about $7.24 billion a year. Goods: machinery; chemicals and plastics; processed food; meat, milk and eggs; ships and trains. Services: business services; transport.
 10. It trades most with China, India, France, the United Arab Emirates and Saudi Arabia.
 11. The companies everybody there would name: SNPC (oil, owned by the state); Eni Congo (oil, owned from Italy); TotalEnergies EP Congo (oil, owned from France); Airtel Congo (phones and internet, owned from India); MTN Congo (phones and internet, owned from South Africa); Énergie Électrique du Congo (electricity); Port Autonome de Pointe-Noire (port); Société des Brasseries du Congo (beer). **Which one is missing, and which one shouldn't be here?**
 

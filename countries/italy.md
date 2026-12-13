@@ -13,12 +13,12 @@ This is Italy as a game we're building believes it will be on 1 January 2027, th
 ### Who has power
 
 6. Seats in parliament. Leading the government: Brothers of Italy (FdI) 29%; in government with it: Lega 14%, Forza Italia (FI) 13%; backing it from outside: Us Moderates (NM) 2%; in opposition: Democratic Party (PD) 17%, Five Star Movement (M5S) 12%, Action (Azione) 2.5%, Futuro Nazionale (FN) 2.3%, Greens and Left Alliance (AVS) 2.3%, Italia Viva (IV) 1.8%, others 4.8%.
-7. The groups a leader can't ignore, the strongest first: the middle class, business owners, the military, city workers and civil servants. That is our guess. Who is missing?
+7. The groups a leader can't ignore, the strongest first: the middle class, business owners, city workers, civil servants and the judges. That is our guess. Who is missing?
 
 ### What it lives on
 
-8. It sells abroad about $771 billion a year. Goods: machinery; chemicals and plastics; clothes and shoes; cars and trucks; processed food. Services: tourism; business services.
-9. It buys abroad about $751 billion a year. Goods: chemicals and plastics; cars and trucks; machinery; medicines and vaccines; clothes and shoes. Services: business services; tourism.
+8. It sells abroad about $772 billion a year. Goods: machinery; chemicals and plastics; clothes and shoes; cars and trucks; processed food. Services: tourism; business services.
+9. It buys abroad about $753 billion a year. Goods: chemicals and plastics; cars and trucks; machinery; medicines and vaccines; clothes and shoes. Services: business services; tourism.
 10. It trades most with Germany, France, the United States, Spain and China.
 11. The companies everybody there would name: Eni (oil and gas); Enel (electricity); Intesa Sanpaolo (banking); UniCredit (banking); Ferrovie dello Stato (railways, owned by the state); Leonardo (aircraft and weapons); Ferrari (cars); TIM (phones and internet). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,12 +26,12 @@ This is Italy as a game we're building believes it will be on 1 January 2027, th
 
 12. 58.8 million people live there, 70% of them in cities. A woman has 1.2 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 240 people, and 97% have safe water at home.
-14. Somebody with a job in a company earns about 41,600 EUR a year ($47,229) on average. 6.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1.6% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
+14. Somebody with a job in a company earns about 41,800 EUR a year ($47,392) on average. 6.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $2.56 trillion a year, $43,491 for each person. The state takes in 48% of that and spends 50%. Its debt is 138% of it.
+16. The country makes $2.57 trillion a year, $43,493 for each person. The state takes in 48% of that and spends 50%. Its debt is 138% of it.
 
 ### The world around it
 
