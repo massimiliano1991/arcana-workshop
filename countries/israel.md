@@ -27,11 +27,11 @@ This is Israel as a game we're building believes it will be on 1 January 2027, t
 12. 9.75 million people live there, 92% of them in cities. A woman has 2.7 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 260 people.
 14. Somebody with a job in a company earns about 230,000 ILS a year ($74,879) on average. 3.6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.1% a year. The money is the new shekel, 3.07 for one US dollar. Its central bank keeps the interest rate at 3.4%.
+15. Prices rise 3.1% a year. The money is the new shekel, 3.07 for one US dollar. Its central bank keeps the interest rate at 3.3%.
 
 ### The state
 
-16. The country makes $618 billion a year, $63,102 for each person. The state takes in 40% of that and spends 45%. Its debt is 69% of it.
+16. The country makes $618 billion a year, $63,101 for each person. The state takes in 40% of that and spends 45%. Its debt is 69% of it.
 
 ### The world around it
 

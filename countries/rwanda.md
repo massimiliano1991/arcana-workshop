@@ -27,7 +27,7 @@ This is Rwanda as a game we're building believes it will be on 1 January 2027, t
 12. 15.1 million people live there, 31% of them in cities. A woman has 3.5 children on average.
 13. People live to 68 on average. Out of 1,000 babies, 26 die before their first birthday. There is one doctor for every 11,000 people, and 25% have safe water at home.
 14. Somebody with a job in a company earns about 1.72 million RWF a year ($1,187) on average. 11% of the people who want a job don't have one. About 38% of the people live on less than $3 a day.
-15. Prices rise 6.2% a year. The money is the Rwandan franc, 1,450 for one US dollar. Its central bank keeps the interest rate at 9.6%.
+15. Prices rise 6.2% a year. The money is the Rwandan franc, 1,450 for one US dollar. Its central bank keeps the interest rate at 9.5%.
 
 ### The state
 

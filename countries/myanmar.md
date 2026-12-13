@@ -27,7 +27,7 @@ This is Myanmar as a game we're building believes it will be on 1 January 2027, 
 12. 55.4 million people live there, 31% of them in cities. A woman has 2.0 children on average.
 13. People live to 68 on average. Out of 1,000 babies, 30 die before their first birthday. There is one doctor for every 1,300 people, and 60% have safe water at home.
 14. Somebody with a job in a company earns about 8.52 million MMK a year ($2,323) on average. 3% of the people who want a job don't have one. About 10% of the people live on less than $3 a day.
-15. Prices rise 12.6% a year. The money is the Myanmar kyat, 3,670 for one US dollar. Its central bank keeps the interest rate at 12.9%.
+15. Prices rise 12.6% a year. The money is the Myanmar kyat, 3,670 for one US dollar. Its central bank keeps the interest rate at 12.8%.
 
 ### The state
 

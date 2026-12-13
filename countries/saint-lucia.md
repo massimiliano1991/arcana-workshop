@@ -27,11 +27,11 @@ This is Saint Lucia as a game we're building believes it will be on 1 January 20
 12. 181,000 people live there, 29% of them in cities. A woman has 1.4 children on average.
 13. People live to 73 on average. Out of 1,000 babies, 14 die before their first birthday. There is one doctor for every 240 people, and 67% have safe water at home.
 14. Somebody with a job in a company earns about 31,800 XCD a year ($11,763) on average. 9.3% of the people who want a job don't have one. About 1.8% of the people live on less than $3 a day.
-15. Prices rise 2% a year. The money is the East Caribbean dollar, 2.70 for one US dollar. The interest rate, 4.2%, is set by the Eastern Caribbean Central Bank.
+15. Prices rise 2% a year. The money is the East Caribbean dollar, 2.70 for one US dollar. The interest rate, 4.7%, is set by the Eastern Caribbean Central Bank.
 
 ### The state
 
-16. The country makes $2.71 billion a year, $14,966 for each person. The state takes in 23% of that and spends 24%. Its debt is 76% of it.
+16. The country makes $2.71 billion a year, $14,968 for each person. The state takes in 23% of that and spends 24%. Its debt is 76% of it.
 
 ### The world around it
 

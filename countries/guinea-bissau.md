@@ -8,7 +8,7 @@ This is Guinea-Bissau as a game we're building believes it will be on 1 January 
 2. The leader makes the laws. The government answers to the leader, not to parliament.
 3. The judges depend on whoever governs. Nobody outside the army gives it orders.
 4. More than one party is allowed. The government controls much of the press. About 58 people in 100 are afraid to say what they think of the government.
-5. No vote that could change who leads is due.
+5. Whoever governs has announced a vote for November 2028. In the game, so far, nothing makes them keep that promise.
 
 ### Who has power
 
@@ -27,11 +27,11 @@ This is Guinea-Bissau as a game we're building believes it will be on 1 January 
 12. 2.33 million people live there, 47% of them in cities. A woman has 3.5 children on average.
 13. People live to 65 on average. Out of 1,000 babies, 40 die before their first birthday. There is one doctor for every 4,000 people, and 24% have safe water at home.
 14. Somebody with a job in a company earns about 1.29 million XOF a year ($2,247) on average. 2.7% of the people who want a job don't have one. About 40% of the people live on less than $3 a day.
-15. Prices rise 1.1% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 2.6%, is set by the Central Bank of West African States.
+15. Prices rise 1.1% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 
-16. The country makes $2.56 billion a year, $1,092 for each person. The state takes in 16% of that and spends 22%. Its debt is 77% of it.
+16. The country makes $2.56 billion a year, $1,093 for each person. The state takes in 16% of that and spends 22%. Its debt is 77% of it.
 
 ### The world around it
 

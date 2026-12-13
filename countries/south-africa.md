@@ -27,7 +27,7 @@ This is South Africa as a game we're building believes it will be on 1 January 2
 12. 66.0 million people live there, 64% of them in cities. A woman has 2.1 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 23 die before their first birthday. There is one doctor for every 1,300 people, and 68% have safe water at home.
 14. Somebody with a job in a company earns about 181,000 ZAR a year ($11,037) on average. 32% of the people who want a job don't have one. About 17% of the people live on less than $3 a day.
-15. Prices rise 3.3% a year. The money is the South African rand, 16 for one US dollar. Its central bank keeps the interest rate at 7.2%.
+15. Prices rise 3.3% a year. The money is the South African rand, 16 for one US dollar. Its central bank keeps the interest rate at 7.3%.
 
 ### The state
 

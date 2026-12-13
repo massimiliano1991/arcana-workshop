@@ -31,7 +31,7 @@ This is Malta as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $28.3 billion a year, $51,208 for each person. The state takes in 36% of that and spends 37%. Its debt is 46% of it.
+16. The country makes $28.3 billion a year, $51,209 for each person. The state takes in 36% of that and spends 37%. Its debt is 46% of it.
 
 ### The world around it
 

@@ -27,11 +27,11 @@ This is Congo as a game we're building believes it will be on 1 January 2027, th
 12. 6.75 million people live there, 64% of them in cities. A woman has 3.9 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 25 die before their first birthday. There is one doctor for every 5,800 people, and 46% have safe water at home.
 14. Somebody with a job in a company earns about 2.73 million XAF a year ($4,723) on average. 20% of the people who want a job don't have one. About 39% of the people live on less than $3 a day.
-15. Prices rise 2.4% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 3.7%, is set by the Bank of Central African States.
+15. Prices rise 2.5% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 4.5%, is set by the Bank of Central African States.
 
 ### The state
 
-16. The country makes $16.5 billion a year, $2,415 for each person. The state takes in 25% of that and spends 24%. Its debt is 100% of it.
+16. The country makes $16.5 billion a year, $2,416 for each person. The state takes in 25% of that and spends 24%. Its debt is 100% of it.
 
 ### The world around it
 

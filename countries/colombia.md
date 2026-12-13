@@ -27,7 +27,7 @@ This is Colombia as a game we're building believes it will be on 1 January 2027,
 12. 54.3 million people live there, 79% of them in cities. A woman has 1.6 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 10 die before their first birthday. There is one doctor for every 400 people, and 74% have safe water at home.
 14. Somebody with a job in a company earns about 36.3 million COP a year ($10,905) on average. 8.3% of the people who want a job don't have one. About 8.5% of the people live on less than $3 a day.
-15. Prices rise 5.2% a year. The money is the Colombian peso, 3,330 for one US dollar. Its central bank keeps the interest rate at 12.2%.
+15. Prices rise 5.2% a year. The money is the Colombian peso, 3,330 for one US dollar. Its central bank keeps the interest rate at 12.3%.
 
 ### The state
 

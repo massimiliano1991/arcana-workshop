@@ -27,7 +27,7 @@ This is Ghana as a game we're building believes it will be on 1 January 2027, th
 12. 36.2 million people live there, 59% of them in cities. A woman has 3.2 children on average.
 13. People live to 66 on average. Out of 1,000 babies, 26 die before their first birthday. There is one doctor for every 3,800 people, and 43% have safe water at home.
 14. Somebody with a job in a company earns about 42,300 GHS a year ($3,622) on average. 3% of the people who want a job don't have one. About 39% of the people live on less than $3 a day.
-15. Prices rise 14.5% a year. The money is the Ghanaian cedi, 12 for one US dollar. Its central bank keeps the interest rate at 11.2%.
+15. Prices rise 14.5% a year. The money is the Ghanaian cedi, 12 for one US dollar. Its central bank keeps the interest rate at 11%.
 
 ### The state
 

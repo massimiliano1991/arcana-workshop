@@ -27,11 +27,11 @@ This is Equatorial Guinea as a game we're building believes it will be on 1 Janu
 12. 2.02 million people live there, 72% of them in cities. A woman has 3.8 children on average.
 13. People live to 65 on average. Out of 1,000 babies, 45 die before their first birthday. There is one doctor for every 6,600 people, and 38% have safe water at home.
 14. Somebody with a job in a company earns about 5.16 million XAF a year ($8,924) on average. 8.4% of the people who want a job don't have one. About 9% of the people live on less than $3 a day.
-15. Prices fall 1.3% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 3.7%, is set by the Bank of Central African States.
+15. Prices fall 1.3% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 4.5%, is set by the Bank of Central African States.
 
 ### The state
 
-16. The country makes $12.8 billion a year, $6,346 for each person. The state takes in 19% of that and spends 19%. Its debt is 35% of it.
+16. The country makes $12.8 billion a year, $6,348 for each person. The state takes in 19% of that and spends 19%. Its debt is 35% of it.
 
 ### The world around it
 

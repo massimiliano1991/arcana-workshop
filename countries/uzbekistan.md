@@ -27,7 +27,7 @@ This is Uzbekistan as a game we're building believes it will be on 1 January 202
 12. 38.2 million people live there, 51% of them in cities. A woman has 3.3 children on average.
 13. People live to 73 on average. Out of 1,000 babies, 12 die before their first birthday. There is one doctor for every 360 people, and 82% have safe water at home.
 14. Somebody with a job in a company earns about 78.9 million UZS a year ($6,674) on average. 4.6% of the people who want a job don't have one. About 2.3% of the people live on less than $3 a day.
-15. Prices rise 9% a year. The money is the Uzbek som, 11,800 for one US dollar. Its central bank keeps the interest rate at 19%.
+15. Prices rise 9% a year. The money is the Uzbek som, 11,800 for one US dollar. Its central bank keeps the interest rate at 18.9%.
 
 ### The state
 

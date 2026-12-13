@@ -27,11 +27,11 @@ This is Togo as a game we're building believes it will be on 1 January 2027, the
 12. 10.1 million people live there, 45% of them in cities. A woman has 3.9 children on average.
 13. People live to 64 on average. Out of 1,000 babies, 33 die before their first birthday. There is one doctor for every 13,000 people, and 21% have safe water at home.
 14. Somebody with a job in a company earns about 1.15 million XOF a year ($2,003) on average. 2% of the people who want a job don't have one. About 34% of the people live on less than $3 a day.
-15. Prices rise 0.6% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 2.6%, is set by the Central Bank of West African States.
+15. Prices rise 0.6% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 
-16. The country makes $12.0 billion a year, $1,189 for each person. The state takes in 24% of that and spends 27%. Its debt is 66% of it.
+16. The country makes $12.0 billion a year, $1,190 for each person. The state takes in 24% of that and spends 27%. Its debt is 66% of it.
 
 ### The world around it
 

@@ -27,11 +27,11 @@ This is Micronesia as a game we're building believes it will be on 1 January 202
 12. 115,000 people live there, 23% of them in cities. A woman has 2.6 children on average.
 13. People live to 68 on average. Out of 1,000 babies, 19 die before their first birthday. There is one doctor for every 1,000 people, and 20% have safe water at home.
 14. Somebody with a job in a company earns about $8,836 a year on average. 5.5% of the people who want a job don't have one. About 26% of the people live on less than $3 a day.
-15. Prices rise 3.1% a year. The money is the US dollar. The interest rate, 4.2%, is set by the US Federal Reserve.
+15. Prices rise 3.1% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 
-16. The country makes $506 million a year, $4,382 for each person. The state takes in 54% of that and spends 54%. Its debt is 8.7% of it.
+16. The country makes $506 million a year, $4,383 for each person. The state takes in 54% of that and spends 54%. Its debt is 8.7% of it.
 
 ### The world around it
 

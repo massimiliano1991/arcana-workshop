@@ -31,7 +31,7 @@ This is Portugal as a game we're building believes it will be on 1 January 2027,
 
 ### The state
 
-16. The country makes $350 billion a year, $33,569 for each person. The state takes in 44% of that and spends 42%. Its debt is 89% of it.
+16. The country makes $350 billion a year, $33,570 for each person. The state takes in 44% of that and spends 42%. Its debt is 89% of it.
 
 ### The world around it
 

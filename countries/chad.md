@@ -27,11 +27,11 @@ This is Chad as a game we're building believes it will be on 1 January 2027, the
 12. 22.0 million people live there, 28% of them in cities. A woman has 5.7 children on average.
 13. People live to 56 on average. Out of 1,000 babies, 54 die before their first birthday. There is one doctor for every 12,000 people, and 6.3% have safe water at home.
 14. Somebody with a job in a company earns about 1.52 million XAF a year ($2,635) on average. 1.7% of the people who want a job don't have one. About 40% of the people live on less than $3 a day.
-15. Prices fall 1.8% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 3.7%, is set by the Bank of Central African States.
+15. Prices fall 1.8% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 4.5%, is set by the Bank of Central African States.
 
 ### The state
 
-16. The country makes $21.8 billion a year, $990 for each person. The state takes in 18% of that and spends 17%. Its debt is 33% of it.
+16. The country makes $21.8 billion a year, $991 for each person. The state takes in 18% of that and spends 17%. Its debt is 33% of it.
 
 ### The world around it
 

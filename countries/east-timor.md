@@ -27,7 +27,7 @@ This is East Timor as a game we're building believes it will be on 1 January 202
 12. 1.45 million people live there, 29% of them in cities. A woman has 2.4 children on average.
 13. People live to 69 on average. Out of 1,000 babies, 31 die before their first birthday. There is one doctor for every 1,300 people, and 22% have safe water at home.
 14. Somebody with a job in a company earns about $3,781 a year on average. 1.6% of the people who want a job don't have one. About 44% of the people live on less than $3 a day.
-15. Prices rise 0.3% a year. The money is the US dollar. The interest rate, 4.2%, is set by the US Federal Reserve.
+15. Prices rise 0.3% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 

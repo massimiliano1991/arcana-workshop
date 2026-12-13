@@ -31,7 +31,7 @@ This is Ireland as a game we're building believes it will be on 1 January 2027, 
 
 ### The state
 
-16. The country makes $739 billion a year, $136,647 for each person. The state takes in 25% of that and spends 22%. Its debt is 34% of it.
+16. The country makes $739 billion a year, $136,648 for each person. The state takes in 25% of that and spends 22%. Its debt is 34% of it.
 
 ### The world around it
 

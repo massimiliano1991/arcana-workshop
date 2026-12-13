@@ -31,7 +31,7 @@ This is Luxembourg as a game we're building believes it will be on 1 January 202
 
 ### The state
 
-16. The country makes $102 billion a year, $146,816 for each person. The state takes in 47% of that and spends 49%. Its debt is 27% of it.
+16. The country makes $102 billion a year, $146,817 for each person. The state takes in 47% of that and spends 49%. Its debt is 27% of it.
 
 ### The world around it
 

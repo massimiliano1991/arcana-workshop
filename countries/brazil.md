@@ -27,7 +27,7 @@ This is Brazil as a game we're building believes it will be on 1 January 2027, t
 12. 214 million people live there, 88% of them in cities. A woman has 1.6 children on average.
 13. People live to 77 on average. Out of 1,000 babies, 11 die before their first birthday. There is one doctor for every 420 people, and 89% have safe water at home.
 14. Somebody with a job in a company earns about 42,800 BRL a year ($8,220) on average. 6% of the people who want a job don't have one. About 3% of the people live on less than $3 a day.
-15. Prices rise 5.1% a year. The money is the Brazilian real, 5.21 for one US dollar. Its central bank keeps the interest rate at 13.7%.
+15. Prices rise 5.1% a year. The money is the Brazilian real, 5.21 for one US dollar. Its central bank keeps the interest rate at 13.8%.
 
 ### The state
 

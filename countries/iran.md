@@ -18,7 +18,7 @@ This is Iran as a game we're building believes it will be on 1 January 2027, the
 ### What it lives on
 
 8. It sells abroad about $47.5 billion a year. Goods: chemicals and plastics; crude oil; natural gas; fuels; steel. Services: tourism; transport.
-9. It buys abroad about $91.5 billion a year. Goods: processed food; chemicals and plastics; machinery; cars and trucks; cereals. Services: tourism; business services.
+9. It buys abroad about $91.4 billion a year. Goods: processed food; chemicals and plastics; machinery; cars and trucks; cereals. Services: tourism; business services.
 10. It trades most with China, Turkey, Brazil, India and Iraq.
 11. The companies everybody there would name: National Iranian Oil Company (oil, owned by the state); Iran Khodro (cars); SAIPA (cars); Mobarakeh Steel (steel); Mobile Telecommunication Company of Iran (phones and internet); Bank Melli Iran (banking); Tavanir (electricity). **Which one is missing, and which one shouldn't be here?**
 
@@ -27,7 +27,7 @@ This is Iran as a game we're building believes it will be on 1 January 2027, the
 12. 93.7 million people live there, 77% of them in cities. A woman has 1.6 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 9 die before their first birthday. There is one doctor for every 550 people, and 94% have safe water at home.
 14. Somebody with a job in a company earns about 10.7 billion IRR a year ($6,004) on average. 8.3% of the people who want a job don't have one. About 2.6% of the people live on less than $3 a day.
-15. Prices rise 43.7% a year. The money is the Iranian rial, 1.78 million for one US dollar. Its central bank keeps the interest rate at 31.4%.
+15. Prices rise 43.7% a year. The money is the Iranian rial, 1.78 million for one US dollar. Its central bank keeps the interest rate at 30.9%.
 
 ### The state
 

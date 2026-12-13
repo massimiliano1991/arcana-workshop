@@ -8,7 +8,7 @@ This is Burkina Faso as a game we're building believes it will be on 1 January 2
 2. The leader makes the laws. The government answers to the leader, not to parliament.
 3. The judges depend on whoever governs. Nobody outside the army gives it orders.
 4. Opposition parties are banned, or can't really run. The government controls much of the press. About 62 people in 100 are afraid to say what they think of the government.
-5. No vote that could change who leads is due.
+5. No date has been set for the next vote that decides who leads.
 
 ### Who has power
 
@@ -18,7 +18,7 @@ This is Burkina Faso as a game we're building believes it will be on 1 January 2
 ### What it lives on
 
 8. It sells abroad about $8.12 billion a year. Goods: gold; cotton, rubber, tobacco; fruit and vegetables. Services: business services; telecoms and media.
-9. It buys abroad about $8.77 billion a year. Goods: fuels; machinery; processed food; chemicals and plastics; cars and trucks. Services: transport; business services.
+9. It buys abroad about $8.78 billion a year. Goods: fuels; machinery; processed food; chemicals and plastics; cars and trucks. Services: transport; business services.
 10. It trades most with China, India, Ivory Coast, Ghana and France.
 11. The companies everybody there would name: SONABEL (electricity, owned by the state); Sofitex (cotton, owned by the state); Orange Burkina Faso (phones and internet, owned from France); Moov Africa Burkina Faso (phones and internet, owned from Morocco); Coris Bank International (banking); Brakina (beer, owned from France); Bank of Africa Burkina Faso (banking, owned from Morocco). **Which one is missing, and which one shouldn't be here?**
 
@@ -27,7 +27,7 @@ This is Burkina Faso as a game we're building believes it will be on 1 January 2
 12. 25.0 million people live there, 29% of them in cities. A woman has 3.8 children on average.
 13. People live to 62 on average. Out of 1,000 babies, 42 die before their first birthday. There is one doctor for every 6,800 people, and 14% have safe water at home.
 14. Somebody with a job in a company earns about 1.43 million XOF a year ($2,484) on average. 3.5% of the people who want a job don't have one. About 42% of the people live on less than $3 a day.
-15. Prices fall 0.3% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 2.6%, is set by the Central Bank of West African States.
+15. Prices fall 0.3% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 

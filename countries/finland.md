@@ -31,7 +31,7 @@ This is Finland as a game we're building believes it will be on 1 January 2027, 
 
 ### The state
 
-16. The country makes $318 billion a year, $56,638 for each person. The state takes in 54% of that and spends 58%. Its debt is 89% of it.
+16. The country makes $318 billion a year, $56,639 for each person. The state takes in 54% of that and spends 58%. Its debt is 89% of it.
 
 ### The world around it
 

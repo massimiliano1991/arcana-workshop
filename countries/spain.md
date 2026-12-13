@@ -31,7 +31,7 @@ This is Spain as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $1.92 trillion a year, $40,007 for each person. The state takes in 44% of that and spends 46%. Its debt is 101% of it.
+16. The country makes $1.92 trillion a year, $40,008 for each person. The state takes in 44% of that and spends 46%. Its debt is 101% of it.
 
 ### The world around it
 

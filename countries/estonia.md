@@ -31,7 +31,7 @@ This is Estonia as a game we're building believes it will be on 1 January 2027, 
 
 ### The state
 
-16. The country makes $47.8 billion a year, $35,712 for each person. The state takes in 42% of that and spends 44%. Its debt is 24% of it.
+16. The country makes $47.8 billion a year, $35,713 for each person. The state takes in 42% of that and spends 44%. Its debt is 24% of it.
 
 ### The world around it
 

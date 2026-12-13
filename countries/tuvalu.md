@@ -27,7 +27,7 @@ This is Tuvalu as a game we're building believes it will be on 1 January 2027, t
 12. 9,270 people live there, 66% of them in cities. A woman has 3.1 children on average.
 13. People live to 68 on average. Out of 1,000 babies, 15 die before their first birthday. There is one doctor for every 710 people, and 8.7% have safe water at home.
 14. Somebody with a job in a company earns about 11,500 AUD a year ($8,003) on average. 9.4% of the people who want a job don't have one. About 9.1% of the people live on less than $3 a day.
-15. Prices rise 1.9% a year. The money is the Australian dollar, 1.44 for one US dollar. The interest rate, 4.9%, is set by the Reserve Bank of Australia.
+15. Prices rise 1.9% a year. The money is the Australian dollar, 1.44 for one US dollar. The interest rate, 4.8%, is set by the Reserve Bank of Australia.
 
 ### The state
 

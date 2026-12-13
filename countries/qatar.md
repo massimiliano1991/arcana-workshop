@@ -27,7 +27,7 @@ This is Qatar as a game we're building believes it will be on 1 January 2027, th
 12. 3.21 million people live there, 99% of them in cities. A woman has 1.7 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 330 people, and 95% have safe water at home.
 14. Somebody with a job in a company earns about 107,000 QAR a year ($29,408) on average. 1.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices fall 1.2% a year. The money is the Qatari riyal, 3.64 for one US dollar. Its central bank keeps the interest rate at 4.9%.
+15. Prices fall 1.2% a year. The money is the Qatari riyal, 3.64 for one US dollar. Its central bank keeps the interest rate at 4.8%.
 
 ### The state
 

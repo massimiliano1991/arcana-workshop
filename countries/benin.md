@@ -27,7 +27,7 @@ This is Benin as a game we're building believes it will be on 1 January 2027, th
 12. 15.4 million people live there, 54% of them in cities. A woman has 4.2 children on average.
 13. People live to 62 on average. Out of 1,000 babies, 44 die before their first birthday. There is one doctor for every 4,700 people, and 18% have safe water at home.
 14. Somebody with a job in a company earns about 1.35 million XOF a year ($2,357) on average. 1.6% of the people who want a job don't have one. About 27% of the people live on less than $3 a day.
-15. Prices rise 1.3% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 2.6%, is set by the Central Bank of West African States.
+15. Prices rise 1.3% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 

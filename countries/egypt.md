@@ -27,7 +27,7 @@ This is Egypt as a game we're building believes it will be on 1 January 2027, th
 12. 121 million people live there, 43% of them in cities. A woman has 2.6 children on average.
 13. People live to 72 on average. Out of 1,000 babies, 18 die before their first birthday. There is one doctor for every 1,500 people, and 79% have safe water at home.
 14. Somebody with a job in a company earns about 171,000 EGP a year ($3,299) on average. 6.8% of the people who want a job don't have one. About 1.4% of the people live on less than $3 a day.
-15. Prices rise 14.5% a year. The money is the Egyptian pound, 52 for one US dollar. Its central bank keeps the interest rate at 20.1%.
+15. Prices rise 14.5% a year. The money is the Egyptian pound, 52 for one US dollar. Its central bank keeps the interest rate at 20%.
 
 ### The state
 

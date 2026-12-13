@@ -31,7 +31,7 @@ This is Monaco as a game we're building believes it will be on 1 January 2027, t
 
 ### The state
 
-16. The country makes $11.2 billion a year, $294,831 for each person. The state takes in 24% of that and spends 22%. Its debt is 0% of it.
+16. The country makes $11.2 billion a year, $294,836 for each person. The state takes in 24% of that and spends 22%. Its debt is 0% of it.
 
 ### The world around it
 

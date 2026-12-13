@@ -8,7 +8,7 @@ This is Niger as a game we're building believes it will be on 1 January 2027, th
 2. The leader makes the laws. The government answers to the leader, not to parliament.
 3. The judges depend on whoever governs. Nobody outside the army gives it orders.
 4. Opposition parties are banned, or can't really run. The government controls much of the press. About 60 people in 100 are afraid to say what they think of the government.
-5. No vote that could change who leads is due.
+5. No date has been set for the next vote that decides who leads.
 
 ### Who has power
 
@@ -27,11 +27,11 @@ This is Niger as a game we're building believes it will be on 1 January 2027, th
 12. 29.5 million people live there, 18% of them in cities. A woman has 5.5 children on average.
 13. People live to 62 on average. Out of 1,000 babies, 62 die before their first birthday. There is one doctor for every 27,000 people, and 9% have safe water at home.
 14. Somebody with a job in a company earns about 930,000 XOF a year ($1,622) on average. 1.8% of the people who want a job don't have one. About 60% of the people live on less than $3 a day.
-15. Prices fall 1.7% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 2.6%, is set by the Central Bank of West African States.
+15. Prices fall 1.7% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 
-16. The country makes $21.8 billion a year, $742 for each person. The state takes in 13% of that and spends 16%. Its debt is 46% of it.
+16. The country makes $21.9 billion a year, $742 for each person. The state takes in 13% of that and spends 16%. Its debt is 46% of it.
 
 ### The world around it
 

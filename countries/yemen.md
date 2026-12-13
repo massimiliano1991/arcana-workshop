@@ -8,7 +8,7 @@ This is Yemen as a game we're building believes it will be on 1 January 2027, th
 2. The leader makes the laws. The government answers to the leader, not to parliament.
 3. The judges depend on whoever governs. The army takes its orders from the government.
 4. More than one party is allowed. The government controls much of the press. About 79 people in 100 are afraid to say what they think of the government.
-5. No vote that could change who leads is due.
+5. No date has been set for the next vote that decides who leads.
 
 ### Who has power
 
@@ -27,7 +27,7 @@ This is Yemen as a game we're building believes it will be on 1 January 2027, th
 12. 43.8 million people live there, 37% of them in cities. A woman has 4.2 children on average.
 13. People live to 70 on average. Out of 1,000 babies, 31 die before their first birthday. There is one doctor for every 10,000 people, and 29% have safe water at home.
 14. Somebody with a job in a company earns about 754,000 YER a year ($1,427) on average. 17% of the people who want a job don't have one. About 34% of the people live on less than $3 a day.
-15. Prices rise 20.5% a year. The money is the Yemeni rial, 528 for one US dollar. Its central bank keeps the interest rate at 23.6%.
+15. Prices rise 20.5% a year. The money is the Yemeni rial, 528 for one US dollar. Its central bank keeps the interest rate at 23.4%.
 
 ### The state
 

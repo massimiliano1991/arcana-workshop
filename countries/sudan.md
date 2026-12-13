@@ -8,7 +8,7 @@ This is Sudan as a game we're building believes it will be on 1 January 2027, th
 2. The leader makes the laws. The government answers to the leader, not to parliament.
 3. The judges depend on whoever governs. Nobody outside the army gives it orders.
 4. Opposition parties are banned, or can't really run. The government controls much of the press. About 84 people in 100 are afraid to say what they think of the government.
-5. No vote that could change who leads is due.
+5. No date has been set for the next vote that decides who leads.
 
 ### Who has power
 
@@ -18,7 +18,7 @@ This is Sudan as a game we're building believes it will be on 1 January 2027, th
 ### What it lives on
 
 8. It sells abroad about $3.35 billion a year. Goods: gold; oilseeds; meat, milk and eggs; crude oil; cotton, rubber, tobacco. Services: business services.
-9. It buys abroad about $9.70 billion a year. Goods: processed food; chemicals and plastics; medicines and vaccines; machinery; cars and trucks. Services: transport; business services.
+9. It buys abroad about $9.69 billion a year. Goods: processed food; chemicals and plastics; medicines and vaccines; machinery; cars and trucks. Services: transport; business services.
 10. It trades most with China, India, Saudi Arabia, Egypt and Turkey.
 11. The companies everybody there would name: Zain Sudan (phones and internet, owned from Kuwait); MTN Sudan (phones and internet); Sudatel (phones and internet); Bank of Khartoum (banking); Faisal Islamic Bank Sudan (banking); Kenana Sugar Company (sugar); Sudapet (oil); Greater Nile Petroleum Operating Company (oil). **Which one is missing, and which one shouldn't be here?**
 
@@ -27,7 +27,7 @@ This is Sudan as a game we're building believes it will be on 1 January 2027, th
 12. 54.5 million people live there, 35% of them in cities. A woman has 4.0 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 41 die before their first birthday. There is one doctor for every 4,000 people, and 22% have safe water at home.
 14. Somebody with a job in a company earns about 11.9 million SDG a year ($2,845) on average. 7.5% of the people who want a job don't have one. About 10% of the people live on less than $3 a day.
-15. Prices rise 83% a year. The money is the Sudanese pound, 4,200 for one US dollar. Its central bank keeps the interest rate at 47.8%.
+15. Prices rise 83% a year. The money is the Sudanese pound, 4,200 for one US dollar. Its central bank keeps the interest rate at 47.2%.
 
 ### The state
 

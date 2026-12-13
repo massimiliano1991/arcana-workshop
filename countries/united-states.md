@@ -27,7 +27,7 @@ This is the United States as a game we're building believes it will be on 1 Janu
 12. 350 million people live there, 80% of them in cities. A woman has 1.6 children on average.
 13. People live to 80 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 270 people, and 98% have safe water at home.
 14. Somebody with a job in a company earns about $105,482 a year on average. 4.3% of the people who want a job don't have one. About 1.1% of the people live on less than $3 a day.
-15. Prices rise 3.1% a year. The money is the US dollar. Its central bank keeps the interest rate at 4.2%.
+15. Prices rise 3.1% a year. The money is the US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state
 

@@ -27,7 +27,7 @@ This is Angola as a game we're building believes it will be on 1 January 2027, t
 12. 41.1 million people live there, 72% of them in cities. A woman has 4.7 children on average.
 13. People live to 66 on average. Out of 1,000 babies, 30 die before their first birthday. There is one doctor for every 4,100 people, and 31% have safe water at home.
 14. Somebody with a job in a company earns about 4.20 million AOA a year ($4,605) on average. 14% of the people who want a job don't have one. About 39% of the people live on less than $3 a day.
-15. Prices rise 20.5% a year. The money is the Angolan kwanza, 913 for one US dollar. Its central bank keeps the interest rate at 14.2%.
+15. Prices rise 20.5% a year. The money is the Angolan kwanza, 913 for one US dollar. Its central bank keeps the interest rate at 14%.
 
 ### The state
 

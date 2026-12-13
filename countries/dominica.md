@@ -18,7 +18,7 @@ This is Dominica as a game we're building believes it will be on 1 January 2027,
 ### What it lives on
 
 8. It sells abroad about $276 million a year. Services: tourism; telecoms and media.
-9. It buys abroad about $561 million a year. Goods: chemicals and plastics; ships and trains; cars and trucks; machinery; processed food. Services: business services; IT and software.
+9. It buys abroad about $562 million a year. Goods: chemicals and plastics; ships and trains; cars and trucks; machinery; processed food. Services: business services; IT and software.
 10. It trades most with the United States, Ireland, China, Spain and Italy.
 11. The companies everybody there would name: DOMLEC (electricity); DOWASCO (water); Flow Dominica (phones and internet); Digicel Dominica (phones and internet); Dominica Brewery and Beverages (beer). **Which one is missing, and which one shouldn't be here?**
 
@@ -27,11 +27,11 @@ This is Dominica as a game we're building believes it will be on 1 January 2027,
 12. 65,200 people live there, 74% of them in cities. A woman has 1.5 children on average.
 13. People live to 72 on average. Out of 1,000 babies, 30 die before their first birthday. There is one doctor for every 860 people, and 62% have safe water at home.
 14. Somebody with a job in a company earns about 21,700 XCD a year ($8,030) on average. 8.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 2.5% a year. The money is the East Caribbean dollar, 2.70 for one US dollar. The interest rate, 4.2%, is set by the Eastern Caribbean Central Bank.
+15. Prices rise 2.5% a year. The money is the East Caribbean dollar, 2.70 for one US dollar. The interest rate, 4.7%, is set by the Eastern Caribbean Central Bank.
 
 ### The state
 
-16. The country makes $743 million a year, $11,326 for each person. The state takes in 66% of that and spends 66%. Its debt is 98% of it.
+16. The country makes $743 million a year, $11,327 for each person. The state takes in 66% of that and spends 66%. Its debt is 98% of it.
 
 ### The world around it
 

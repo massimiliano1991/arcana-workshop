@@ -18,7 +18,7 @@ This is Gabon as a game we're building believes it will be on 1 January 2027, th
 ### What it lives on
 
 8. It sells abroad about $12.6 billion a year. Goods: crude oil; manganese and chromium ore; wood products, paper and print. Services: business services; research.
-9. It buys abroad about $6.45 billion a year. Goods: machinery; processed food; chemicals and plastics; meat, milk and eggs; cars and trucks. Services: transport; research.
+9. It buys abroad about $6.46 billion a year. Goods: machinery; processed food; chemicals and plastics; meat, milk and eggs; cars and trucks. Services: transport; research.
 10. It trades most with China, France, India, Indonesia and Brazil.
 11. The companies everybody there would name: Perenco Gabon (oil); Comilog (manganese, owned from France); TotalEnergies Gabon (oil); Setrag (railways); SEEG (water and electricity); Gabon Telecom (phones and internet, owned from Morocco); BGFIBank Gabon (banking); Assala Energy (oil, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -27,11 +27,11 @@ This is Gabon as a game we're building believes it will be on 1 January 2027, th
 12. 2.69 million people live there, 92% of them in cities. A woman has 3.4 children on average.
 13. People live to 69 on average. Out of 1,000 babies, 24 die before their first birthday. There is one doctor for every 1,900 people, and 68% have safe water at home.
 14. Somebody with a job in a company earns about 6.66 million XAF a year ($11,527) on average. 20% of the people who want a job don't have one. About 3.8% of the people live on less than $3 a day.
-15. Prices rise 1.9% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 3.7%, is set by the Bank of Central African States.
+15. Prices rise 1.9% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 4.5%, is set by the Bank of Central African States.
 
 ### The state
 
-16. The country makes $21.7 billion a year, $8,015 for each person. The state takes in 21% of that and spends 33%. Its debt is 87% of it.
+16. The country makes $21.7 billion a year, $8,015 for each person. The state takes in 21% of that and spends 32%. Its debt is 87% of it.
 
 ### The world around it
 

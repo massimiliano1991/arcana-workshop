@@ -27,7 +27,7 @@ This is Palau as a game we're building believes it will be on 1 January 2027, th
 12. 17,600 people live there, 79% of them in cities. A woman has 1.8 children on average.
 13. People live to 70 on average. Out of 1,000 babies, 17 die before their first birthday. There is one doctor for every 550 people, and 91% have safe water at home.
 14. Somebody with a job in a company earns about $19,401 a year on average. 11% of the people who want a job don't have one. About 1.3% of the people live on less than $3 a day.
-15. Prices fall 0.2% a year. The money is the US dollar. The interest rate, 4.2%, is set by the US Federal Reserve.
+15. Prices fall 0.2% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 

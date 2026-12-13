@@ -27,11 +27,11 @@ This is Grenada as a game we're building believes it will be on 1 January 2027, 
 12. 117,000 people live there, 37% of them in cities. A woman has 1.4 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 15 die before their first birthday. There is one doctor for every 720 people, and 90% have safe water at home.
 14. Somebody with a job in a company earns about 30,000 XCD a year ($11,125) on average. 6% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 0.7% a year. The money is the East Caribbean dollar, 2.70 for one US dollar. The interest rate, 4.2%, is set by the Eastern Caribbean Central Bank.
+15. Prices rise 0.7% a year. The money is the East Caribbean dollar, 2.70 for one US dollar. The interest rate, 4.7%, is set by the Eastern Caribbean Central Bank.
 
 ### The state
 
-16. The country makes $1.48 billion a year, $12,565 for each person. The state takes in 25% of that and spends 29%. Its debt is 68% of it.
+16. The country makes $1.48 billion a year, $12,567 for each person. The state takes in 25% of that and spends 29%. Its debt is 68% of it.
 
 ### The world around it
 

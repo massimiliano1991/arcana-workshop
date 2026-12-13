@@ -31,7 +31,7 @@ This is Belgium as a game we're building believes it will be on 1 January 2027, 
 
 ### The state
 
-16. The country makes $735 billion a year, $62,117 for each person. The state takes in 49% of that and spends 54%. Its debt is 109% of it.
+16. The country makes $735 billion a year, $62,118 for each person. The state takes in 49% of that and spends 54%. Its debt is 109% of it.
 
 ### The world around it
 

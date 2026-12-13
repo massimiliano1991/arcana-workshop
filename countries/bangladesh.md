@@ -27,7 +27,7 @@ This is Bangladesh as a game we're building believes it will be on 1 January 202
 12. 179 million people live there, 33% of them in cities. A woman has 2.1 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 21 die before their first birthday. There is one doctor for every 1,400 people, and 59% have safe water at home.
 14. Somebody with a job in a company earns about 423,000 BDT a year ($3,414) on average. 3.8% of the people who want a job don't have one. About 5.7% of the people live on less than $3 a day.
-15. Prices rise 9% a year. The money is the Bangladeshi taka, 124 for one US dollar. Its central bank keeps the interest rate at 9.6%.
+15. Prices rise 9% a year. The money is the Bangladeshi taka, 124 for one US dollar. Its central bank keeps the interest rate at 9.5%.
 
 ### The state
 

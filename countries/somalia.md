@@ -27,7 +27,7 @@ This is Somalia as a game we're building believes it will be on 1 January 2027, 
 12. 20.8 million people live there, 55% of them in cities. A woman has 5.6 children on average.
 13. People live to 59 on average. Out of 1,000 babies, 64 die before their first birthday. There is one doctor for every 21,000 people, and 16% have safe water at home.
 14. Somebody with a job in a company earns about 922,000 SOS a year ($1,624) on average. 19% of the people who want a job don't have one. About 78% of the people live on less than $3 a day.
-15. Prices rise 13.7% a year. The money is the Somali shilling, 568 for one US dollar. Its central bank keeps the interest rate at 11.9%.
+15. Prices rise 13.7% a year. The money is the Somali shilling, 568 for one US dollar. Its central bank keeps the interest rate at 11.7%.
 
 ### The state
 

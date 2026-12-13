@@ -18,7 +18,7 @@ This is Ivory Coast as a game we're building believes it will be on 1 January 20
 ### What it lives on
 
 8. It sells abroad about $25.7 billion a year. Goods: coffee, tea and cocoa; gold; processed food; cotton, rubber, tobacco; fuels. Services: tourism.
-9. It buys abroad about $25.7 billion a year. Goods: crude oil; chemicals and plastics; fuels; machinery; cereals. Services: transport; business services.
+9. It buys abroad about $25.8 billion a year. Goods: crude oil; chemicals and plastics; fuels; machinery; cereals. Services: transport; business services.
 10. It trades most with China, France, the United States, India and the Netherlands.
 11. The companies everybody there would name: Orange Côte d'Ivoire (phones and internet, owned from France); MTN Côte d'Ivoire (phones and internet, owned from South Africa); Société Ivoirienne de Raffinage (fuel, owned by the state); Compagnie Ivoirienne d'Électricité (electricity); Société Générale Côte d'Ivoire (banking); Solibra (beer); Port Autonome d'Abidjan (port); SIFCA (palm oil and rubber). **Which one is missing, and which one shouldn't be here?**
 
@@ -27,7 +27,7 @@ This is Ivory Coast as a game we're building believes it will be on 1 January 20
 12. 34.1 million people live there, 55% of them in cities. A woman has 4.0 children on average.
 13. People live to 63 on average. Out of 1,000 babies, 43 die before their first birthday. There is one doctor for every 6,100 people, and 36% have safe water at home.
 14. Somebody with a job in a company earns about 2.30 million XOF a year ($4,004) on average. 2.4% of the people who want a job don't have one. About 20% of the people live on less than $3 a day.
-15. Prices rise 0.3% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 2.6%, is set by the Central Bank of West African States.
+15. Prices rise 0.3% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 

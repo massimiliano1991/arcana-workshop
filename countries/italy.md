@@ -31,7 +31,7 @@ This is Italy as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $2.56 trillion a year, $43,490 for each person. The state takes in 48% of that and spends 50%. Its debt is 138% of it.
+16. The country makes $2.56 trillion a year, $43,491 for each person. The state takes in 48% of that and spends 50%. Its debt is 138% of it.
 
 ### The world around it
 

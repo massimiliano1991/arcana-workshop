@@ -27,7 +27,7 @@ This is the Marshall Islands as a game we're building believes it will be on 1 J
 12. 34,600 people live there, 79% of them in cities. A woman has 2.7 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 22 die before their first birthday. There is one doctor for every 2,200 people, and 35% have safe water at home.
 14. Somebody with a job in a company earns about $14,758 a year on average. 10% of the people who want a job don't have one. About 2.1% of the people live on less than $3 a day.
-15. Prices rise 5.5% a year. The money is the US dollar. The interest rate, 4.2%, is set by the US Federal Reserve.
+15. Prices rise 5.5% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 

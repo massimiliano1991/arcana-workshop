@@ -27,7 +27,7 @@ This is North Korea as a game we're building believes it will be on 1 January 20
 12. 26.7 million people live there, 64% of them in cities. A woman has 1.7 children on average.
 13. People live to 74 on average. Out of 1,000 babies, 13 die before their first birthday. There is one doctor for every 280 people, and 67% have safe water at home.
 14. Somebody with a job in a company earns about $531 a year on average. 3.7% of the people who want a job don't have one. About 65% of the people live on less than $3 a day.
-15. Prices rise 10.2% a year. The money is the North Korean won. Its central bank keeps the interest rate at 11.3%.
+15. Prices rise 10.2% a year. The money is the North Korean won. Its central bank keeps the interest rate at 11.2%.
 
 ### The state
 

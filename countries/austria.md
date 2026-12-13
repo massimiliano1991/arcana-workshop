@@ -31,7 +31,7 @@ This is Austria as a game we're building believes it will be on 1 January 2027, 
 
 ### The state
 
-16. The country makes $585 billion a year, $63,912 for each person. The state takes in 52% of that and spends 55%. Its debt is 82% of it.
+16. The country makes $585 billion a year, $63,913 for each person. The state takes in 52% of that and spends 55%. Its debt is 82% of it.
 
 ### The world around it
 

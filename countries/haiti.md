@@ -27,11 +27,11 @@ This is Haiti as a game we're building believes it will be on 1 January 2027, th
 12. 12.1 million people live there, 56% of them in cities. A woman has 2.5 children on average.
 13. People live to 66 on average. Out of 1,000 babies, 37 die before their first birthday. There is one doctor for every 3,400 people, and 26% have safe water at home.
 14. Somebody with a job in a company earns about 581,000 HTG a year ($4,458) on average. 15% of the people who want a job don't have one. About 40% of the people live on less than $3 a day.
-15. Prices rise 28.8% a year. The money is the Haitian gourde, 130 for one US dollar. Its central bank keeps the interest rate at 17.3%.
+15. Prices rise 28.8% a year. The money is the Haitian gourde, 130 for one US dollar. Its central bank keeps the interest rate at 17%.
 
 ### The state
 
-16. The country makes $33.5 billion a year, $2,650 for each person. The state takes in 6.7% of that and spends 6.8%. Its debt is 12% of it.
+16. The country makes $33.5 billion a year, $2,649 for each person. The state takes in 6.7% of that and spends 6.8%. Its debt is 12% of it.
 
 ### The world around it
 

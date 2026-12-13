@@ -27,7 +27,7 @@ This is Afghanistan as a game we're building believes it will be on 1 January 20
 12. 46.0 million people live there, 26% of them in cities. A woman has 4.5 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 44 die before their first birthday. There is one doctor for every 3,200 people, and 31% have safe water at home.
 14. Somebody with a job in a company earns about 145,000 AFN a year ($2,232) on average. 13% of the people who want a job don't have one. About 57% of the people live on less than $3 a day.
-15. Prices rise 2.5% a year. The money is the afghani, 65 for one US dollar. Its central bank keeps the interest rate at 4.1%.
+15. Prices rise 2.5% a year. The money is the afghani, 65 for one US dollar. Its central bank keeps the interest rate at 4%.
 
 ### The state
 

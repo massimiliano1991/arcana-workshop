@@ -27,7 +27,7 @@ This is Nauru as a game we're building believes it will be on 1 January 2027, th
 12. 12,200 people live there, 100% of them in cities. A woman has 3.1 children on average.
 13. People live to 63 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 810 people, and 19% have safe water at home.
 14. Somebody with a job in a company earns about 28,200 AUD a year ($19,668) on average. 13% of the people who want a job don't have one. About 9.6% of the people live on less than $3 a day.
-15. Prices rise 4% a year. The money is the Australian dollar, 1.44 for one US dollar. The interest rate, 4.9%, is set by the Reserve Bank of Australia.
+15. Prices rise 4% a year. The money is the Australian dollar, 1.44 for one US dollar. The interest rate, 4.8%, is set by the Reserve Bank of Australia.
 
 ### The state
 

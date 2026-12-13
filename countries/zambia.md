@@ -27,7 +27,7 @@ This is Zambia as a game we're building believes it will be on 1 January 2027, t
 12. 23.0 million people live there, 46% of them in cities. A woman has 3.8 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 32 die before their first birthday. There is one doctor for every 3,100 people, and 23% have safe water at home.
 14. Somebody with a job in a company earns about 44,900 ZMW a year ($2,299) on average. 5.9% of the people who want a job don't have one. About 72% of the people live on less than $3 a day.
-15. Prices rise 14.2% a year. The money is the Zambian kwacha, 20 for one US dollar. Its central bank keeps the interest rate at 10.9%.
+15. Prices rise 14.2% a year. The money is the Zambian kwacha, 20 for one US dollar. Its central bank keeps the interest rate at 10.8%.
 
 ### The state
 

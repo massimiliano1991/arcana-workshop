@@ -31,7 +31,7 @@ This is Germany as a game we're building believes it will be on 1 January 2027, 
 
 ### The state
 
-16. The country makes $5.09 trillion a year, $60,746 for each person. The state takes in 47% of that and spends 49%. Its debt is 63% of it.
+16. The country makes $5.09 trillion a year, $60,747 for each person. The state takes in 47% of that and spends 49%. Its debt is 63% of it.
 
 ### The world around it
 

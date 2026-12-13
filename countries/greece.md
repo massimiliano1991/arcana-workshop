@@ -31,7 +31,7 @@ This is Greece as a game we're building believes it will be on 1 January 2027, t
 
 ### The state
 
-16. The country makes $282 billion a year, $28,535 for each person. The state takes in 51% of that and spends 48%. Its debt is 146% of it.
+16. The country makes $282 billion a year, $28,536 for each person. The state takes in 51% of that and spends 48%. Its debt is 146% of it.
 
 ### The world around it
 

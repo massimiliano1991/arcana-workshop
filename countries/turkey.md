@@ -27,7 +27,7 @@ This is Turkey as a game we're building believes it will be on 1 January 2027, t
 12. 88.1 million people live there, 90% of them in cities. A woman has 1.6 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 6 die before their first birthday. There is one doctor for every 450 people, and 96% have safe water at home.
 14. Somebody with a job in a company earns about 1.09 million TRY a year ($22,161) on average. 8.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 35.2% a year. The money is the Turkish lira, 49 for one US dollar. Its central bank keeps the interest rate at 36.2%.
+15. Prices rise 35.2% a year. The money is the Turkish lira, 49 for one US dollar. Its central bank keeps the interest rate at 36%.
 
 ### The state
 

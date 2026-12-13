@@ -8,7 +8,7 @@ This is Madagascar as a game we're building believes it will be on 1 January 202
 2. The leader makes the laws. The government answers to the leader, not to parliament.
 3. The judges depend on whoever governs. Nobody outside the army gives it orders.
 4. More than one party is allowed. The government controls much of the press. About 42 people in 100 are afraid to say what they think of the government.
-5. No vote that could change who leads is due.
+5. Whoever governs has announced a vote for September 2027. In the game, so far, nothing makes them keep that promise.
 
 ### Who has power
 

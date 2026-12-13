@@ -27,11 +27,11 @@ This is Antigua and Barbuda as a game we're building believes it will be on 1 Ja
 12. 94,900 people live there, 24% of them in cities. A woman has 1.6 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 6 die before their first birthday. There is one doctor for every 340 people, and 80% have safe water at home.
 14. Somebody with a job in a company earns about 52,700 XCD a year ($19,523) on average. 4.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 1.4% a year. The money is the East Caribbean dollar, 2.70 for one US dollar. The interest rate, 4.2%, is set by the Eastern Caribbean Central Bank.
+15. Prices rise 1.4% a year. The money is the East Caribbean dollar, 2.70 for one US dollar. The interest rate, 4.7%, is set by the Eastern Caribbean Central Bank.
 
 ### The state
 
-16. The country makes $2.36 billion a year, $24,835 for each person. The state takes in 22% of that and spends 19%. Its debt is 69% of it.
+16. The country makes $2.36 billion a year, $24,837 for each person. The state takes in 22% of that and spends 19%. Its debt is 69% of it.
 
 ### The world around it
 

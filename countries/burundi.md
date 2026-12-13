@@ -27,7 +27,7 @@ This is Burundi as a game we're building believes it will be on 1 January 2027, 
 12. 15.0 million people live there, 26% of them in cities. A woman has 4.4 children on average.
 13. People live to 65 on average. Out of 1,000 babies, 29 die before their first birthday. There is one doctor for every 13,000 people, and 24% have safe water at home.
 14. Somebody with a job in a company earns about 1.91 million BIF a year ($554) on average. 1.7% of the people who want a job don't have one. About 74% of the people live on less than $3 a day.
-15. Prices rise 34.6% a year. The money is the Burundian franc, 3,440 for one US dollar. Its central bank keeps the interest rate at 10.4%.
+15. Prices rise 34.6% a year. The money is the Burundian franc, 3,440 for one US dollar. Its central bank keeps the interest rate at 10%.
 
 ### The state
 

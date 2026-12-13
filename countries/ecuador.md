@@ -27,7 +27,7 @@ This is Ecuador as a game we're building believes it will be on 1 January 2027, 
 12. 18.6 million people live there, 64% of them in cities. A woman has 1.8 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 10 die before their first birthday. There is one doctor for every 430 people, and 70% have safe water at home.
 14. Somebody with a job in a company earns about $7,614 a year on average. 3.3% of the people who want a job don't have one. About 3.4% of the people live on less than $3 a day.
-15. Prices rise 0.7% a year. The money is the US dollar. The interest rate, 4.2%, is set by the US Federal Reserve.
+15. Prices rise 0.7% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 

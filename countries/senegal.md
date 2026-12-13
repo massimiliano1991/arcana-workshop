@@ -27,11 +27,11 @@ This is Senegal as a game we're building believes it will be on 1 January 2027, 
 12. 19.7 million people live there, 56% of them in cities. A woman has 3.6 children on average.
 13. People live to 69 on average. Out of 1,000 babies, 26 die before their first birthday. There is one doctor for every 9,200 people, and 27% have safe water at home.
 14. Somebody with a job in a company earns about 2.44 million XOF a year ($4,246) on average. 2.8% of the people who want a job don't have one. About 18% of the people live on less than $3 a day.
-15. Prices rise 1.7% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 2.6%, is set by the Central Bank of West African States.
+15. Prices rise 1.7% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 
-16. The country makes $37.6 billion a year, $1,899 for each person. The state takes in 27% of that and spends 33%. Its debt is 130% of it.
+16. The country makes $37.6 billion a year, $1,900 for each person. The state takes in 27% of that and spends 33%. Its debt is 130% of it.
 
 ### The world around it
 

@@ -8,7 +8,7 @@ This is Ukraine as a game we're building believes it will be on 1 January 2027, 
 2. Parliament makes the laws, and the president can stop them. The government falls if parliament turns against it.
 3. The judges depend on whoever governs. The army takes its orders from the leader.
 4. More than one party is allowed. The government doesn't control the press. About 24 people in 100 are afraid to say what they think of the government.
-5. No vote that could change who leads is due.
+5. No date has been set for the next vote that decides who leads.
 
 ### Who has power
 
@@ -27,7 +27,7 @@ This is Ukraine as a game we're building believes it will be on 1 January 2027, 
 12. 39.3 million people live there, 70% of them in cities. A woman has 1.0 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 280 people, and 88% have safe water at home.
 14. Somebody with a job in a company earns about 315,000 UAH a year ($7,048) on average. 9.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 12.8% a year. The money is the Ukrainian hryvnia, 45 for one US dollar. Its central bank keeps the interest rate at 16.1%.
+15. Prices rise 12.8% a year. The money is the Ukrainian hryvnia, 45 for one US dollar. Its central bank keeps the interest rate at 16%.
 
 ### The state
 

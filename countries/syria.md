@@ -8,7 +8,7 @@ This is Syria as a game we're building believes it will be on 1 January 2027, th
 2. Parliament makes the laws, and the leader can stop them. The government answers to the leader, not to parliament.
 3. The judges depend on whoever governs. The army takes its orders from the leader.
 4. More than one party is allowed. The government controls much of the press. About 76 people in 100 are afraid to say what they think of the government.
-5. No vote that could change who leads is due.
+5. No date has been set for the next vote that decides who leads.
 
 ### Who has power
 
@@ -27,7 +27,7 @@ This is Syria as a game we're building believes it will be on 1 January 2027, th
 12. 27.1 million people live there, 72% of them in cities. A woman has 2.6 children on average.
 13. People live to 73 on average. Out of 1,000 babies, 15 die before their first birthday. There is one doctor for every 660 people, and 57% have safe water at home.
 14. Somebody with a job in a company earns about 185,000 SYP a year ($1,515) on average. 14% of the people who want a job don't have one. About 19% of the people live on less than $3 a day.
-15. Prices rise 10.2% a year. The money is the Syrian pound, 122 for one US dollar. Its central bank keeps the interest rate at 28.4%.
+15. Prices rise 10.2% a year. The money is the Syrian pound, 122 for one US dollar. Its central bank keeps the interest rate at 28.5%.
 
 ### The state
 

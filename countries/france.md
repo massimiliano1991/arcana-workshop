@@ -31,7 +31,7 @@ This is France as a game we're building believes it will be on 1 January 2027, t
 
 ### The state
 
-16. The country makes $3.39 trillion a year, $50,715 for each person. The state takes in 52% of that and spends 57%. Its debt is 116% of it.
+16. The country makes $3.39 trillion a year, $50,716 for each person. The state takes in 52% of that and spends 57%. Its debt is 116% of it.
 
 ### The world around it
 

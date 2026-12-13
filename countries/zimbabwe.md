@@ -18,7 +18,7 @@ This is Zimbabwe as a game we're building believes it will be on 1 January 2027,
 ### What it lives on
 
 8. It sells abroad about $12.1 billion a year. Goods: gold; cotton, rubber, tobacco; refined metals; lithium; steel. Services: transport; tourism.
-9. It buys abroad about $16.2 billion a year. Goods: fuels; chemicals and plastics; machinery; cereals; cars and trucks. Services: transport; business services.
+9. It buys abroad about $16.1 billion a year. Goods: fuels; chemicals and plastics; machinery; cereals; cars and trucks. Services: transport; business services.
 10. It trades most with South Africa, China, India, Singapore and the United Kingdom.
 11. The companies everybody there would name: Delta Corporation (beer and soft drinks); Econet Wireless Zimbabwe (phones and internet); Zimplats (platinum, owned from South Africa); Innscor Africa (food); ZESA Holdings (electricity, owned by the state); NetOne (phones and internet); Hwange Colliery (coal); CBZ Holdings (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -27,7 +27,7 @@ This is Zimbabwe as a game we're building believes it will be on 1 January 2027,
 12. 17.5 million people live there, 41% of them in cities. A woman has 3.5 children on average.
 13. People live to 62 on average. Out of 1,000 babies, 58 die before their first birthday. There is one doctor for every 7,400 people, and 25% have safe water at home.
 14. Somebody with a job in a company earns about 149,000 ZWG a year ($5,874) on average. 9.3% of the people who want a job don't have one. About 49% of the people live on less than $3 a day.
-15. Prices rise 83.1% a year. The money is the Zimbabwe Gold (ZiG), 25 for one US dollar. Its central bank keeps the interest rate at 28.3%.
+15. Prices rise 83.1% a year. The money is the Zimbabwe Gold (ZiG), 25 for one US dollar. Its central bank keeps the interest rate at 27.5%.
 
 ### The state
 

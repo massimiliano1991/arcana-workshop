@@ -27,7 +27,7 @@ This is Ethiopia as a game we're building believes it will be on 1 January 2027,
 12. 141 million people live there, 24% of them in cities. A woman has 3.6 children on average.
 13. People live to 68 on average. Out of 1,000 babies, 31 die before their first birthday. There is one doctor for every 7,000 people, and 14% have safe water at home.
 14. Somebody with a job in a company earns about 229,000 ETB a year ($1,419) on average. 3.3% of the people who want a job don't have one. About 38% of the people live on less than $3 a day.
-15. Prices rise 13.6% a year. The money is the Ethiopian birr, 162 for one US dollar. Its central bank keeps the interest rate at 16.1%.
+15. Prices rise 13.6% a year. The money is the Ethiopian birr, 162 for one US dollar. Its central bank keeps the interest rate at 16%.
 
 ### The state
 

@@ -27,7 +27,7 @@ This is Cambodia as a game we're building believes it will be on 1 January 2027,
 12. 18.2 million people live there, 41% of them in cities. A woman has 2.5 children on average.
 13. People live to 71 on average. Out of 1,000 babies, 15 die before their first birthday. There is one doctor for every 4,800 people, and 30% have safe water at home.
 14. Somebody with a job in a company earns about 14.2 million KHR a year ($3,514) on average. 1.1% of the people who want a job don't have one. About 5.8% of the people live on less than $3 a day.
-15. Prices rise 2.8% a year. The money is the Cambodian riel, 4,050 for one US dollar. Its central bank keeps the interest rate at 5.2%.
+15. Prices rise 2.8% a year. The money is the Cambodian riel, 4,050 for one US dollar. Its central bank keeps the interest rate at 5.1%.
 
 ### The state
 

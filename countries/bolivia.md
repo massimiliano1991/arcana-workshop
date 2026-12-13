@@ -27,7 +27,7 @@ This is Bolivia as a game we're building believes it will be on 1 January 2027, 
 12. 12.9 million people live there, 72% of them in cities. A woman has 2.4 children on average.
 13. People live to 70 on average. Out of 1,000 babies, 13 die before their first birthday. There is one doctor for every 780 people, and 39% have safe water at home.
 14. Somebody with a job in a company earns about 71,000 BOB a year ($5,939) on average. 3% of the people who want a job don't have one. About 2.1% of the people live on less than $3 a day.
-15. Prices rise 19.7% a year. The money is the Bolivian boliviano, 12 for one US dollar. Its central bank keeps the interest rate at 3.9%.
+15. Prices rise 19.7% a year. The money is the Bolivian boliviano, 12 for one US dollar. Its central bank keeps the interest rate at 3.7%.
 
 ### The state
 

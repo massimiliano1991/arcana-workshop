@@ -27,7 +27,7 @@ This is Romania as a game we're building believes it will be on 1 January 2027, 
 12. 18.7 million people live there, 52% of them in cities. A woman has 1.7 children on average.
 13. People live to 76 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 280 people, and 82% have safe water at home.
 14. Somebody with a job in a company earns about 136,000 RON a year ($29,310) on average. 5.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 7.3% a year. The money is the Romanian leu, 4.65 for one US dollar. Its central bank keeps the interest rate at 6.6%.
+15. Prices rise 7.3% a year. The money is the Romanian leu, 4.65 for one US dollar. Its central bank keeps the interest rate at 6.5%.
 
 ### The state
 

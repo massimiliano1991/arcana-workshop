@@ -27,7 +27,7 @@ This is Seychelles as a game we're building believes it will be on 1 January 202
 12. 137,000 people live there, 46% of them in cities. A woman has 2.0 children on average.
 13. People live to 74 on average. Out of 1,000 babies, 12 die before their first birthday. There is one doctor for every 150 people, and 65% have safe water at home.
 14. Somebody with a job in a company earns about 245,000 SCR a year ($17,794) on average. 6.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 0.7% a year. The money is the Seychellois rupee, 14 for one US dollar. Its central bank keeps the interest rate at 4.3%.
+15. Prices rise 0.7% a year. The money is the Seychellois rupee, 14 for one US dollar. Its central bank keeps the interest rate at 4.2%.
 
 ### The state
 

@@ -27,11 +27,11 @@ This is the Central African Republic as a game we're building believes it will b
 12. 5.84 million people live there, 45% of them in cities. A woman has 5.5 children on average.
 13. People live to 59 on average. Out of 1,000 babies, 56 die before their first birthday. There is one doctor for every 14,000 people, and 6.2% have safe water at home.
 14. Somebody with a job in a company earns about 841,000 XAF a year ($1,456) on average. 6.3% of the people who want a job don't have one. About 72% of the people live on less than $3 a day.
-15. Prices rise 1.2% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 3.7%, is set by the Bank of Central African States.
+15. Prices rise 1.2% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 4.5%, is set by the Bank of Central African States.
 
 ### The state
 
-16. The country makes $3.10 billion a year, $529 for each person. The state takes in 15% of that and spends 18%. Its debt is 43% of it.
+16. The country makes $3.10 billion a year, $530 for each person. The state takes in 15% of that and spends 18%. Its debt is 43% of it.
 
 ### The world around it
 

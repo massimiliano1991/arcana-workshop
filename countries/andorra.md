@@ -31,7 +31,7 @@ This is Andorra as a game we're building believes it will be on 1 January 2027, 
 
 ### The state
 
-16. The country makes $4.54 billion a year, $53,651 for each person. The state takes in 40% of that and spends 36%. Its debt is 29% of it.
+16. The country makes $4.54 billion a year, $53,652 for each person. The state takes in 40% of that and spends 36%. Its debt is 29% of it.
 
 ### The world around it
 

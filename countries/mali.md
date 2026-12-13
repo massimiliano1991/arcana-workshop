@@ -8,7 +8,7 @@ This is Mali as a game we're building believes it will be on 1 January 2027, the
 2. The leader makes the laws. The government answers to the leader, not to parliament.
 3. The judges depend on whoever governs. Nobody outside the army gives it orders.
 4. Opposition parties are banned, or can't really run. The government controls much of the press. About 64 people in 100 are afraid to say what they think of the government.
-5. No vote that could change who leads is due.
+5. No date has been set for the next vote that decides who leads.
 
 ### Who has power
 
@@ -27,11 +27,11 @@ This is Mali as a game we're building believes it will be on 1 January 2027, the
 12. 26.5 million people live there, 32% of them in cities. A woman has 5.2 children on average.
 13. People live to 62 on average. Out of 1,000 babies, 45 die before their first birthday. There is one doctor for every 5,400 people, and 12% have safe water at home.
 14. Somebody with a job in a company earns about 1.44 million XOF a year ($2,511) on average. 2.8% of the people who want a job don't have one. About 36% of the people live on less than $3 a day.
-15. Prices rise 3.4% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 2.6%, is set by the Central Bank of West African States.
+15. Prices rise 3.4% a year. The money is the West African CFA franc, 574 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 
-16. The country makes $30.6 billion a year, $1,146 for each person. The state takes in 24% of that and spends 25%. Its debt is 41% of it.
+16. The country makes $30.6 billion a year, $1,147 for each person. The state takes in 24% of that and spends 25%. Its debt is 41% of it.
 
 ### The world around it
 
