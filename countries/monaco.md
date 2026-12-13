@@ -48,6 +48,7 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 - Write to **respvblicagame@gmail.com** with *Monaco* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Monaco), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.
+- Nothing looks wrong? Then tell us what **changed last**: the company nobody uses any more, the party that is gone, the road that finally opened. People remember the day a thing stopped being true, and it tells us what to read again.
 - I answer within three days, also when the answer is no, and then I tell you why.
 - We never ask who you are or where you live. Any name you like is fine.
 - Where people see a thing in two ways, tell us what is in force today, not who is right.
