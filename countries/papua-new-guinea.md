@@ -12,7 +12,7 @@ This is Papua New Guinea as a game we're building believes it will be on 1 Janua
 
 ### Who has power
 
-6. Seats in parliament. Leading the government: Pangu Pati 36%; in government with it: United Resources Party (URP) 10%, National Alliance Party (NA) 3.4%, People's Party (PP) 3.4%, Social Democratic Party (SDP) 3.4%, People's First Party (PFP) 3.4%, National Party (NP) 2.6%, Papua New Guinea Party (PNGP) 2.6% and smaller ones; backing it from outside: Liberal Party 1.7%; in opposition: People's National Congress (PNC) 11%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: business owners, country people, the middle class, the military and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
@@ -44,7 +44,7 @@ This is Papua New Guinea as a game we're building believes it will be on 1 Janua
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Papua New Guinea* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Papua%20New%20Guinea), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

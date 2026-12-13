@@ -18,7 +18,7 @@ This is Bolivia as a game we're building believes it will be on 1 January 2027, 
 ### What it lives on
 
 8. It sells abroad about $12.0 billion a year. Goods: silver and platinum; natural gas; processed food; zinc and lead ore; gold. Services: tourism; transport.
-9. It buys abroad about $12.0 billion a year. Goods: fuels; chemicals and plastics; machinery; cars and trucks; processed food. Services: transport; business services.
+9. It buys abroad about $11.8 billion a year. Goods: fuels; chemicals and plastics; machinery; cars and trucks; processed food. Services: transport; business services.
 10. It trades most with China, Brazil, Argentina, the United States and Peru.
 11. The companies everybody there would name: YPFB (gas, owned by the state); Entel Bolivia (phones and internet, owned by the state); Banco Unión (banking, owned by the state); Cervecería Boliviana Nacional (beer, owned from Belgium); Tigo Bolivia (phones and internet, owned from Luxembourg); Banco Mercantil Santa Cruz (banking); Boliviana de Aviación (airline, owned by the state); Soboce (cement). **Which one is missing, and which one shouldn't be here?**
 
@@ -44,7 +44,7 @@ This is Bolivia as a game we're building believes it will be on 1 January 2027, 
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Bolivia* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Bolivia), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

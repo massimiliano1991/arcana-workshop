@@ -24,7 +24,7 @@ This is Finland as a game we're building believes it will be on 1 January 2027, 
 
 ### Life there
 
-12. 5.62 million people live there, 75% of them in cities. A woman has 1.3 children on average.
+12. 5.62 million people live there, 75% of them in cities. A woman has 1.3 children on average. We know the share in cities is off. We're fixing it.
 13. People live to 83 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 280 people.
 14. Somebody with a job in a company earns about 61,300 EUR a year ($69,564) on average. 9.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 2.2% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
@@ -44,7 +44,7 @@ This is Finland as a game we're building believes it will be on 1 January 2027, 
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Finland* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Finland), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

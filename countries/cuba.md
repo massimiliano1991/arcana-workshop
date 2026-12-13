@@ -24,7 +24,7 @@ This is Cuba as a game we're building believes it will be on 1 January 2027, the
 
 ### Life there
 
-12. 10.9 million people live there, 77% of them in cities. A woman has 1.5 children on average.
+12. 10.9 million people live there, 77% of them in cities. A woman has 1.5 children on average. We know the number of people is off. We're fixing it.
 13. People live to 79 on average. Out of 1,000 babies, 6 die before their first birthday. There is one doctor for every 100 people, and 92% have safe water at home.
 14. Somebody with a job in a company earns about 74,600 CUP a year ($3,108 at the official rate, a small part of that in the street) on average. 1.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 13.5% a year. The money is the Cuban peso, 24 for one US dollar at the official rate and more than 400 in the street. Its central bank keeps the interest rate at 10.1%.
@@ -44,7 +44,7 @@ This is Cuba as a game we're building believes it will be on 1 January 2027, the
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Cuba* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Cuba), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

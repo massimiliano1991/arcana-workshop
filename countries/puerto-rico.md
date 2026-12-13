@@ -31,7 +31,7 @@ This is Puerto Rico as a game we're building believes it will be on 1 January 20
 
 ### The state
 
-16. The country makes $138 billion a year, $42,840 for each person. The state takes in 23% of that and spends 24%. Its debt is 17% of it, not counting what the public companies owe.
+16. The country makes $138 billion a year, $42,840 for each person. The state takes in 23% of that and spends 24%. Its debt is 17% of it.
 
 ### The world around it
 
@@ -44,7 +44,7 @@ This is Puerto Rico as a game we're building believes it will be on 1 January 20
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Puerto Rico* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Puerto%20Rico), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

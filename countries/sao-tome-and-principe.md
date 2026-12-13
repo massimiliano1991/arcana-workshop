@@ -17,7 +17,7 @@ This is Sao Tome and Principe as a game we're building believes it will be on 1 
 
 ### What it lives on
 
-8. It sells abroad about $142 million a year. Services: tourism; banks and insurance. Goods: coffee, tea and cocoa; crude oil; processed food.
+8. It sells abroad about $142 million a year. Services: tourism; banks and insurance. Goods: coffee, tea and cocoa; crude oil; processed food. We know the list of goods is off: crude oil should not be on it. We're fixing it.
 9. It buys abroad about $427 million a year. Services: business services; IT and software. Goods: processed food; fuels; chemicals and plastics; drinks and tobacco; machinery.
 10. It trades most with Portugal, the Netherlands, Spain, China and Gabon.
 11. The companies everybody there would name: EMAE (electricity, owned by the state); CST São Tomé (phones and internet); ENCO (fuel); ENAPORT (port); STP Airways (airline); BISTP (banking); CECAB (cocoa); Ecobank São Tomé (banking). **Which one is missing, and which one shouldn't be here?**
@@ -44,7 +44,7 @@ This is Sao Tome and Principe as a game we're building believes it will be on 1 
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Sao Tome and Principe* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Sao%20Tome%20and%20Principe), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

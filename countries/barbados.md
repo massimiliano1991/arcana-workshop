@@ -24,7 +24,7 @@ This is Barbados as a game we're building believes it will be on 1 January 2027,
 
 ### Life there
 
-12. 283,000 people live there, 60% of them in cities. A woman has 1.7 children on average.
+12. 283,000 people live there, 60% of them in cities. A woman has 1.7 children on average. We know the share in cities is off. We're fixing it.
 13. People live to 77 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 340 people, and 78% have safe water at home.
 14. Somebody with a job in a company earns about 46,700 BBD a year ($23,357) on average. 6.4% of the people who want a job don't have one. About 1.7% of the people live on less than $3 a day.
 15. Prices rise 0.8% a year. The money is the Barbados dollar, 2.00 for one US dollar. Its central bank keeps the interest rate at 4.1%.
@@ -44,7 +44,7 @@ This is Barbados as a game we're building believes it will be on 1 January 2027,
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Barbados* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Barbados), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

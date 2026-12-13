@@ -36,7 +36,7 @@ This is Palestine as a game we're building believes it will be on 1 January 2027
 ### The world around it
 
 17. It has no soldiers.
-18. It isn't at war with any country. Armed groups: Hamas (about 20,000 fighters). About 17,000 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: Hamas (about 20,000 fighters). About 17,000 people die in the fighting each year. We know the number of deaths is off: it is far lower since the ceasefire of October 2025. We're fixing it.
 19. The pacts it is in. Trade: Arab free trade area, Israel-Palestine; other clubs: OIC, Arab League.
 20. Sanctions on it: the United States and Israel.
 
@@ -44,7 +44,7 @@ This is Palestine as a game we're building believes it will be on 1 January 2027
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Palestine* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Palestine), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

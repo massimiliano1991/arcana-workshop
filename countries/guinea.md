@@ -18,7 +18,7 @@ This is Guinea as a game we're building believes it will be on 1 January 2027, t
 ### What it lives on
 
 8. It sells abroad about $12.0 billion a year. Goods: bauxite and alumina; gold; coffee, tea and cocoa.
-9. It buys abroad about $18.2 billion a year. Goods: machinery; cars and trucks; chemicals and plastics; processed food; metal products. Services: business services; transport.
+9. It buys abroad about $18.0 billion a year. Goods: machinery; cars and trucks; chemicals and plastics; processed food; metal products. Services: business services; transport.
 10. It trades most with China, India, France, Turkey and Germany.
 11. The companies everybody there would name: Compagnie des Bauxites de Guinée (bauxite); Société Minière de Boké (bauxite); Compagnie des Bauxites de Kindia (bauxite); Orange Guinée (phones and internet, owned from France); Électricité de Guinée (electricity, owned by the state); Simandou (iron ore). **Which one is missing, and which one shouldn't be here?**
 
@@ -44,7 +44,7 @@ This is Guinea as a game we're building believes it will be on 1 January 2027, t
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Guinea* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Guinea), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

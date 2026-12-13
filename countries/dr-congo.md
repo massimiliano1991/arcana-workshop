@@ -12,7 +12,7 @@ This is DR Congo as a game we're building believes it will be on 1 January 2027,
 
 ### Who has power
 
-6. Seats in parliament. Leading the government: Union for Democracy and Social Progress/TSHISEKEDI (UDPS) 14%; in government with it: Alliance of Democratic Forces of Congo-Alliance (AFDC-A) 7%, Allied Actions–Union for the Congolese Nation (A/A-UCN) 6.8%, Act and Build 5.2%, Alliance of actors attached to the people (AAAP) 4.4%, Allied Actions–All for the Development of Congo (2A/TDC) 4.2%, Alliance Bloc 50 4%, Movement for the Liberation of the Congo (MLC) 3.8% and smaller ones; backing it from outside: Alliance 2024 3%, It's up to us to build the Congo (ANB) 2.6%, Congo Allied Action for the Convention (AA/C) 2%, Coalition of Democrats 2%, Actions of the Allies of the Convention for the Republic... (Actions of the Allies of the Convention for the Republic and Democracy) 1.8%, Alliance of Progressive Congolese and Allies 1.8%, Actions of Convention Allies–Unified Lumumbist Party 1.8% and smaller ones; in opposition: Together for the Republic (ENSEMBLE) 3.6%.
+6. We have no list of parties for its parliament: as far as we know, its members sit as independents or were appointed. How many of them back the government, we don't know.
 7. The groups a leader can't ignore, the strongest first: the military, business owners, city workers, other states and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
@@ -36,7 +36,7 @@ This is DR Congo as a game we're building believes it will be on 1 January 2027,
 ### The world around it
 
 17. It has 125,000 soldiers.
-18. It isn't at war with any country. Armed groups: M23 and others (about 12,000 fighters). About 6,700 people die in the fighting each year.
+18. It isn't at war with any country. Armed groups: M23 and others (about 12,000 fighters). About 6,700 people die in the fighting each year. We know the number of M23 fighters is off. We're fixing it.
 19. The pacts it is in. Defence: SADC defence; trade: AfCFTA, East African Community, COMESA, SADC; other clubs: US-DR Congo, ECCAS, Francophonie, African Union.
 20. Sanctions on it: the UN. Its own sanctions are on Rwanda.
 
@@ -44,7 +44,7 @@ This is DR Congo as a game we're building believes it will be on 1 January 2027,
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *DR Congo* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=DR%20Congo), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.

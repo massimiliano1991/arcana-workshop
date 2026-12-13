@@ -18,7 +18,7 @@ This is Venezuela as a game we're building believes it will be on 1 January 2027
 ### What it lives on
 
 8. It sells abroad about $37.3 billion a year. Goods: crude oil; fuels; chemicals and plastics; refined metals; fish. Services: transport.
-9. It buys abroad about $37.6 billion a year. Goods: fuels; processed food; chemicals and plastics; cars and trucks; machinery. Services: transport; business services.
+9. It buys abroad about $36.8 billion a year. Goods: fuels; processed food; chemicals and plastics; cars and trucks; machinery. Services: transport; business services.
 10. It trades most with the United States, China, India, Spain and Brazil.
 11. The companies everybody there would name: PDVSA (oil, owned by the state); Empresas Polar (food and beer); Corpoelec (electricity, owned by the state); CANTV (phones and internet, owned by the state); Banco de Venezuela (banking, owned by the state); Banesco Venezuela (banking); Digitel (phones and internet); CVG Ferrominera Orinoco (iron ore). **Which one is missing, and which one shouldn't be here?**
 
@@ -31,7 +31,7 @@ This is Venezuela as a game we're building believes it will be on 1 January 2027
 
 ### The state
 
-16. The country makes $133 billion a year, $3,495 for each person. The state takes in 38% of that and spends 38%. Its debt is 217% of it.
+16. The country makes $133 billion a year, $3,494 for each person. The state takes in 38% of that and spends 38%. Its debt is 217% of it.
 
 ### The world around it
 
@@ -44,7 +44,7 @@ This is Venezuela as a game we're building believes it will be on 1 January 2027
 
 ## Which line is wrong?
 
-One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. Where we already know a number is off, the line says so. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
 
 - Write to **respvblicagame@gmail.com** with *Venezuela* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Venezuela), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
 - Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.
