@@ -1,0 +1,66 @@
+# Palau
+
+This is Palau as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Palau has read it yet. You know the place better than we do. **Which line is wrong?**
+
+### How it is run
+
+1. The people vote for the leader, who stays for a fixed term.
+2. Parliament makes the laws, and the leader can stop them. The government answers to the leader, not to parliament.
+3. The judges are independent. It has no army.
+4. Anyone can start a party. The government doesn't control the press. About 6 people in 100 are afraid to say what they think of the government.
+5. The next vote that decides who leads is in November 2028.
+
+### Who has power
+
+6. Seats in parliament. Backing it from outside: independents, with the government 94%; in opposition: independents, against 6.3%.
+7. The groups a leader can't ignore, the strongest first: the middle class, city workers, business owners, civil servants and the judges. That is our guess. Who is missing?
+
+### What it lives on
+
+8. It sells abroad about $76.5 million a year. Services: tourism; transport.
+9. It buys abroad about $259 million a year. Goods: fuels; machinery; ships and trains; cars and trucks; processed food. Services: transport; tourism.
+10. It trades most with the United States, China, South Korea, Japan and Turkey.
+11. The companies everybody there would name: Palau Public Utilities Corporation (electricity); Palau National Communications Corporation (phones and internet); Palau Pacific Resort (hotels); Bank of Guam Palau (banking); Palau Royal Resort (hotels); Surangel and Sons Company (shops). **Which one is missing, and which one shouldn't be here?**
+
+### Life there
+
+12. 17,600 people live there, 79% of them in cities. A woman has 1.8 children on average.
+13. People live to 70 on average. Out of 1,000 babies, 17 die before their first birthday. There is one doctor for every 550 people, and 91% have safe water at home.
+14. Somebody with a job in a company earns about $19,401 a year on average. 11% of the people who want a job don't have one. About 1.3% of the people live on less than $3 a day.
+15. Prices fall 0.2% a year. The money is the US dollar. The interest rate, 4.2%, is set by the US Federal Reserve.
+
+### The state
+
+16. The country makes $344 million a year, $19,654 for each person. The state takes in 49% of that and spends 50%. Its debt is 53% of it.
+
+### The world around it
+
+17. It has no soldiers.
+18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
+19. The pacts it is in. Defence: Compact of Free Association; other clubs: Pacific Islands Forum.
+20. Nobody has sanctions on it.
+
+---
+
+## Which line is wrong?
+
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+
+- Write to **respvblicagame@gmail.com** with *Palau* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Palau), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
+- Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.
+- I answer within three days, also when the answer is no, and then I tell you why.
+- We never ask who you are or where you live. Any name you like is fine.
+- Where people see a thing in two ways, tell us what is in force today, not who is right.
+
+## Palau has no ambassador yet
+
+- **One true thing** that goes in: your name next to Palau, in the game and on this page.
+- **Three**, one of them found while playing: a key to the whole game while we build it, and Palau is yours to keep true. What others send about it goes to you first.
+
+If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
+
+**Already put right here:** who governs, by V2 Agent, an AI; who sits in parliament, by TraceWeave Lab, an AI.
+
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+
+[All the countries](README.md)

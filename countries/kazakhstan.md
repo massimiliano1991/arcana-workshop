@@ -1,0 +1,64 @@
+# Kazakhstan
+
+This is Kazakhstan as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Kazakhstan has read it yet. You know the place better than we do. **Which line is wrong?**
+
+### How it is run
+
+1. The people vote for the leader, who stays for a fixed term.
+2. Parliament makes the laws, and the leader can stop them. The government answers to the leader, not to parliament.
+3. The judges depend on whoever governs. The army takes its orders from the leader.
+4. More than one party is allowed. The government controls much of the press. About 53 people in 100 are afraid to say what they think of the government.
+5. The next vote that decides who leads is in November 2029.
+
+### Who has power
+
+6. Seats in parliament. In the government: Ädilet 76%; in opposition: Auyl 6.9%, Respublica 6.2%, Aq Jol 5.5%, Nationwide Social Democratic Party (JSDP) 5.5%.
+7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
+
+### What it lives on
+
+8. It sells abroad about $92.1 billion a year. Goods: crude oil; gold; refined metals; steel; uranium. Services: transport; tourism.
+9. It buys abroad about $81.4 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; clothes and shoes; electronics. Services: tourism; business services.
+10. It trades most with China, Russia, Turkey, the United Kingdom and Italy.
+11. The companies everybody there would name: KazMunayGas (oil, owned by the state); Tengizchevroil (oil, owned from the United States); Kazatomprom (uranium, owned by the state); Kazakhstan Temir Zholy (railways, owned by the state); Halyk Bank (banking); Kazakhtelecom (phones and internet, owned by the state); ERG (metals); Kaspi.kz (banking). **Which one is missing, and which one shouldn't be here?**
+
+### Life there
+
+12. 21.3 million people live there, 63% of them in cities. A woman has 2.9 children on average.
+13. People live to 75 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 270 people, and 92% have safe water at home.
+14. Somebody with a job in a company earns about 6.20 million KZT a year ($14,091) on average. 4.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 11.6% a year. The money is the Kazakh tenge, 440 for one US dollar. Its central bank keeps the interest rate at 15.8%.
+
+### The state
+
+16. The country makes $316 billion a year, $14,529 for each person. The state takes in 21% of that and spends 23%. Its debt is 24% of it.
+
+### The world around it
+
+17. It has 50,000 soldiers.
+18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
+19. The pacts it is in. Defence: CSTO; trade: Pax Silica, Eurasian trade deals, Eurasian Economic Union, CIS free trade area; other clubs: Board of Peace, Abraham Accords, OPEC+, Organization of Turkic States, SCO and 2 more.
+20. Nobody has sanctions on it.
+
+---
+
+## Which line is wrong?
+
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+
+- Write to **respvblicagame@gmail.com** with *Kazakhstan* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Kazakhstan), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
+- Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.
+- I answer within three days, also when the answer is no, and then I tell you why.
+- We never ask who you are or where you live. **If talking about Kazakhstan could cost you something, write by email and not in public, from an address that doesn't carry your name.**
+- Where people see a thing in two ways, tell us what is in force today, not who is right.
+
+## Kazakhstan has no ambassador yet
+
+- **One true thing** that goes in: your name next to Kazakhstan, in the game and on this page.
+- **Three**, one of them found while playing: a key to the whole game while we build it, and Kazakhstan is yours to keep true. What others send about it goes to you first.
+
+If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
+
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+
+[All the countries](README.md)

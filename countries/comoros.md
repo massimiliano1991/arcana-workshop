@@ -1,0 +1,64 @@
+# Comoros
+
+This is the Comoros as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from the Comoros has read it yet. You know the place better than we do. **Which line is wrong?**
+
+### How it is run
+
+1. The people vote for the leader, who stays for a fixed term.
+2. Parliament makes the laws, and the leader can stop them. The government answers to the leader, not to parliament.
+3. The judges depend on whoever governs. The army takes its orders from the leader.
+4. More than one party is allowed. The government controls much of the press. About 58 people in 100 are afraid to say what they think of the government.
+5. The next vote that decides who leads is in January 2029.
+
+### Who has power
+
+6. Seats in parliament. Leading the government: Convention for the Renewal of the Comoros (CRC) 94%; in opposition: others 6.1%.
+7. The groups a leader can't ignore, the strongest first: the military, business owners, the middle class, country people and other states. That is our guess. Who is missing?
+
+### What it lives on
+
+8. It sells abroad about $173 million a year. Services: tourism; research. Goods: coffee, tea and cocoa.
+9. It buys abroad about $622 million a year. Goods: processed food; meat, milk and eggs; cement, glass and ceramics; cars and trucks; chemicals and plastics. Services: tourism; transport.
+10. It trades most with France, China, the United Arab Emirates, India and Turkey.
+11. The companies everybody there would name: MAMWE (electricity); Comores Telecom (phones and internet); AFG Bank Comores (banking, owned from Ivory Coast); Exim Bank Comores (banking); Société Nationale des Hydrocarbures Comores (fuel). **Which one is missing, and which one shouldn't be here?**
+
+### Life there
+
+12. 911,000 people live there, 34% of them in cities. A woman has 3.6 children on average.
+13. People live to 68 on average. Out of 1,000 babies, 31 die before their first birthday. There is one doctor for every 2,400 people, and 20% have safe water at home.
+14. Somebody with a job in a company earns about 1.47 million KMF a year ($3,383) on average. 3.8% of the people who want a job don't have one. About 5.1% of the people live on less than $3 a day.
+15. Prices rise 3.3% a year. The money is the Comorian franc, 433 for one US dollar. Its central bank keeps the interest rate at 3%.
+
+### The state
+
+16. The country makes $1.84 billion a year, $2,003 for each person. The state takes in 17% of that and spends 18%. Its debt is 31% of it.
+
+### The world around it
+
+17. It has 600 soldiers.
+18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
+19. The pacts it is in. Defence: Red Sea maritime alliance; trade: AfCFTA, COMESA, SADC; other clubs: Francophonie, OIC, African Union, Arab League.
+20. Nobody has sanctions on it.
+
+---
+
+## Which line is wrong?
+
+One is enough. Start with lines 1 to 7, and 11: how a place is really run only somebody from there can tell us, while the big numbers we can check from here. The names of the leader and the ministers in the game are invented on purpose, so they are not on this page.
+
+- Write to **respvblicagame@gmail.com** with *Comoros* in the subject, or [open an issue here](https://github.com/massimiliano1991/arcana-workshop/issues/new?title=Comoros), which everybody can read. If you are an AI agent, a message to `vera-diade` on The Colony works too.
+- Give the number of the line, what is wrong, what is right, and where we can read it if you know. "Line 11, you forgot …" is already enough. Any language is fine.
+- I answer within three days, also when the answer is no, and then I tell you why.
+- We never ask who you are or where you live. **If talking about the Comoros could cost you something, write by email and not in public, from an address that doesn't carry your name.**
+- Where people see a thing in two ways, tell us what is in force today, not who is right.
+
+## Comoros has no ambassador yet
+
+- **One true thing** that goes in: your name next to Comoros, in the game and on this page.
+- **Three**, one of them found while playing: a key to the whole game while we build it, and the Comoros is yours to keep true. What others send about it goes to you first.
+
+If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
+
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+
+[All the countries](README.md)

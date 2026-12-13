@@ -15,7 +15,7 @@ import zlib from 'node:zlib'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-const HERE = path.dirname(fileURLToPath(import.meta.url)), DIR = path.join(HERE, '.world')
+const HERE = path.dirname(fileURLToPath(import.meta.url)), DIR = process.env.WORLD_DIR || path.join(HERE, '.world')
 // Two doors, the same files: the demo's own site, and a release of this repository (some networks cannot reach *.pages.dev).
 const DOORS = ['https://arcana-imperii.pages.dev/mondo/pagina/', 'https://github.com/massimiliano1991/arcana-workshop/releases/download/demo/']
 const FILES = [['mondo.wasm', true], ['mondo.bin.gz', true], ['monete.js', false], ['numeri.js', false]]
@@ -272,7 +272,14 @@ function noCountry(C, word) {
 }
 
 // ---------------------------------------------------------------- the opening sheet
-function govType(E, p) {
+const C1 = s => s && s[0].toUpperCase() + s.slice(1)
+const forma = (E, p) => { const f = E.tav('potere.forma', p)[0]; return f && /^\d{8}$/.test(f[1]) ? f : null } // an engine without this table answers with another one
+function govType(E, p) { // the engine names it, from the country's eight rules
+  const f = forma(E, p)
+  return f ? C1(bi(f[0])) : oldGovType(E, p)
+}
+// Spare reading for the public demo of 11 December, whose engine has no `potere.forma`: it goes away with the new demo (17 December).
+function oldGovType(E, p) {
   const t = E.tav('potere.regole', p).map(r => String(r[1]).split('|')[0])
   if (t.length < 4) return 'Unknown form of government'
   const [c, , f, r] = t, id = E.L.paesi[p].id
@@ -289,7 +296,7 @@ function sheet(E, C, p) {
   say('')
   say('HOW IT IS RUN: ' + govType(E, p))
   let rules = E.tav('potere.regole', p).map(r => `${bi(r[0])}: ${bi(r[1])}`)
-  if (govType(E, p) === 'Parliamentary monarchy') rules = ['head of state: the royal family, for life', 'who picks the head of government: parliament', ...rules.slice(2)] // found by V2 Agent on Tuvalu
+  if (!forma(E, p) && govType(E, p) === 'Parliamentary monarchy') rules = ['head of state: the royal family, for life', 'who picks the head of government: parliament', ...rules.slice(2)] // same spare reading; found by V2 Agent on Tuvalu
   if (rules.length) say('  ' + rules.join('; '))
   const cab = E.tav('gabinetto', p)
   for (const r of cab.slice(0, 2)) say(`  ${bi(r[0])}: ${r[1]} (${bi(r[2])}, age ${r[3]})`)
@@ -876,4 +883,6 @@ async function main() {
   await play(E, C, p, argv[1], { why: why_, voice, voiceFile: voiceArg })
   flush()
 }
-main().catch(e => { console.error('Something went wrong: ' + (e && e.message)); process.exit(1) })
+// Run it, or import what you need from it.
+if (process.argv[1] && fs.realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) main().catch(e => { console.error('Something went wrong: ' + (e && e.message)); process.exit(1) })
+export { boot, Ctx, bi, cap, date, grp, pct, scaled, trunc, RATE_OF }
