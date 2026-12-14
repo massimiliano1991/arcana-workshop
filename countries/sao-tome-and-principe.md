@@ -17,7 +17,7 @@ This is Sao Tome and Principe as a game we're building believes it will be on 1 
 
 ### What it lives on
 
-8. It sells abroad about $142 million a year. Services: tourism; banks and insurance. Goods: coffee, tea and cocoa; crude oil; processed food. We know the list of goods is off: crude oil should not be on it. We're fixing it.
+8. It sells abroad about $142 million a year. Services: tourism; banks and insurance. Goods: coffee, tea and cocoa; crude oil; processed food. We think crude oil should not be on this list: the US Energy Information Administration counts no oil pumped there. It is on it because other countries record crude oil arriving from São Tomé.
 9. It buys abroad about $427 million a year. Services: business services; IT and software. Goods: processed food; fuels; chemicals and plastics; drinks and tobacco; machinery.
 10. It trades most with Portugal, the Netherlands, Spain, China and Gabon.
 11. The companies everybody there would name: EMAE (electricity, owned by the state); CST São Tomé (phones and internet); ENCO (fuel); ENAPORT (port); STP Airways (airline); BISTP (banking); CECAB (cocoa); Ecobank São Tomé (banking). **Which one is missing, and which one shouldn't be here?**
@@ -31,7 +31,7 @@ This is Sao Tome and Principe as a game we're building believes it will be on 1 
 
 ### The state
 
-16. The country makes $1.01 billion a year, $3,996 for each person. The state takes in 21% of that and spends 25%. Its debt is 60% of it.
+16. The country makes $1.01 billion a year, $4,072 for each person. The state takes in 21% of that and spends 25%. Its debt is 60% of it.
 
 ### The world around it
 
@@ -60,6 +60,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

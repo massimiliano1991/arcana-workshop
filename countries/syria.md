@@ -31,7 +31,7 @@ This is Syria as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $18.2 billion a year, $663 for each person. The state takes in 20% of that and spends 21%. Its debt is 88% of it.
+16. The country makes $18.2 billion a year, $673 for each person. The state takes in 20% of that and spends 21%. Its debt is 88% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

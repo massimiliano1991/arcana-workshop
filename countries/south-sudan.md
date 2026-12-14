@@ -31,7 +31,7 @@ This is South Sudan as a game we're building believes it will be on 1 January 20
 
 ### The state
 
-16. The country makes $3.78 billion a year, $283 for each person. The state takes in 28% of that and spends 24%. Its debt is 64% of it.
+16. The country makes $3.78 billion a year, $300 for each person. The state takes in 28% of that and spends 24%. Its debt is 64% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

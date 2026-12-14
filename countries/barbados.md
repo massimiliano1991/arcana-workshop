@@ -24,14 +24,14 @@ This is Barbados as a game we're building believes it will be on 1 January 2027,
 
 ### Life there
 
-12. 283,000 people live there, 60% of them in cities. A woman has 1.7 children on average. We know the share in cities is off. We're fixing it.
+12. 283,000 people live there, 60% of them in cities. A woman has 1.7 children on average.
 13. People live to 77 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 340 people, and 78% have safe water at home.
 14. Somebody with a job in a company earns about 46,700 BBD a year ($23,357) on average. 6.4% of the people who want a job don't have one. About 1.7% of the people live on less than $3 a day.
 15. Prices rise 0.8% a year. The money is the Barbados dollar, 2.00 for one US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state
 
-16. The country makes $8.07 billion a year, $28,506 for each person. The state takes in 33% of that and spends 32%. Its debt is 96% of it.
+16. The country makes $8.07 billion a year, $28,549 for each person. The state takes in 33% of that and spends 32%. Its debt is 96% of it.
 
 ### The world around it
 
@@ -60,6 +60,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

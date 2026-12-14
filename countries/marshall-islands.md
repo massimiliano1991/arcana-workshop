@@ -24,14 +24,14 @@ This is the Marshall Islands as a game we're building believes it will be on 1 J
 
 ### Life there
 
-12. 34,600 people live there, 79% of them in cities. A woman has 2.7 children on average. We know the number of people is off. We're fixing it.
+12. 34,600 people live there, 79% of them in cities. A woman has 2.7 children on average. This is the UN's projection (World Population Prospects 2024). The 2021 census counted 42,418.
 13. People live to 67 on average. Out of 1,000 babies, 22 die before their first birthday. There is one doctor for every 2,200 people, and 35% have safe water at home.
 14. Somebody with a job in a company earns about $14,758 a year on average. 10% of the people who want a job don't have one. About 2.1% of the people live on less than $3 a day.
 15. Prices rise 5.6% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 
-16. The country makes $315 million a year, $9,034 for each person. The state takes in 70% of that and spends 66%. Its debt is 8.4% of it.
+16. The country makes $315 million a year, $9,120 for each person. The state takes in 70% of that and spends 66%. Its debt is 8.4% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

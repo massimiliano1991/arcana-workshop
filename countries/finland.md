@@ -24,14 +24,14 @@ This is Finland as a game we're building believes it will be on 1 January 2027, 
 
 ### Life there
 
-12. 5.62 million people live there, 75% of them in cities. A woman has 1.3 children on average. We know the share in cities is off. We're fixing it.
+12. 5.62 million people live there, 75% of them in cities. A woman has 1.3 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 280 people.
 14. Somebody with a job in a company earns about 61,300 EUR a year ($69,564) on average. 9.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 2.2% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
 
-16. The country makes $319 billion a year, $56,643 for each person. The state takes in 54% of that and spends 58%. Its debt is 89% of it.
+16. The country makes $319 billion a year, $56,804 for each person. The state takes in 54% of that and spends 58%. Its debt is 89% of it.
 
 ### The world around it
 
@@ -60,6 +60,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

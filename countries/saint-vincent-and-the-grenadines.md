@@ -31,7 +31,7 @@ This is Saint Vincent and the Grenadines as a game we're building believes it wi
 
 ### The state
 
-16. The country makes $1.31 billion a year, $13,208 for each person. The state takes in 27% of that and spends 38%. Its debt is 107% of it.
+16. The country makes $1.31 billion a year, $13,225 for each person. The state takes in 27% of that and spends 38%. Its debt is 107% of it.
 
 ### The world around it
 
@@ -60,6 +60,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

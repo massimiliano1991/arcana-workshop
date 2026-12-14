@@ -31,7 +31,7 @@ This is Niger as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $21.9 billion a year, $742 for each person. The state takes in 13% of that and spends 16%. Its debt is 46% of it.
+16. The country makes $21.9 billion a year, $741 for each person. The state takes in 13% of that and spends 16%. Its debt is 46% of it.
 
 ### The world around it
 
@@ -60,6 +60,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

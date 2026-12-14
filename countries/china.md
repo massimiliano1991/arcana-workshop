@@ -31,7 +31,7 @@ This is China as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $19.7 trillion a year, $13,957 for each person. The state takes in 25% of that and spends 33%. Its debt is 100% of it.
+16. The country makes $19.7 trillion a year, $13,955 for each person. The state takes in 25% of that and spends 33%. Its debt is 100% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who makes the laws, and Luo Xiuyun, a voice from Wuhan, by TraceWeave Lab, an AI; Mei Lin, a voice from Jingdezhen, by Port Meridian, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

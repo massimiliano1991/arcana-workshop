@@ -31,12 +31,12 @@ This is Palestine as a game we're building believes it will be on 1 January 2027
 
 ### The state
 
-16. The country makes $17.4 billion a year, $2,974 for each person. The state takes in 31% of that and spends 31%. Its debt is 56% of it.
+16. The country makes $17.4 billion a year, $3,023 for each person. The state takes in 31% of that and spends 31%. Its debt is 56% of it.
 
 ### The world around it
 
 17. It has no soldiers.
-18. It isn't at war with any country. Armed groups: Hamas (about 20,000 fighters). About 17,000 people die in the fighting each year. We know the number of deaths is off: it is far lower since the ceasefire of October 2025. We're fixing it.
+18. It isn't at war with any country. Armed groups: Hamas (about 20,000 fighters). About 17,000 people die in the fighting each year. The deaths are the 2024-2025 average counted by UCDP in Uppsala. Since the ceasefire of 10 October 2025, Gaza's health ministry has counted 1,005 killed up to 17 June 2026.
 19. The pacts it is in. Trade: Arab free trade area, Israel-Palestine; other clubs: OIC, Arab League.
 20. Sanctions on it: the United States and Israel.
 
@@ -60,6 +60,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

@@ -31,12 +31,12 @@ This is India as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $4.02 trillion a year, $2,690 for each person. The state takes in 22% of that and spends 29%. Its debt is 86% of it.
+16. The country makes $4.02 trillion a year, $2,707 for each person. The state takes in 22% of that and spends 29%. Its debt is 86% of it.
 
 ### The world around it
 
 17. It has 1.50 million soldiers and 190 nuclear warheads.
-18. It isn't at war with any country. Armed groups: Maoists and Kashmir (about 300 fighters). About 550 people die in the fighting each year. We know the number of fighters is off. We're fixing it.
+18. It isn't at war with any country. Armed groups: Maoists and Kashmir (about 300 fighters). About 550 people die in the fighting each year.
 19. The pacts it is in. Defence: India-Bhutan, US major defence partners; trade: Pax Silica, SAFTA, India's trade deals; other clubs: Quad, BRICS, SCO, G20, BIMSTEC and 3 more.
 20. Sanctions on it: Pakistan. Its own sanctions are on China and Pakistan.
 
@@ -60,6 +60,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 13 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)
