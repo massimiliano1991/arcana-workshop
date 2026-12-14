@@ -19,7 +19,7 @@ This is Turkmenistan as a game we're building believes it will be on 1 January 2
 
 8. It sells abroad about $14.6 billion a year. Goods: natural gas; fuels. Services: transport.
 9. It buys abroad about $8.78 billion a year. Goods: machinery; chemicals and plastics; electronics; metal products; steel. Services: tourism; transport.
-10. It trades most with China, Turkey, Uzbekistan, Kazakhstan and India.
+10. China is 58% of its trade; then Turkey, Uzbekistan and Kazakhstan.
 11. The companies everybody there would name: Turkmengaz (gas); Turkmennebit (oil); Turkmenbashi Refinery (fuel); Turkmenhimiya (fertiliser); Turkmenenergo (electricity); Turkmenistan Airlines (airline); Türkmentelekom (phones and internet); Turkmenbashi International Seaport (port). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

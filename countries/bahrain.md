@@ -17,7 +17,7 @@ This is Bahrain as a game we're building believes it will be on 1 January 2027, 
 
 ### What it lives on
 
-8. It sells abroad about $36.2 billion a year. Services: business services; tourism. Goods: refined metals; fuels; iron ore; metal products; steel.
+8. It sells abroad about $36.1 billion a year. Services: business services; tourism. Goods: refined metals; fuels; iron ore; metal products; steel.
 9. It buys abroad about $31.3 billion a year. Goods: chemicals and plastics; cars and trucks; bauxite and alumina; furniture and household goods; machinery. Services: transport; business services.
 10. It trades most with Saudi Arabia, China, the United Arab Emirates, the United States and India.
 11. The companies everybody there would name: Bapco Energies (fuel, owned by the state); Alba (aluminium, owned by the state); Beyon (phones and internet, owned by the state); Gulf Air (airline, owned by the state); Electricity and Water Authority (electricity and water, owned by the state); Bank of Bahrain and Kuwait (banking); National Bank of Bahrain (banking); Zain Bahrain (phones and internet, owned from Kuwait). **Which one is missing, and which one shouldn't be here?**
@@ -26,7 +26,7 @@ This is Bahrain as a game we're building believes it will be on 1 January 2027, 
 
 12. 1.70 million people live there, 100% of them in cities. A woman has 1.8 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 1,400 people.
-14. Somebody with a job in a company earns about 6,390 BHD a year ($16,943) on average. 1.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 6,390 BHD a year ($16,942) on average. 1.5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 3.8% a year. The money is the Bahraini dinar, 0.38 for one US dollar. Its central bank keeps the interest rate at 4.5%.
 
 ### The state

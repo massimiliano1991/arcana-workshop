@@ -19,7 +19,7 @@ This is Eswatini as a game we're building believes it will be on 1 January 2027,
 
 8. It sells abroad about $2.66 billion a year. Goods: chemicals and plastics; processed food; clothes and shoes; wood products, paper and print; coal. Services: transport; business services.
 9. It buys abroad about $2.85 billion a year. Goods: chemicals and plastics; fuels; processed food; cars and trucks; yarn and fabric. Services: business services; banks and insurance.
-10. It trades most with South Africa, the United States, China, Kenya and India.
+10. South Africa is 63% of its trade; then the United States, China, Kenya and India.
 11. The companies everybody there would name: Eswatini Electricity Company (electricity, owned by the state); MTN Eswatini (phones and internet, owned from South Africa); Royal Eswatini Sugar Corporation (sugar); Ubombo Sugar (sugar, owned from the United Kingdom); Standard Bank Eswatini (banking, owned from South Africa); Eswatini Mobile (phones and internet, owned by the state); Coca-Cola Eswatini (soft drinks). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

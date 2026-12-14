@@ -18,7 +18,7 @@ This is Papua New Guinea as a game we're building believes it will be on 1 Janua
 ### What it lives on
 
 8. It sells abroad about $14.7 billion a year. Goods: natural gas; gold; copper ore; processed food; crude oil.
-9. It buys abroad about $7.86 billion a year. Goods: fuels; machinery; chemicals and plastics; cars and trucks; processed food. Services: business services; transport.
+9. It buys abroad about $7.86 billion a year. Goods: fuels; machinery; chemicals and plastics; processed food; cars and trucks. Services: business services; transport.
 10. It trades most with China, Australia, Japan, Singapore and Taiwan.
 11. The companies everybody there would name: Santos (oil and gas, owned from Australia); ExxonMobil PNG (gas, owned from the United States); Ok Tedi Mining (copper, owned by the state); Bank South Pacific (banking); Digicel PNG (phones and internet, owned from Australia); PNG Power (electricity, owned by the state); Air Niugini (airline, owned by the state); New Britain Palm Oil (palm oil, owned from Malaysia). **Which one is missing, and which one shouldn't be here?**
 
@@ -26,7 +26,7 @@ This is Papua New Guinea as a game we're building believes it will be on 1 Janua
 
 12. 11.1 million people live there, 16% of them in cities. A woman has 2.9 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 30 die before their first birthday. There is one doctor for every 16,000 people, and 16% have safe water at home.
-14. Somebody with a job in a company earns about 25,700 PGK a year ($5,789) on average. 2.6% of the people who want a job don't have one. About 52% of the people live on less than $3 a day.
+14. Somebody with a job in a company earns about 25,700 PGK a year ($5,787) on average. 2.6% of the people who want a job don't have one. About 52% of the people live on less than $3 a day.
 15. Prices rise 4.5% a year. The money is the Papua New Guinea kina, 4.44 for one US dollar. Its central bank keeps the interest rate at 5%.
 
 ### The state

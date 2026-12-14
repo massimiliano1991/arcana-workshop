@@ -19,7 +19,7 @@ This is San Marino as a game we're building believes it will be on 1 January 202
 
 8. It sells abroad about $3.33 billion a year. Goods: machinery; chemicals and plastics; furniture and household goods; metal products; wood products, paper and print. Services: business services; tourism.
 9. It buys abroad about $2.77 billion a year. Goods: chemicals and plastics; steel; cars and trucks; machinery; refined metals. Services: transport; tourism.
-10. It trades most with Italy, Germany, France, Spain and Romania.
+10. Italy is 86% of its trade; then Germany.
 11. The companies everybody there would name: Banca di San Marino (banking); Cassa di Risparmio San Marino (banking); Banca Agricola Commerciale (banking); AASS San Marino (electricity, owned by the state); TIM San Marino (phones and internet); Poste San Marino (post). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

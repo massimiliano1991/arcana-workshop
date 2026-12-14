@@ -19,7 +19,7 @@ This is Eritrea as a game we're building believes it will be on 1 January 2027, 
 
 8. It sells abroad about $867 million a year. Goods: zinc and lead ore; copper ore; gold. Services: tourism; business services.
 9. It buys abroad about $756 million a year. Goods: processed food; machinery; chemicals and plastics; cars and trucks; cereals. Services: transport; business services.
-10. It trades most with China, India, the United Arab Emirates, Turkey and South Korea.
+10. China is 51% of its trade; then India, the United Arab Emirates, Turkey and South Korea.
 11. The companies everybody there would name: Eritrean Telecommunications (phones and internet); Bisha Mining (copper and zinc); Commercial Bank of Eritrea (banking); Asmara Brewery (beer); Eritrean Airlines (airline). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

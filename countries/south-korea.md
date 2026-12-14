@@ -36,7 +36,7 @@ This is South Korea as a game we're building believes it will be on 1 January 20
 ### The world around it
 
 17. It has 500,000 soldiers.
-18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
+18. It isn't at war with any country. No armed group is fighting for power or for land inside it. The Korean War stopped with the armistice of 1953, and there is still no peace treaty with North Korea.
 19. The pacts it is in. Defence: US-South Korea, US major non-NATO allies; trade: Pax Silica, RCEP, China's trade deals, India's trade deals, US trade deals; other clubs: G20, APEC, IEA, OECD.
 20. Sanctions on it: North Korea. Its own sanctions are on Iran, Russia, Myanmar and North Korea.
 

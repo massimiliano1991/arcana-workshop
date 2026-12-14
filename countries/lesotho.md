@@ -19,7 +19,7 @@ This is Lesotho as a game we're building believes it will be on 1 January 2027, 
 
 8. It sells abroad about $1.05 billion a year. Goods: clothes and shoes; diamonds; meat, milk and eggs; drinks and tobacco; furniture and household goods.
 9. It buys abroad about $2.47 billion a year. Goods: fuels; processed food; yarn and fabric; machinery; chemicals and plastics. Services: tourism; transport.
-10. It trades most with South Africa, the United States, India, China and Taiwan.
+10. South Africa is 57% of its trade; then the United States, India and China.
 11. The companies everybody there would name: Letseng Diamonds (diamonds, owned from the United Kingdom); Nien Hsing Lesotho (clothes); Vodacom Lesotho (phones and internet, owned from South Africa); Lesotho Electricity Company (electricity); Lesotho Highlands Development Authority (dams and water); Standard Lesotho Bank (banking); Econet Telecom Lesotho (phones and internet). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

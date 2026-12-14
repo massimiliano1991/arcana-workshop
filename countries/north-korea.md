@@ -17,26 +17,26 @@ This is North Korea as a game we're building believes it will be on 1 January 20
 
 ### What it lives on
 
-8. It sells abroad about $2.55 billion a year. Goods: furniture and household goods; tungsten and molybdenum; steel; chemicals and plastics; electricity. Services: tourism; transport.
-9. It buys abroad about $8.14 billion a year. Goods: chemicals and plastics; yarn and fabric; furniture and household goods; processed food; clothes and shoes. Services: transport; business services.
-10. It trades most with China, South Korea, Papua New Guinea, India and Singapore.
+8. It sells abroad about $2.53 billion a year. Goods: furniture and household goods; tungsten and molybdenum; steel; electricity; chemicals and plastics. Services: tourism; transport.
+9. It buys abroad about $8.13 billion a year. Goods: chemicals and plastics; yarn and fabric; processed food; furniture and household goods; clothes and shoes. Services: transport; business services.
+10. China is 93% of its trade; then Russia.
 11. The companies everybody there would name: Korea National Insurance Corporation (insurance); Air Koryo (airline, owned by the state); Koryolink (phones and internet); Korea Mining Development Trading Corporation (weapons); Korea Ryonbong General Corporation (weapons); Korean State Railways (railways); Taedonggang Brewery (beer). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there
 
 12. 26.7 million people live there, 64% of them in cities. A woman has 1.7 children on average.
 13. People live to 74 on average. Out of 1,000 babies, 13 die before their first birthday. There is one doctor for every 280 people, and 67% have safe water at home.
-14. Somebody with a job in a company earns about $531 a year on average. 3.7% of the people who want a job don't have one. About 65% of the people live on less than $3 a day.
+14. Somebody with a job in a company earns about $532 a year on average. 3.7% of the people who want a job don't have one. About 65% of the people live on less than $3 a day.
 15. Prices rise 10.2% a year. The money is the North Korean won. Its central bank keeps the interest rate at 11.2%.
 
 ### The state
 
-16. The country makes $19.7 billion a year, $738 for each person. The state takes in 47% of that and spends 50%. Its debt is 27% of it.
+16. The country makes $19.7 billion a year, $737 for each person. The state takes in 47% of that and spends 50%. Its debt is 27% of it.
 
 ### The world around it
 
 17. It has 1.30 million soldiers and 60 nuclear warheads.
-18. It isn't at war with any country. No armed group is fighting for power or for land inside it.
+18. It isn't at war with any country. No armed group is fighting for power or for land inside it. The Korean War stopped with the armistice of 1953, and there is still no peace treaty with South Korea.
 19. The pacts it is in. Defence: Russia-North Korea, China-North Korea; other clubs: Belarus-North Korea.
 20. Sanctions on it: the UN, the EU, Australia, Canada, China, the United Kingdom, Japan and 1 more. Its own sanctions are on South Korea.
 

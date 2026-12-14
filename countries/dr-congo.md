@@ -19,7 +19,7 @@ This is DR Congo as a game we're building believes it will be on 1 January 2027,
 
 8. It sells abroad about $37.9 billion a year. Goods: refined metals; cobalt; copper ore; gold; tin ore.
 9. It buys abroad about $39.4 billion a year. Goods: machinery; chemicals and plastics; processed food; cars and trucks; motors, cables and solar panels. Services: transport; business services.
-10. It trades most with China, India, South Africa, the United States and Zambia.
+10. China is 53% of its trade; then India, South Africa, the United States and Zambia.
 11. The companies everybody there would name: Gécamines (copper, owned by the state); Kamoto Copper Company (copper and cobalt, owned from Switzerland); Tenke Fungurume Mining (copper and cobalt, owned from China); Kamoa-Kakula (copper, owned from Canada); Rawbank (banking); Vodacom Congo (phones and internet, owned from South Africa); Bralima (beer); SNEL (electricity). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

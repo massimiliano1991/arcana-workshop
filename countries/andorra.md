@@ -19,7 +19,7 @@ This is Andorra as a game we're building believes it will be on 1 January 2027, 
 
 8. It sells abroad about $1.64 billion a year. Services: tourism; business services.
 9. It buys abroad about $1.54 billion a year. Goods: cars and trucks; chemicals and plastics; processed food; clothes and shoes; drinks and tobacco. Services: tourism; business services.
-10. It trades most with Spain, France, the United Kingdom, Germany and the United States.
+10. Spain is 74% of its trade; then France and the United Kingdom.
 11. The companies everybody there would name: Andorra Telecom (phones and internet, owned by the state); Crèdit Andorrà (banking); Andbank (banking); MoraBanc (banking); FEDA (electricity); Grandvalira (ski slopes); Pyrénées (shops). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

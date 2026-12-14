@@ -26,7 +26,7 @@ This is Fiji as a game we're building believes it will be on 1 January 2027, the
 
 12. 940,000 people live there, 60% of them in cities. A woman has 2.2 children on average.
 13. People live to 67 on average. Out of 1,000 babies, 22 die before their first birthday. There is one doctor for every 1,200 people, and 42% have safe water at home.
-14. Somebody with a job in a company earns about 18,000 FJD a year ($8,120) on average. 5.3% of the people who want a job don't have one. About 4.6% of the people live on less than $3 a day.
+14. Somebody with a job in a company earns about 18,000 FJD a year ($8,119) on average. 5.3% of the people who want a job don't have one. About 4.6% of the people live on less than $3 a day.
 15. Prices fall 1.3% a year. The money is the Fijian dollar, 2.22 for one US dollar. Its central bank keeps the interest rate at 1.7%.
 
 ### The state

@@ -19,7 +19,7 @@ This is Belarus as a game we're building believes it will be on 1 January 2027, 
 
 8. It sells abroad about $50.4 billion a year. Goods: meat, milk and eggs; processed food; machinery; chemicals and plastics; cars and trucks. Services: transport; business services.
 9. It buys abroad about $52.3 billion a year. Goods: crude oil; cars and trucks; chemicals and plastics; natural gas; steel. Services: transport; business services.
-10. It trades most with Russia, China, Poland, Germany and Lithuania.
+10. Russia is 65% of its trade; then China, Poland, Germany and Lithuania.
 11. The companies everybody there would name: Belaruskali (potash, owned by the state); Belarusbank (banking, owned by the state); Naftan (fuel, owned by the state); MAZ (trucks, owned by the state); BelAZ (mining trucks, owned by the state); Minsk Tractor Works (tractors, owned by the state); Grodno Azot (fertiliser, owned by the state); Beltelecom (phones and internet, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

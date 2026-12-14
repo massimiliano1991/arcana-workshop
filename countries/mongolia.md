@@ -19,7 +19,7 @@ This is Mongolia as a game we're building believes it will be on 1 January 2027,
 
 8. It sells abroad about $18.0 billion a year. Goods: coal; copper ore; gold; iron ore; crude oil. Services: transport; tourism.
 9. It buys abroad about $17.0 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; electronics; metal products. Services: tourism; business services.
-10. It trades most with China, Japan, the United States, South Korea and Singapore.
+10. China is 68% of its trade; then Japan, the United States, South Korea and Singapore.
 11. The companies everybody there would name: Erdenes Tavan Tolgoi (coal, owned by the state); Oyu Tolgoi (copper, owned from the United Kingdom); Golomt Bank (banking); Khan Bank (banking); MCS Group (a bit of everything); Mongolian Mining Corporation (coal); Mobicom (phones and internet); Mongolian Railway (railways, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

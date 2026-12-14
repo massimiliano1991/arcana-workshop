@@ -19,7 +19,7 @@ This is Guinea as a game we're building believes it will be on 1 January 2027, t
 
 8. It sells abroad about $12.0 billion a year. Goods: bauxite and alumina; gold; coffee, tea and cocoa.
 9. It buys abroad about $18.0 billion a year. Goods: machinery; cars and trucks; chemicals and plastics; processed food; metal products. Services: business services; transport.
-10. It trades most with China, India, France, Turkey and Germany.
+10. China is 51% of its trade; then India, France and Turkey.
 11. The companies everybody there would name: Compagnie des Bauxites de Guinée (bauxite); Société Minière de Boké (bauxite); Compagnie des Bauxites de Kindia (bauxite); Orange Guinée (phones and internet, owned from France); Électricité de Guinée (electricity, owned by the state); Simandou (iron ore). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

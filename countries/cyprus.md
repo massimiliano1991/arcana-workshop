@@ -26,7 +26,7 @@ This is Cyprus as a game we're building believes it will be on 1 January 2027, t
 
 12. 1.39 million people live there, 67% of them in cities. A woman has 1.4 children on average.
 13. People live to 82 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 280 people.
-14. Somebody with a job in a company earns about 31,500 EUR a year ($35,762) on average. 5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 31,500 EUR a year ($35,761) on average. 5% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 3.1% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state

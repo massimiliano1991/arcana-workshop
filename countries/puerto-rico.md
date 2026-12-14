@@ -19,7 +19,7 @@ This is Puerto Rico as a game we're building believes it will be on 1 January 20
 
 8. It sells abroad about $60.3 billion a year. Services: tourism; transport. Goods: medicines and vaccines; medical and precision instruments; chemicals and plastics.
 9. It buys abroad about $58.0 billion a year. Goods: electronics; cars and trucks; machinery; medicines and vaccines; chemicals and plastics. Services: business services; transport.
-10. It trades most with the United States, China, Canada, Mexico and the United Kingdom.
+10. The United States is 68% of its trade; then China, Canada, Mexico and the United Kingdom.
 11. The companies everybody there would name: Banco Popular de Puerto Rico (banking); FirstBank Puerto Rico (banking); Puerto Rico Electric Power Authority (electricity, owned by the state); Walmart Puerto Rico (shops, owned from the United States); Pueblo Supermarkets (shops); Liberty Puerto Rico (phones and internet, owned from the United States); Medtronic Puerto Rico (medical devices); Triple-S Management (health insurance, owned from the United States). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

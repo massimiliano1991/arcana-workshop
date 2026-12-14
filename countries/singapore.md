@@ -26,7 +26,7 @@ This is Singapore as a game we're building believes it will be on 1 January 2027
 
 12. 5.93 million people live there, 100% of them in cities. A woman has 1.0 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 350 people.
-14. Somebody with a job in a company earns about 101,000 SGD a year ($78,827) on average. 2.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 101,000 SGD a year ($78,826) on average. 2.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 2.4% a year. The money is the Singapore dollar, 1.28 for one US dollar. Its central bank keeps the interest rate at 3.2%.
 
 ### The state

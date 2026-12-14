@@ -19,7 +19,7 @@ This is Liechtenstein as a game we're building believes it will be on 1 January 
 
 8. It sells abroad about $6.35 billion a year. Services: business services; banks and insurance. Goods: machinery; metal products; medical and precision instruments; processed food; motors, cables and solar panels.
 9. It buys abroad about $5.63 billion a year. Services: business services; banks and insurance. Goods: medicines and vaccines; furniture and household goods; chemicals and plastics; cars and trucks; machinery.
-10. It trades most with Switzerland, Germany, France, the United States and Italy.
+10. Switzerland is 67% of its trade; then Germany, France, the United States and Italy.
 11. The companies everybody there would name: Hilti (building tools); LGT Group (banking); LLB (banking, owned by the state); VP Bank (banking); Ivoclar (dental products); Hoval (heating); Hilcona (food); Liechtensteinische Kraftwerke (electricity, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

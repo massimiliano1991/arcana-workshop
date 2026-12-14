@@ -18,7 +18,7 @@ This is Iran as a game we're building believes it will be on 1 January 2027, the
 ### What it lives on
 
 8. It sells abroad about $50.9 billion a year. Goods: chemicals and plastics; crude oil; natural gas; fuels; steel. Services: tourism; transport.
-9. It buys abroad about $99.8 billion a year. Goods: processed food; chemicals and plastics; machinery; cars and trucks; cereals. Services: tourism; business services.
+9. It buys abroad about $99.7 billion a year. Goods: processed food; chemicals and plastics; machinery; cars and trucks; cereals. Services: tourism; business services.
 10. It trades most with China, Turkey, Brazil, India and Iraq.
 11. The companies everybody there would name: National Iranian Oil Company (oil, owned by the state); Iran Khodro (cars); SAIPA (cars); Mobarakeh Steel (steel); Mobile Telecommunication Company of Iran (phones and internet); Bank Melli Iran (banking); Tavanir (electricity). **Which one is missing, and which one shouldn't be here?**
 

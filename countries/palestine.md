@@ -19,7 +19,7 @@ This is Palestine as a game we're building believes it will be on 1 January 2027
 
 8. It sells abroad about $3.55 billion a year. Goods: furniture and household goods; processed food; cement, glass and ceramics; sand, stone and salt; fruit and vegetables. Services: business services; tourism.
 9. It buys abroad about $9.28 billion a year. Goods: processed food; fuels; electricity; chemicals and plastics; cement, glass and ceramics. Services: transport; tourism.
-10. It trades most with Israel, Turkey, China, Egypt and the United States.
+10. Israel is 65% of its trade; then Turkey, China, Egypt and the United States.
 11. The companies everybody there would name: Paltel Group (phones and internet); Bank of Palestine (banking); Palestine Investment Fund (investments); Jawwal (phones and internet); Arab Islamic Bank (banking); Siniora Food Industries (meat); Jerusalem Pharmaceuticals (medicines); Birzeit Pharmaceutical Company (medicines). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

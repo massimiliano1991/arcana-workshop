@@ -19,7 +19,7 @@ This is Nauru as a game we're building believes it will be on 1 January 2027, th
 
 8. It sells abroad about $7.20 million a year. Services: business services; banks and insurance. Goods: fish; phosphate, potash and sulphur.
 9. It buys abroad about $174 million a year. Goods: processed food; machinery; ships and trains; cars and trucks; chemicals and plastics. Services: transport; tourism.
-10. It trades most with Australia, Singapore, China, Japan and Fiji.
+10. Australia is 51% of its trade; then Singapore, China, Japan and Fiji.
 11. The companies everybody there would name: Nauru Utilities Corporation (electricity); Nauru Rehabilitation Corporation (repairing mined land); Capelle and Partner (shops); Nauru Airlines (airline, owned by the state); Digicel Nauru (phones and internet, owned from Australia). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

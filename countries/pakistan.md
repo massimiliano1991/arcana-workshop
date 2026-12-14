@@ -18,7 +18,7 @@ This is Pakistan as a game we're building believes it will be on 1 January 2027,
 ### What it lives on
 
 8. It sells abroad about $39.0 billion a year. Goods: clothes and shoes; yarn and fabric; cereals; refined metals; furniture and household goods. Services: business services; transport.
-9. It buys abroad about $75.0 billion a year. Goods: chemicals and plastics; fuels; crude oil; processed food; steel. Services: transport; tourism.
+9. It buys abroad about $74.9 billion a year. Goods: chemicals and plastics; fuels; crude oil; processed food; steel. Services: transport; tourism.
 10. It trades most with China, the United States, the United Arab Emirates, Saudi Arabia and the United Kingdom.
 11. The companies everybody there would name: Oil and Gas Development Company (oil, owned by the state); Pakistan State Oil (fuel, owned by the state); Habib Bank (banking); Engro (fertiliser and food); Pakistan International Airlines (airline); Jazz (phones and internet, owned from the United Arab Emirates); Lucky Cement (cement); PTCL (phones and internet, owned by the state). **Which one is missing, and which one shouldn't be here?**
 

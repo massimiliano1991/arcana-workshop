@@ -19,7 +19,7 @@ This is Saint Kitts and Nevis as a game we're building believes it will be on 1 
 
 8. It sells abroad about $559 million a year. Services: tourism; banks and insurance. Goods: medical and precision instruments.
 9. It buys abroad about $714 million a year. Goods: fuels; processed food; cars and trucks; furniture and household goods; ships and trains. Services: business services; transport.
-10. It trades most with the United States, Turkey, China, Italy and the United Kingdom.
+10. The United States is 57% of its trade; then Turkey, China, Italy and the United Kingdom.
 11. The companies everybody there would name: St Kitts Electricity Company (electricity, owned by the state); St Kitts-Nevis-Anguilla National Bank (banking); Marriott St Kitts (hotels); Park Hyatt St Kitts (hotels); Four Seasons Resort Nevis (hotels); Flow St Kitts (phones and internet); Stuarts Supermarket (shops). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

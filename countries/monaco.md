@@ -19,14 +19,14 @@ This is Monaco as a game we're building believes it will be on 1 January 2027, t
 
 8. It sells abroad about $3.68 billion a year. Services: business services; tourism. Goods: chemicals and plastics; furniture and household goods; medicines and vaccines; electronics.
 9. It buys abroad about $4.06 billion a year. Services: business services; banks and insurance. Goods: cars and trucks; chemicals and plastics; machinery; electricity; electronics.
-10. It trades most with France, Germany, Spain, Belgium and the United Kingdom.
+10. France is 75% of its trade; then Germany and Spain.
 11. The companies everybody there would name: Société des Bains de Mer (casino and hotels, owned by the state); Compagnie Monégasque de Banque (banking); Monaco Telecom (phones and internet, owned from France); Société Monégasque de l'Électricité et du Gaz (electricity and gas); Monaco Marine (yachts); CFM Indosuez Wealth Management (banking). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there
 
 12. 37,900 people live there, 100% of them in cities. A woman has 2.1 children on average.
 13. People live to 87 on average. Out of 1,000 babies, 2 die before their first birthday. There is one doctor for every 120 people.
-14. Somebody with a job in a company earns about 267,000 EUR a year ($302,979) on average. 3.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 267,000 EUR a year ($302,980) on average. 3.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 2.5% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state

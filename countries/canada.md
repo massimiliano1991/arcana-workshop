@@ -19,7 +19,7 @@ This is Canada as a game we're building believes it will be on 1 January 2027, t
 
 8. It sells abroad about $712 billion a year. Goods: crude oil; cars and trucks; chemicals and plastics; gold; processed food. Services: tourism; business services.
 9. It buys abroad about $754 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; electronics; processed food. Services: business services; tourism.
-10. It trades most with the United States, China, the United Kingdom, Mexico and Japan.
+10. The United States is 60% of its trade; then China, the United Kingdom, Mexico and Japan.
 11. The companies everybody there would name: Royal Bank of Canada (banking); TD Bank (banking); Enbridge (pipelines); Suncor (oil); Canadian National Railway (railways); Loblaw (shops); Bell Canada (phones and internet); Shopify (software). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

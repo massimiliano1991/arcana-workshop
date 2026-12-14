@@ -19,7 +19,7 @@ This is Mexico as a game we're building believes it will be on 1 January 2027, t
 
 8. It sells abroad about $735 billion a year. Goods: cars and trucks; electronics; machinery; motors, cables and solar panels; medical and precision instruments. Services: tourism.
 9. It buys abroad about $742 billion a year. Goods: cars and trucks; electronics; chemicals and plastics; machinery; fuels. Services: transport; business services.
-10. It trades most with the United States, China, Canada, Germany and South Korea.
+10. The United States is 63% of its trade; then China, Canada and Germany.
 11. The companies everybody there would name: Pemex (oil, owned by the state); América Móvil (phones and internet); Walmart de México (shops, owned from the United States); FEMSA (shops); Comisión Federal de Electricidad (electricity, owned by the state); Grupo Bimbo (bread); Cemex (cement); Grupo México (copper); BBVA México (banking, owned from Spain). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there

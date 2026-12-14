@@ -31,7 +31,7 @@ This is Qatar as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $211 billion a year, $65,664 for each person. The state takes in 25% of that and spends 27%. Its debt is 42% of it.
+16. The country makes $211 billion a year, $65,663 for each person. The state takes in 25% of that and spends 27%. Its debt is 42% of it.
 
 ### The world around it
 
