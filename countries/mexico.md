@@ -1,6 +1,6 @@
 # Mexico
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Mexico as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Mexico has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -33,7 +33,7 @@ This is Mexico as a game we're building believes it will be on 1 January 2027, t
 
 ### The state
 
-16. The country makes $1.85 trillion a year, $13,808 for each person. The state takes in 25% of that and spends 29%. Its debt is 63% of it.
+16. The country makes $1.85 trillion a year, $13,813 for each person. The state takes in 25% of that and spends 28%. Its debt is 62% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

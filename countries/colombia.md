@@ -1,6 +1,6 @@
 # Colombia
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Colombia as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Colombia has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -20,7 +20,7 @@ This is Colombia as a game we're building believes it will be on 1 January 2027,
 ### What it lives on
 
 8. It sells abroad about $71.3 billion a year. Goods: crude oil; coal; gold; coffee, tea and cocoa; chemicals and plastics. Services: tourism; transport.
-9. It buys abroad about $89.1 billion a year. Goods: chemicals and plastics; electronics; cars and trucks; machinery; medicines and vaccines. Services: tourism; transport.
+9. It buys abroad about $89.0 billion a year. Goods: chemicals and plastics; electronics; cars and trucks; machinery; medicines and vaccines. Services: tourism; transport.
 10. It trades most with the United States, China, India, Brazil and Mexico.
 11. The companies everybody there would name: Ecopetrol (oil, owned by the state); Bancolombia (banking); Grupo Aval (banking); Grupo Éxito (shops, owned from El Salvador); Bavaria (beer, owned from Belgium); Cerrejón (coal, owned from Switzerland); Grupo Nutresa (food); Claro Colombia (phones and internet, owned from Mexico); Avianca (airline). **Which one is missing, and which one shouldn't be here?**
 
@@ -33,7 +33,7 @@ This is Colombia as a game we're building believes it will be on 1 January 2027,
 
 ### The state
 
-16. The country makes $464 billion a year, $8,549 for each person. The state takes in 34% of that and spends 39%. Its debt is 61% of it.
+16. The country makes $465 billion a year, $8,555 for each person. The state takes in 33% of that and spends 38%. Its debt is 60% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

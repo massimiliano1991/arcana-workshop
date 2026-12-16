@@ -1,6 +1,6 @@
 # Peru
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Peru as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Peru has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -20,7 +20,7 @@ This is Peru as a game we're building believes it will be on 1 January 2027, the
 ### What it lives on
 
 8. It sells abroad about $103 billion a year. Goods: copper ore; gold; fruit and vegetables; refined metals; processed food. Services: tourism; transport.
-9. It buys abroad about $76.1 billion a year. Goods: chemicals and plastics; machinery; fuels; cars and trucks; electronics. Services: transport; tourism.
+9. It buys abroad about $76.0 billion a year. Goods: chemicals and plastics; machinery; fuels; cars and trucks; electronics. Services: transport; tourism.
 10. It trades most with China, the United States, India, Brazil and Japan.
 11. The companies everybody there would name: Petroperú (fuel, owned by the state); Southern Peru Copper (copper, owned from Mexico); Banco de Crédito del Perú (banking); Backus (beer, owned from Belgium); Alicorp (food); Movistar Perú (phones and internet); Cencosud Perú (shops, owned from Chile); Antamina (copper). **Which one is missing, and which one shouldn't be here?**
 
@@ -28,12 +28,12 @@ This is Peru as a game we're building believes it will be on 1 January 2027, the
 
 12. 35.2 million people live there, 86% of them in cities. A woman has 1.9 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 10 die before their first birthday. There is one doctor for every 590 people, and 49% have safe water at home.
-14. Somebody with a job in a company earns about 30,200 PEN a year ($8,774) on average. 5.2% of the people who want a job don't have one. About 5.1% of the people live on less than $3 a day.
+14. Somebody with a job in a company earns about 30,200 PEN a year ($8,773) on average. 5.2% of the people who want a job don't have one. About 5.1% of the people live on less than $3 a day.
 15. Prices rise 4.2% a year. The money is the Peruvian sol, 3.44 for one US dollar. Its central bank keeps the interest rate at 4.5%.
 
 ### The state
 
-16. The country makes $339 billion a year, $9,649 for each person. The state takes in 20% of that and spends 23%. Its debt is 31% of it.
+16. The country makes $340 billion a year, $9,653 for each person. The state takes in 20% of that and spends 22%. Its debt is 30% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

@@ -1,6 +1,6 @@
 # Saudi Arabia
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Saudi Arabia as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Saudi Arabia has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -20,7 +20,7 @@ This is Saudi Arabia as a game we're building believes it will be on 1 January 2
 ### What it lives on
 
 8. It sells abroad about $320 billion a year. Goods: crude oil; chemicals and plastics; fuels. Services: tourism; transport.
-9. It buys abroad about $338 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; processed food; medicines and vaccines. Services: business services; transport.
+9. It buys abroad about $339 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; processed food; medicines and vaccines. Services: business services; transport.
 10. It trades most with China, the United States, India, the United Arab Emirates and Japan.
 11. The companies everybody there would name: Saudi Aramco (oil and gas, owned by the state); SABIC (chemicals, owned by the state); Saudi Electricity Company (electricity, owned by the state); stc (phones and internet, owned by the state); Al Rajhi Bank (banking); Ma'aden (mining, owned by the state); Almarai (milk); Saudia (airline, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -28,12 +28,12 @@ This is Saudi Arabia as a game we're building believes it will be on 1 January 2
 
 12. 35.6 million people live there, 85% of them in cities. A woman has 2.2 children on average.
 13. People live to 80 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 290 people.
-14. Somebody with a job in a company earns about 80,200 SAR a year ($21,388) on average. 3.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 80,200 SAR a year ($21,389) on average. 3.3% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 2.1% a year. The money is the Saudi riyal, 3.75 for one US dollar. Its central bank keeps the interest rate at 4.8%.
 
 ### The state
 
-16. The country makes $1.26 trillion a year, $35,516 for each person. The state takes in 26% of that and spends 32%. Its debt is 33% of it.
+16. The country makes $1.27 trillion a year, $35,565 for each person. The state takes in 26% of that and spends 32%. Its debt is 33% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

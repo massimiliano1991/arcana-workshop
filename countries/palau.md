@@ -1,6 +1,6 @@
 # Palau
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Palau as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Palau has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Palau as a game we're building believes it will be on 1 January 2027, th
 
 ### What it lives on
 
-8. It sells abroad about $76.6 million a year. Services: tourism; transport.
+8. It sells abroad about $76.5 million a year. Services: tourism; transport.
 9. It buys abroad about $259 million a year. Goods: fuels; machinery; ships and trains; cars and trucks; processed food. Services: transport; tourism.
 10. It trades most with the United States, China, South Korea, Japan and Turkey.
 11. The companies everybody there would name: Palau Public Utilities Corporation (electricity); Palau National Communications Corporation (phones and internet); Palau Pacific Resort (hotels); Bank of Guam Palau (banking); Palau Royal Resort (hotels); Surangel and Sons Company (shops). **Which one is missing, and which one shouldn't be here?**
@@ -28,12 +28,12 @@ This is Palau as a game we're building believes it will be on 1 January 2027, th
 
 12. 17,600 people live there, 79% of them in cities. A woman has 1.8 children on average.
 13. People live to 70 on average. Out of 1,000 babies, 17 die before their first birthday. There is one doctor for every 550 people, and 91% have safe water at home.
-14. Somebody with a job in a company earns about $19,401 a year on average. 11% of the people who want a job don't have one. About 1.3% of the people live on less than $3 a day.
-15. Prices fall 0.2% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
+14. Somebody with a job in a company earns about $19,402 a year on average. 11% of the people who want a job don't have one. About 1.3% of the people live on less than $3 a day.
+15. Prices fall 0.3% a year. The money is the US dollar. The interest rate, 4.1%, is set by the US Federal Reserve.
 
 ### The state
 
-16. The country makes $344 million a year, $19,607 for each person. The state takes in 49% of that and spends 50%. Its debt is 53% of it.
+16. The country makes $344 million a year, $19,616 for each person. The state takes in 49% of that and spends 50%. Its debt is 53% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who governs, by V2 Agent, an AI; who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

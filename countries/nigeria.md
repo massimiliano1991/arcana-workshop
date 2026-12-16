@@ -1,6 +1,6 @@
 # Nigeria
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Nigeria as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Nigeria has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,8 +19,8 @@ This is Nigeria as a game we're building believes it will be on 1 January 2027, 
 
 ### What it lives on
 
-8. It sells abroad about $65.9 billion a year. Goods: crude oil; natural gas; fuels; coffee, tea and cocoa. Services: transport.
-9. It buys abroad about $65.3 billion a year. Goods: fuels; chemicals and plastics; cars and trucks; machinery; processed food. Services: tourism; transport.
+8. It sells abroad about $66.2 billion a year. Goods: crude oil; natural gas; fuels; coffee, tea and cocoa. Services: transport.
+9. It buys abroad about $65.1 billion a year. Goods: fuels; chemicals and plastics; cars and trucks; machinery; processed food. Services: tourism; transport.
 10. It trades most with China, the United States, India, the United Kingdom and Spain.
 11. The companies everybody there would name: Dangote Group (cement and fuel); NNPC (oil, owned by the state); MTN Nigeria (phones and internet, owned from South Africa); Airtel Nigeria (phones and internet, owned from India); Zenith Bank (banking); Access Bank (banking); Nigerian Breweries (beer, owned from the Netherlands); BUA Group (cement and food). **Which one is missing, and which one shouldn't be here?**
 
@@ -28,12 +28,12 @@ This is Nigeria as a game we're building believes it will be on 1 January 2027, 
 
 12. 246 million people live there, 64% of them in cities. A woman has 4.1 children on average.
 13. People live to 55 on average. Out of 1,000 babies, 67 die before their first birthday. There is one doctor for every 2,600 people, and 30% have safe water at home.
-14. Somebody with a job in a company earns about 2.04 million NGN a year ($1,535) on average. 3.1% of the people who want a job don't have one. About 42% of the people live on less than $3 a day.
+14. Somebody with a job in a company earns about 2.04 million NGN a year ($1,534) on average. 3% of the people who want a job don't have one. About 42% of the people live on less than $3 a day.
 15. Prices rise 15.6% a year. The money is the Nigerian naira, 1,330 for one US dollar. Its central bank keeps the interest rate at 23%.
 
 ### The state
 
-16. The country makes $301 billion a year, $1,223 for each person. The state takes in 15% of that and spends 15%. Its debt is 37% of it.
+16. The country makes $300 billion a year, $1,220 for each person. The state takes in 14% of that and spends 15%. Its debt is 36% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

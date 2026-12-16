@@ -1,6 +1,6 @@
 # Benin
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Benin as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Benin has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Benin as a game we're building believes it will be on 1 January 2027, th
 
 ### What it lives on
 
-8. It sells abroad about $5.36 billion a year. Goods: processed food; cereals; cotton, rubber, tobacco; cars and trucks; oilseeds. Services: tourism; transport.
+8. It sells abroad about $5.34 billion a year. Goods: processed food; cereals; cotton, rubber, tobacco; cars and trucks; oilseeds. Services: tourism; transport.
 9. It buys abroad about $7.56 billion a year. Goods: cereals; machinery; cars and trucks; processed food; fuels. Services: telecoms and media; transport.
 10. It trades most with Nigeria, India, China, France and Bangladesh.
 11. The companies everybody there would name: Port autonome de Cotonou (port, owned by the state); SBEE (electricity, owned by the state); MTN Benin (phones and internet, owned from South Africa); Moov Africa Benin (phones and internet, owned from Morocco); SOBEBRA (beer); Bank of Africa Benin (banking, owned from Morocco); Olam Benin (cotton and cashews). **Which one is missing, and which one shouldn't be here?**
@@ -33,7 +33,7 @@ This is Benin as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $24.9 billion a year, $1,615 for each person. The state takes in 17% of that and spends 19%. Its debt is 60% of it.
+16. The country makes $25.0 billion a year, $1,616 for each person. The state takes in 17% of that and spends 19%. Its debt is 59% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

@@ -1,6 +1,6 @@
 # Turkey
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Turkey as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Turkey has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,8 +19,8 @@ This is Turkey as a game we're building believes it will be on 1 January 2027, t
 
 ### What it lives on
 
-8. It sells abroad about $400 billion a year. Goods: cars and trucks; chemicals and plastics; clothes and shoes; machinery; furniture and household goods. Services: tourism; transport.
-9. It buys abroad about $429 billion a year. Goods: chemicals and plastics; cars and trucks; machinery; steel; fuels. Services: transport; business services.
+8. It sells abroad about $404 billion a year. Goods: cars and trucks; chemicals and plastics; clothes and shoes; machinery; furniture and household goods. Services: tourism; transport.
+9. It buys abroad about $425 billion a year. Goods: chemicals and plastics; cars and trucks; machinery; steel; fuels. Services: transport; business services.
 10. It trades most with Germany, China, the United States, Russia and Italy.
 11. The companies everybody there would name: Tüpraş (fuel); BOTAŞ (gas, owned by the state); Turkish Airlines (airline); Ziraat Bankası (banking, owned by the state); Türk Telekom (phones and internet, owned by the state); BİM (shops); Ford Otosan (cars); Turkcell (phones and internet). **Which one is missing, and which one shouldn't be here?**
 
@@ -28,12 +28,12 @@ This is Turkey as a game we're building believes it will be on 1 January 2027, t
 
 12. 88.1 million people live there, 90% of them in cities. A woman has 1.6 children on average.
 13. People live to 79 on average. Out of 1,000 babies, 6 die before their first birthday. There is one doctor for every 450 people, and 96% have safe water at home.
-14. Somebody with a job in a company earns about 1.08 million TRY a year ($21,961) on average. 8.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 1.08 million TRY a year ($21,959) on average. 8.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 30.3% a year. The money is the Turkish lira, 49 for one US dollar. Its central bank keeps the interest rate at 36%.
 
 ### The state
 
-16. The country makes $1.69 trillion a year, $19,138 for each person. The state takes in 32% of that and spends 34%. Its debt is 25% of it.
+16. The country makes $1.69 trillion a year, $19,183 for each person. The state takes in 30% of that and spends 32%. Its debt is 23% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

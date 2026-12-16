@@ -1,6 +1,6 @@
 # Iran
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Iran as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Iran has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,21 +19,21 @@ This is Iran as a game we're building believes it will be on 1 January 2027, the
 
 ### What it lives on
 
-8. It sells abroad about $50.9 billion a year. Goods: chemicals and plastics; crude oil; natural gas; fuels; steel. Services: tourism; transport.
-9. It buys abroad about $99.7 billion a year. Goods: processed food; chemicals and plastics; machinery; cars and trucks; cereals. Services: tourism; business services.
-10. It trades most with China, Turkey, Brazil, India and Iraq.
+8. It sells abroad about $51.2 billion a year. Goods: chemicals and plastics; crude oil; natural gas; fuels; steel. Services: tourism; transport.
+9. It buys abroad about $97.9 billion a year. Goods: processed food; chemicals and plastics; machinery; cars and trucks; cereals. Services: tourism; business services.
+10. It trades most with China, Turkey, Brazil, Iraq and India.
 11. The companies everybody there would name: National Iranian Oil Company (oil, owned by the state); Iran Khodro (cars); SAIPA (cars); Mobarakeh Steel (steel); Mobile Telecommunication Company of Iran (phones and internet); Bank Melli Iran (banking); Tavanir (electricity). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there
 
 12. 93.7 million people live there, 77% of them in cities. A woman has 1.6 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 9 die before their first birthday. There is one doctor for every 550 people, and 94% have safe water at home.
-14. Somebody with a job in a company earns about 11.5 billion IRR a year ($6,465) on average. 8.3% of the people who want a job don't have one. About 2.6% of the people live on less than $3 a day.
-15. Prices rise 93.5% a year. The money is the Iranian rial, 1.78 million for one US dollar. Its central bank keeps the interest rate at 30.9%.
+14. Somebody with a job in a company earns about 11.5 billion IRR a year ($6,461) on average. 8.3% of the people who want a job don't have one. About 2.6% of the people live on less than $3 a day.
+15. Prices rise 92.5% a year. The money is the Iranian rial, 1.78 million for one US dollar. Its central bank keeps the interest rate at 30.9%.
 
 ### The state
 
-16. The country makes $407 billion a year, $4,342 for each person. The state takes in 10% of that and spends 16%. Its debt is 36% of it.
+16. The country makes $403 billion a year, $4,301 for each person. The state takes in 8.4% of that and spends 14%. Its debt is 32% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

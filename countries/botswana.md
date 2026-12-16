@@ -1,6 +1,6 @@
 # Botswana
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Botswana as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Botswana has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Botswana as a game we're building believes it will be on 1 January 2027,
 
 ### What it lives on
 
-8. It sells abroad about $5.93 billion a year. Goods: diamonds; furniture and household goods; copper ore; chemicals and plastics; meat, milk and eggs. Services: tourism; research.
+8. It sells abroad about $5.95 billion a year. Goods: diamonds; furniture and household goods; copper ore; chemicals and plastics; meat, milk and eggs. Services: tourism; research.
 9. It buys abroad about $6.95 billion a year. Goods: fuels; chemicals and plastics; processed food; machinery; cars and trucks. Services: transport; banks and insurance.
 10. It trades most with South Africa, India, China, the United States and the United Kingdom.
 11. The companies everybody there would name: Debswana (diamonds); Botswana Power Corporation (electricity, owned by the state); Choppies (shops); Botswana Telecommunications Corporation (phones and internet, owned by the state); First National Bank Botswana (banking, owned from South Africa); Sechaba Breweries (beer); Sefalana (shops); Mascom Wireless (phones and internet). **Which one is missing, and which one shouldn't be here?**
@@ -28,12 +28,12 @@ This is Botswana as a game we're building believes it will be on 1 January 2027,
 
 12. 2.63 million people live there, 68% of them in cities. A woman has 2.6 children on average.
 13. People live to 69 on average. Out of 1,000 babies, 30 die before their first birthday. There is one doctor for every 2,600 people, and 63% have safe water at home.
-14. Somebody with a job in a company earns about 135,000 BWP a year ($9,747) on average. 24% of the people who want a job don't have one. About 21% of the people live on less than $3 a day.
+14. Somebody with a job in a company earns about 135,000 BWP a year ($9,746) on average. 24% of the people who want a job don't have one. About 21% of the people live on less than $3 a day.
 15. Prices rise 9.6% a year. The money is the Botswana pula, 14 for one US dollar. Its central bank keeps the interest rate at 5.5%.
 
 ### The state
 
-16. The country makes $20.3 billion a year, $7,720 for each person. The state takes in 27% of that and spends 33%. Its debt is 36% of it.
+16. The country makes $20.4 billion a year, $7,734 for each person. The state takes in 26% of that and spends 32%. Its debt is 35% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

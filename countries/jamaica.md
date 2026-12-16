@@ -1,6 +1,6 @@
 # Jamaica
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Jamaica as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Jamaica has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Jamaica as a game we're building believes it will be on 1 January 2027, 
 
 ### What it lives on
 
-8. It sells abroad about $6.68 billion a year. Services: tourism; transport. Goods: bauxite and alumina; drinks and tobacco; processed food.
+8. It sells abroad about $6.70 billion a year. Services: tourism; transport. Goods: bauxite and alumina; drinks and tobacco; processed food.
 9. It buys abroad about $10.2 billion a year. Goods: fuels; processed food; chemicals and plastics; cars and trucks; machinery. Services: transport; business services.
 10. It trades most with the United States, China, the United Kingdom, Canada and Japan.
 11. The companies everybody there would name: Jamaica Public Service (electricity); National Commercial Bank Jamaica (banking); Digicel Jamaica (phones and internet); Flow Jamaica (phones and internet); Wisynco (soft drinks); Jamaica Broilers (chicken); Sandals Resorts (hotels); Red Stripe (beer, owned from the Netherlands). **Which one is missing, and which one shouldn't be here?**
@@ -33,7 +33,7 @@ This is Jamaica as a game we're building believes it will be on 1 January 2027, 
 
 ### The state
 
-16. The country makes $23.8 billion a year, $8,418 for each person. The state takes in 34% of that and spends 33%. Its debt is 64% of it.
+16. The country makes $23.9 billion a year, $8,430 for each person. The state takes in 33% of that and spends 33%. Its debt is 63% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

@@ -1,6 +1,6 @@
 # Kazakhstan
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Kazakhstan as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Kazakhstan has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,8 +19,8 @@ This is Kazakhstan as a game we're building believes it will be on 1 January 202
 
 ### What it lives on
 
-8. It sells abroad about $91.8 billion a year. Goods: crude oil; gold; refined metals; steel; uranium. Services: transport; tourism.
-9. It buys abroad about $81.1 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; clothes and shoes; electronics. Services: tourism; business services.
+8. It sells abroad about $91.9 billion a year. Goods: crude oil; gold; refined metals; steel; uranium. Services: transport; tourism.
+9. It buys abroad about $81.0 billion a year. Goods: cars and trucks; machinery; chemicals and plastics; clothes and shoes; electronics. Services: tourism; business services.
 10. It trades most with China, Russia, Turkey, the United Kingdom and Italy.
 11. The companies everybody there would name: KazMunayGas (oil, owned by the state); Tengizchevroil (oil, owned from the United States); Kazatomprom (uranium, owned by the state); Kazakhstan Temir Zholy (railways, owned by the state); Halyk Bank (banking); Kazakhtelecom (phones and internet, owned by the state); ERG (metals); Kaspi.kz (banking). **Which one is missing, and which one shouldn't be here?**
 
@@ -28,12 +28,12 @@ This is Kazakhstan as a game we're building believes it will be on 1 January 202
 
 12. 21.3 million people live there, 63% of them in cities. A woman has 2.9 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 270 people, and 92% have safe water at home.
-14. Somebody with a job in a company earns about 6.18 million KZT a year ($14,056) on average. 4.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 10.5% a year. The money is the Kazakh tenge, 440 for one US dollar. Its central bank keeps the interest rate at 15.8%.
+14. Somebody with a job in a company earns about 6.18 million KZT a year ($14,054) on average. 4.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 10.4% a year. The money is the Kazakh tenge, 440 for one US dollar. Its central bank keeps the interest rate at 15.8%.
 
 ### The state
 
-16. The country makes $315 billion a year, $14,825 for each person. The state takes in 21% of that and spends 23%. Its debt is 24% of it.
+16. The country makes $315 billion a year, $14,812 for each person. The state takes in 20% of that and spends 22%. Its debt is 24% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

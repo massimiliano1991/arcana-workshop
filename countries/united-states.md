@@ -1,6 +1,6 @@
 # United States
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is the United States as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from the United States has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -20,7 +20,7 @@ This is the United States as a game we're building believes it will be on 1 Janu
 ### What it lives on
 
 8. It sells abroad about $3.26 trillion a year. Goods: chemicals and plastics; cars and trucks; machinery; fuels; crude oil. Services: research; business services.
-9. It buys abroad about $4.33 trillion a year. Goods: electronics; cars and trucks; medicines and vaccines; machinery; chemicals and plastics. Services: business services; tourism.
+9. It buys abroad about $4.34 trillion a year. Goods: electronics; cars and trucks; medicines and vaccines; machinery; chemicals and plastics. Services: business services; tourism.
 10. It trades most with Mexico, Canada, China, Ireland and the United Kingdom.
 11. The companies everybody there would name: Walmart (shops); Amazon (shops); Apple (phones and computers); Microsoft (software); Google (internet); ExxonMobil (oil and gas); JPMorgan Chase (banking); Berkshire Hathaway (insurance and railways). **Which one is missing, and which one shouldn't be here?**
 
@@ -28,12 +28,12 @@ This is the United States as a game we're building believes it will be on 1 Janu
 
 12. 350 million people live there, 80% of them in cities. A woman has 1.6 children on average.
 13. People live to 80 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 270 people, and 98% have safe water at home.
-14. Somebody with a job in a company earns about $105,609 a year on average. 4.3% of the people who want a job don't have one. About 1.1% of the people live on less than $3 a day.
+14. Somebody with a job in a company earns about $105,610 a year on average. 4.3% of the people who want a job don't have one. About 1.1% of the people live on less than $3 a day.
 15. Prices rise 3.6% a year. The money is the US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state
 
-16. The country makes $31.9 trillion a year, $90,971 for each person. The state takes in 33% of that and spends 39%. Its debt is 123% of it.
+16. The country makes $31.9 trillion a year, $91,049 for each person. The state takes in 33% of that and spends 39%. Its debt is 121% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

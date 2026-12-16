@@ -1,6 +1,6 @@
 # Saint Kitts and Nevis
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Saint Kitts and Nevis as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Saint Kitts and Nevis has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Saint Kitts and Nevis as a game we're building believes it will be on 1 
 
 ### What it lives on
 
-8. It sells abroad about $559 million a year. Services: tourism; banks and insurance. Goods: medical and precision instruments.
+8. It sells abroad about $558 million a year. Services: tourism; banks and insurance. Goods: medical and precision instruments.
 9. It buys abroad about $714 million a year. Goods: fuels; processed food; cars and trucks; furniture and household goods; ships and trains. Services: business services; transport.
 10. The United States is 57% of its trade; then Turkey, China, Italy and the United Kingdom.
 11. The companies everybody there would name: St Kitts Electricity Company (electricity, owned by the state); St Kitts-Nevis-Anguilla National Bank (banking); Marriott St Kitts (hotels); Park Hyatt St Kitts (hotels); Four Seasons Resort Nevis (hotels); Flow St Kitts (phones and internet); Stuarts Supermarket (shops). **Which one is missing, and which one shouldn't be here?**
@@ -33,7 +33,7 @@ This is Saint Kitts and Nevis as a game we're building believes it will be on 1 
 
 ### The state
 
-16. The country makes $1.21 billion a year, $25,633 for each person. The state takes in 31% of that and spends 43%. Its debt is 61% of it.
+16. The country makes $1.21 billion a year, $25,653 for each person. The state takes in 31% of that and spends 43%. Its debt is 60% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

@@ -1,6 +1,6 @@
 # Sri Lanka
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Sri Lanka as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Sri Lanka has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Sri Lanka as a game we're building believes it will be on 1 January 2027
 
 ### What it lives on
 
-8. It sells abroad about $19.6 billion a year. Goods: clothes and shoes; coffee, tea and cocoa; chemicals and plastics; processed food; furniture and household goods. Services: tourism; transport.
+8. It sells abroad about $19.5 billion a year. Goods: clothes and shoes; coffee, tea and cocoa; chemicals and plastics; processed food; furniture and household goods. Services: tourism; transport.
 9. It buys abroad about $24.2 billion a year. Goods: fuels; yarn and fabric; chemicals and plastics; processed food; machinery. Services: business services; transport.
 10. It trades most with India, China, the United States, Singapore and the United Kingdom.
 11. The companies everybody there would name: Ceylon Electricity Board (electricity, owned by the state); Ceylon Petroleum Corporation (fuel, owned by the state); Bank of Ceylon (banking, owned by the state); Dialog Axiata (phones and internet, owned from Malaysia); SLT-Mobitel (phones and internet); SriLankan Airlines (airline, owned by the state); John Keells Holdings (shops and hotels); Commercial Bank of Ceylon (banking). **Which one is missing, and which one shouldn't be here?**
@@ -33,7 +33,7 @@ This is Sri Lanka as a game we're building believes it will be on 1 January 2027
 
 ### The state
 
-16. The country makes $109 billion a year, $4,633 for each person. The state takes in 18% of that and spends 19%. Its debt is 97% of it.
+16. The country makes $109 billion a year, $4,634 for each person. The state takes in 18% of that and spends 19%. Its debt is 97% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

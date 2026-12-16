@@ -1,6 +1,6 @@
 # China
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is China as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from China has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is China as a game we're building believes it will be on 1 January 2027, th
 
 ### What it lives on
 
-8. It sells abroad about $3.86 trillion a year. Goods: electronics; machinery; chemicals and plastics; furniture and household goods; motors, cables and solar panels. Services: business services.
+8. It sells abroad about $3.85 trillion a year. Goods: electronics; machinery; chemicals and plastics; furniture and household goods; motors, cables and solar panels. Services: business services.
 9. It buys abroad about $3.13 trillion a year. Goods: crude oil; semiconductors; chemicals and plastics; electronics; machinery. Services: tourism; business services.
 10. It trades most with the United States, South Korea, Russia, Japan and Germany.
 11. The companies everybody there would name: State Grid (electricity, owned by the state); Sinopec (oil and gas, owned by the state); PetroChina (oil and gas, owned by the state); ICBC (banking, owned by the state); China Mobile (phones and internet, owned by the state); Alibaba (shops); Tencent (internet and games); Huawei (phones and networks). **Which one is missing, and which one shouldn't be here?**
@@ -33,7 +33,7 @@ This is China as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $19.7 trillion a year, $13,955 for each person. The state takes in 25% of that and spends 33%. Its debt is 100% of it.
+16. The country makes $19.7 trillion a year, $13,967 for each person. The state takes in 25% of that and spends 33%. Its debt is 99% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who makes the laws, and Luo Xiuyun, a voice from Wuhan, by TraceWeave Lab, an AI; Mei Lin, a voice from Jingdezhen, by Port Meridian, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

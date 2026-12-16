@@ -1,6 +1,6 @@
 # Somalia
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Somalia as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Somalia has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Somalia as a game we're building believes it will be on 1 January 2027, 
 
 ### What it lives on
 
-8. It sells abroad about $3.56 billion a year. Goods: meat, milk and eggs; gold; fish; oilseeds. Services: business services; transport.
+8. It sells abroad about $3.58 billion a year. Goods: meat, milk and eggs; gold; fish; oilseeds. Services: business services; transport.
 9. It buys abroad about $13.2 billion a year. Goods: processed food; electronics; chemicals and plastics; drinks and tobacco; clothes and shoes. Services: transport; business services.
 10. It trades most with China, the United Arab Emirates, India, Saudi Arabia and Turkey.
 11. The companies everybody there would name: Hormuud Telecom (phones and internet); Telesom (phones and internet); Golis Telecom (phones and internet); Dahabshiil (banking); Premier Bank (banking); Salaam Somali Bank (banking); Nationlink Telecom (phones and internet); Somtel (phones and internet). **Which one is missing, and which one shouldn't be here?**
@@ -29,11 +29,11 @@ This is Somalia as a game we're building believes it will be on 1 January 2027, 
 12. 20.8 million people live there, 55% of them in cities. A woman has 5.6 children on average.
 13. People live to 59 on average. Out of 1,000 babies, 64 die before their first birthday. There is one doctor for every 21,000 people, and 16% have safe water at home.
 14. Somebody with a job in a company earns about 922,000 SOS a year ($1,624) on average. 19% of the people who want a job don't have one. About 78% of the people live on less than $3 a day.
-15. Prices rise 13.7% a year. The money is the Somali shilling, 568 for one US dollar. Its central bank keeps the interest rate at 11.7%.
+15. Prices rise 13.5% a year. The money is the Somali shilling, 568 for one US dollar. Its central bank keeps the interest rate at 11.7%.
 
 ### The state
 
-16. The country makes $13.4 billion a year, $642 for each person. The state takes in 10% of that and spends 12%. Its debt is 93% of it.
+16. The country makes $13.3 billion a year, $641 for each person. The state takes in 10% of that and spends 11%. Its debt is 90% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

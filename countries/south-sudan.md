@@ -1,6 +1,6 @@
 # South Sudan
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is South Sudan as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from South Sudan has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is South Sudan as a game we're building believes it will be on 1 January 20
 
 ### What it lives on
 
-8. It sells abroad about $3.89 billion a year. Goods: crude oil; fuels. Services: tourism; business services.
+8. It sells abroad about $3.94 billion a year. Goods: crude oil; fuels. Services: tourism; business services.
 9. It buys abroad about $3.43 billion a year. Services: business services; transport. Goods: processed food; clothes and shoes; cars and trucks; chemicals and plastics; drinks and tobacco.
 10. It trades most with China, Uganda, Singapore, the United Arab Emirates and Kenya.
 11. The companies everybody there would name: Nilepet (oil); Greater Pioneer Operating Company (oil); Dar Petroleum Operating Company (oil); MTN South Sudan (phones and internet); Zain South Sudan (phones and internet); KCB Bank South Sudan (banking); Equity Bank South Sudan (banking); South Sudan Electricity Corporation (electricity). **Which one is missing, and which one shouldn't be here?**
@@ -28,12 +28,12 @@ This is South Sudan as a game we're building believes it will be on 1 January 20
 
 12. 12.6 million people live there, 22% of them in cities. A woman has 3.5 children on average.
 13. People live to 58 on average. Out of 1,000 babies, 70 die before their first birthday. There is one doctor for every 25,000 people, and 16% have safe water at home.
-14. Somebody with a job in a company earns about 3.89 million SSP a year ($803) on average. 12% of the people who want a job don't have one. About 77% of the people live on less than $3 a day.
-15. Prices rise 16.9% a year. The money is the South Sudanese pound, 4,850 for one US dollar. Its central bank keeps the interest rate at 22%.
+14. Somebody with a job in a company earns about 3.89 million SSP a year ($802) on average. 12% of the people who want a job don't have one. About 77% of the people live on less than $3 a day.
+15. Prices rise 16.7% a year. The money is the South Sudanese pound, 4,850 for one US dollar. Its central bank keeps the interest rate at 22%.
 
 ### The state
 
-16. The country makes $3.78 billion a year, $300 for each person. The state takes in 28% of that and spends 24%. Its debt is 64% of it.
+16. The country makes $3.74 billion a year, $297 for each person. The state takes in 27% of that and spends 23%. Its debt is 62% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

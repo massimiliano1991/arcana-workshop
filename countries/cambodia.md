@@ -1,6 +1,6 @@
 # Cambodia
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Cambodia as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Cambodia has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Cambodia as a game we're building believes it will be on 1 January 2027,
 
 ### What it lives on
 
-8. It sells abroad about $33.5 billion a year. Goods: clothes and shoes; motors, cables and solar panels; cereals; fruit and vegetables; chemicals and plastics. Services: tourism; transport.
+8. It sells abroad about $33.6 billion a year. Goods: clothes and shoes; motors, cables and solar panels; cereals; fruit and vegetables; chemicals and plastics. Services: tourism; transport.
 9. It buys abroad about $37.9 billion a year. Goods: gold; yarn and fabric; chemicals and plastics; fuels; machinery. Services: transport.
 10. It trades most with China, the United States, Vietnam, Thailand and Singapore.
 11. The companies everybody there would name: ACLEDA Bank (banking); Electricité du Cambodge (electricity, owned by the state); Cellcard (phones and internet); Metfone (phones and internet, owned from Vietnam); Smart Axiata (phones and internet, owned from Malaysia); NagaWorld (casino); Cambrew (beer, owned from Denmark); Phnom Penh Autonomous Port (port, owned by the state). **Which one is missing, and which one shouldn't be here?**
@@ -33,7 +33,7 @@ This is Cambodia as a game we're building believes it will be on 1 January 2027,
 
 ### The state
 
-16. The country makes $53.1 billion a year, $2,919 for each person. The state takes in 18% of that and spends 19%. Its debt is 26% of it.
+16. The country makes $53.2 billion a year, $2,921 for each person. The state takes in 17% of that and spends 18%. Its debt is 25% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

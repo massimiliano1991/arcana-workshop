@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// world.mjs - play a country of the Arcana Imperii demo from the terminal.
+// world.mjs - play a country of the Still in Power demo from the terminal.
 // Node 18+, no packages. The first run downloads the demo's public game files into ./.world/ ; after that it works offline.
 //   node world.mjs                      what this is, the commands, the country list
 //   node world.mjs ITA                  the opening sheet of a country

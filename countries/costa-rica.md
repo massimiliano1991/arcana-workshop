@@ -1,6 +1,6 @@
 # Costa Rica
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Costa Rica as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Costa Rica has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,8 +19,8 @@ This is Costa Rica as a game we're building believes it will be on 1 January 202
 
 ### What it lives on
 
-8. It sells abroad about $38.5 billion a year. Goods: medical and precision instruments; fruit and vegetables; processed food; semiconductors; chemicals and plastics. Services: business services; tourism.
-9. It buys abroad about $32.2 billion a year. Goods: chemicals and plastics; fuels; cars and trucks; electronics; medicines and vaccines. Services: tourism; transport.
+8. It sells abroad about $38.4 billion a year. Goods: medical and precision instruments; fruit and vegetables; processed food; semiconductors; chemicals and plastics. Services: business services; tourism.
+9. It buys abroad about $32.3 billion a year. Goods: chemicals and plastics; fuels; cars and trucks; electronics; medicines and vaccines. Services: tourism; transport.
 10. It trades most with the United States, China, Panama, Ireland and the Netherlands.
 11. The companies everybody there would name: ICE (electricity, owned by the state); RECOPE (fuel, owned by the state); Banco Nacional de Costa Rica (banking, owned by the state); Banco de Costa Rica (banking, owned by the state); Intel Costa Rica (chips, owned from the United States); Florida Ice and Farm (beer and soft drinks); Dos Pinos (milk); BAC Credomatic (banking, owned from Colombia). **Which one is missing, and which one shouldn't be here?**
 
@@ -28,12 +28,12 @@ This is Costa Rica as a game we're building believes it will be on 1 January 202
 
 12. 5.19 million people live there, 80% of them in cities. A woman has 1.3 children on average.
 13. People live to 81 on average. Out of 1,000 babies, 8 die before their first birthday. There is one doctor for every 370 people, and 81% have safe water at home.
-14. Somebody with a job in a company earns about 10.3 million CRC a year ($22,727) on average. 6.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 10.3 million CRC a year ($22,728) on average. 6.8% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices fall 0.1% a year. The money is the Costa Rican colón, 454 for one US dollar. Its central bank keeps the interest rate at 3%.
 
 ### The state
 
-16. The country makes $105 billion a year, $20,267 for each person. The state takes in 26% of that and spends 28%. Its debt is 60% of it.
+16. The country makes $105 billion a year, $20,284 for each person. The state takes in 26% of that and spends 28%. Its debt is 59% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

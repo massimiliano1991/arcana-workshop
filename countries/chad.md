@@ -1,6 +1,6 @@
 # Chad
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Chad as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Chad has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Chad as a game we're building believes it will be on 1 January 2027, the
 
 ### What it lives on
 
-8. It sells abroad about $6.64 billion a year. Goods: crude oil; gold; oilseeds. Services: business services; tourism.
+8. It sells abroad about $6.62 billion a year. Goods: crude oil; gold; oilseeds. Services: business services; tourism.
 9. It buys abroad about $3.64 billion a year. Goods: processed food; medicines and vaccines; chemicals and plastics; machinery; motors, cables and solar panels. Services: transport; business services.
 10. It trades most with China, Germany, India, France and Turkey.
 11. The companies everybody there would name: CNPC Chad (oil); Société Nationale d'Électricité (electricity); Cotontchad (cotton, owned by the state); Brasseries du Tchad (beer); Airtel Tchad (phones and internet, owned from India); Moov Africa Tchad (phones and internet, owned from Morocco); Société des Hydrocarbures du Tchad (oil). **Which one is missing, and which one shouldn't be here?**
@@ -28,12 +28,12 @@ This is Chad as a game we're building believes it will be on 1 January 2027, the
 
 12. 22.0 million people live there, 28% of them in cities. A woman has 5.7 children on average.
 13. People live to 56 on average. Out of 1,000 babies, 54 die before their first birthday. There is one doctor for every 12,000 people, and 6.3% have safe water at home.
-14. Somebody with a job in a company earns about 1.52 million XAF a year ($2,635) on average. 1.7% of the people who want a job don't have one. About 40% of the people live on less than $3 a day.
+14. Somebody with a job in a company earns about 1.52 million XAF a year ($2,636) on average. 1.7% of the people who want a job don't have one. About 40% of the people live on less than $3 a day.
 15. Prices fall 1.8% a year. The money is the Central African CFA franc, 578 for one US dollar. The interest rate, 4.5%, is set by the Bank of Central African States.
 
 ### The state
 
-16. The country makes $21.8 billion a year, $991 for each person. The state takes in 18% of that and spends 17%. Its debt is 33% of it.
+16. The country makes $21.8 billion a year, $992 for each person. The state takes in 18% of that and spends 17%. Its debt is 33% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

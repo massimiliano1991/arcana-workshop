@@ -1,6 +1,6 @@
 # Liechtenstein
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Liechtenstein as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Liechtenstein has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Liechtenstein as a game we're building believes it will be on 1 January 
 
 ### What it lives on
 
-8. It sells abroad about $6.35 billion a year. Services: business services; banks and insurance. Goods: machinery; metal products; medical and precision instruments; processed food; motors, cables and solar panels.
+8. It sells abroad about $6.34 billion a year. Services: business services; banks and insurance. Goods: machinery; metal products; medical and precision instruments; processed food; motors, cables and solar panels.
 9. It buys abroad about $5.63 billion a year. Services: business services; banks and insurance. Goods: medicines and vaccines; furniture and household goods; chemicals and plastics; cars and trucks; machinery.
 10. Switzerland is 67% of its trade; then Germany, France, the United States and Italy.
 11. The companies everybody there would name: Hilti (building tools); LGT Group (banking); LLB (banking, owned by the state); VP Bank (banking); Ivoclar (dental products); Hoval (heating); Hilcona (food); Liechtensteinische Kraftwerke (electricity, owned by the state). **Which one is missing, and which one shouldn't be here?**
@@ -28,12 +28,12 @@ This is Liechtenstein as a game we're building believes it will be on 1 January 
 
 12. 40,500 people live there, 15% of them in cities. A woman has 1.5 children on average.
 13. People live to 84 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 290 people.
-14. Somebody with a job in a company earns about 154,000 CHF a year ($184,378) on average. 2.1% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 154,000 CHF a year ($184,379) on average. 2.1% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 0.3% a year. The money is the Swiss franc, 0.83 for one US dollar. The interest rate, 0%, is set by the Swiss National Bank.
 
 ### The state
 
-16. The country makes $8.98 billion a year, $221,392 for each person. The state takes in 28% of that and spends 25%. Its debt is less than 1% of it.
+16. The country makes $8.98 billion a year, $221,454 for each person. The state takes in 28% of that and spends 25%. Its debt is less than 1% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** how long the prime minister stays, by V2 Agent, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

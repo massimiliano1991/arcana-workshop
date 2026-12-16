@@ -1,6 +1,6 @@
 # Trinidad and Tobago
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Trinidad and Tobago as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Trinidad and Tobago has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -20,7 +20,7 @@ This is Trinidad and Tobago as a game we're building believes it will be on 1 Ja
 ### What it lives on
 
 8. It sells abroad about $10.5 billion a year. Goods: natural gas; fertilisers; chemicals and plastics; crude oil. Services: transport; tourism.
-9. It buys abroad about $9.16 billion a year. Goods: fuels; machinery; chemicals and plastics; processed food; cars and trucks. Services: business services; tourism.
+9. It buys abroad about $9.17 billion a year. Goods: fuels; machinery; chemicals and plastics; processed food; cars and trucks. Services: business services; tourism.
 10. It trades most with the United States, the United Kingdom, the Netherlands, China and Brazil.
 11. The companies everybody there would name: bpTT (gas, owned from the United Kingdom); Heritage Petroleum (oil, owned by the state); National Gas Company (gas, owned by the state); Massy Group (shops); Republic Bank (banking); T&TEC (electricity, owned by the state); TSTT (phones and internet, owned by the state); Caribbean Airlines (airline, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
@@ -28,12 +28,12 @@ This is Trinidad and Tobago as a game we're building believes it will be on 1 Ja
 
 12. 1.51 million people live there, 54% of them in cities. A woman has 1.5 children on average.
 13. People live to 74 on average. Out of 1,000 babies, 16 die before their first birthday. There is one doctor for every 240 people, and 69% have safe water at home.
-14. Somebody with a job in a company earns about 95,200 TTD a year ($14,123) on average. 3.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 95,200 TTD a year ($14,124) on average. 3.4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 0.3% a year. The money is the Trinidad and Tobago dollar, 6.74 for one US dollar. Its central bank keeps the interest rate at 4.1%.
 
 ### The state
 
-16. The country makes $25.8 billion a year, $17,066 for each person. The state takes in 29% of that and spends 33%. Its debt is 85% of it.
+16. The country makes $25.9 billion a year, $17,086 for each person. The state takes in 29% of that and spends 33%. Its debt is 85% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

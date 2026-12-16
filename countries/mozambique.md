@@ -1,6 +1,6 @@
 # Mozambique
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Mozambique as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Mozambique has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Mozambique as a game we're building believes it will be on 1 January 202
 
 ### What it lives on
 
-8. It sells abroad about $9.01 billion a year. Goods: natural gas; coal; refined metals; sand, stone and salt; fruit and vegetables. Services: transport; tourism.
+8. It sells abroad about $8.97 billion a year. Goods: natural gas; coal; refined metals; sand, stone and salt; fruit and vegetables. Services: transport; tourism.
 9. It buys abroad about $11.0 billion a year. Goods: fuels; manganese and chromium ore; chemicals and plastics; steel; processed food. Services: business services; transport.
 10. It trades most with South Africa, China, India, Singapore and the United Kingdom.
 11. The companies everybody there would name: Mozal (aluminium); Vodacom Mozambique (phones and internet, owned from South Africa); Tmcel (phones and internet, owned by the state); Electricidade de Moçambique (electricity, owned by the state); Banco Comercial e de Investimentos (banking, owned from Portugal); Cervejas de Moçambique (beer, owned from Belgium); Linhas Aéreas de Moçambique (airline); Movitel (phones and internet, owned from Vietnam). **Which one is missing, and which one shouldn't be here?**
@@ -33,7 +33,7 @@ This is Mozambique as a game we're building believes it will be on 1 January 202
 
 ### The state
 
-16. The country makes $23.3 billion a year, $624 for each person. The state takes in 29% of that and spends 33%. Its debt is 89% of it.
+16. The country makes $23.3 billion a year, $624 for each person. The state takes in 28% of that and spends 32%. Its debt is 87% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

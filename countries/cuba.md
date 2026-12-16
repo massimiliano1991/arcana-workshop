@@ -1,6 +1,6 @@
 # Cuba
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Cuba as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Cuba has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Cuba as a game we're building believes it will be on 1 January 2027, the
 
 ### What it lives on
 
-8. It sells abroad about $8.79 billion a year. Services: IT and software; research. Goods: drinks and tobacco; refined metals; zinc and lead ore.
+8. It sells abroad about $8.77 billion a year. Services: IT and software; research. Goods: drinks and tobacco; refined metals; zinc and lead ore.
 9. It buys abroad about $10.3 billion a year. Goods: processed food; meat, milk and eggs; machinery; chemicals and plastics; drinks and tobacco. Services: transport; banks and insurance.
 10. It trades most with Spain, China, the United States, Canada and Brazil.
 11. The companies everybody there would name: ETECSA (phones and internet, owned by the state); Unión Eléctrica (electricity); Cupet (fuel); Habanos (cigars, owned by the state); Gaviota (hotels); CIMEX (shops); Cubana de Aviación (airline); Havana Club International (rum). **Which one is missing, and which one shouldn't be here?**
@@ -28,12 +28,12 @@ This is Cuba as a game we're building believes it will be on 1 January 2027, the
 
 12. 10.9 million people live there, 77% of them in cities. A woman has 1.5 children on average. This is the UN's projection (World Population Prospects 2024). Cuba's own statistics office counted 9.75 million at the end of 2024.
 13. People live to 79 on average. Out of 1,000 babies, 6 die before their first birthday. There is one doctor for every 100 people, and 92% have safe water at home.
-14. Somebody with a job in a company earns about 74,600 CUP a year ($3,108 at the official rate, a small part of that in the street) on average. 1.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 74,600 CUP a year ($3,107 at the official rate, a small part of that in the street) on average. 1.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 13.5% a year. The money is the Cuban peso, 24 for one US dollar at the official rate and more than 400 in the street. Its central bank keeps the interest rate at 10.1%.
 
 ### The state
 
-16. The country makes $33.5 billion a year, $3,084 for each person. The state takes in 39% of that and spends 38%. Its debt is 88% of it.
+16. The country makes $33.6 billion a year, $3,093 for each person. The state takes in 38% of that and spends 37%. Its debt is 86% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

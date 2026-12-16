@@ -1,6 +1,6 @@
 # Iraq
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Iraq as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Iraq has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,8 +19,8 @@ This is Iraq as a game we're building believes it will be on 1 January 2027, the
 
 ### What it lives on
 
-8. It sells abroad about $99.5 billion a year. Goods: crude oil; fuels. Services: tourism.
-9. It buys abroad about $85.2 billion a year. Goods: processed food; chemicals and plastics; machinery; cars and trucks; furniture and household goods. Services: tourism; transport.
+8. It sells abroad about $99.8 billion a year. Goods: crude oil; fuels. Services: tourism.
+9. It buys abroad about $85.1 billion a year. Goods: processed food; chemicals and plastics; machinery; cars and trucks; furniture and household goods. Services: tourism; transport.
 10. It trades most with China, India, Turkey, the United States and South Korea.
 11. The companies everybody there would name: Basra Oil Company (oil, owned by the state); North Oil Company (oil); Zain Iraq (phones and internet, owned from Kuwait); Asiacell (phones and internet, owned from Qatar); Rafidain Bank (banking); Rashid Bank (banking); Korek Telecom (phones and internet); Iraqi Airways (airline). **Which one is missing, and which one shouldn't be here?**
 
@@ -28,12 +28,12 @@ This is Iraq as a game we're building believes it will be on 1 January 2027, the
 
 12. 48.7 million people live there, 70% of them in cities. A woman has 3.1 children on average.
 13. People live to 73 on average. Out of 1,000 babies, 19 die before their first birthday. There is one doctor for every 980 people, and 60% have safe water at home.
-14. Somebody with a job in a company earns about 13.1 million IQD a year ($8,703) on average. 16% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 13.1 million IQD a year ($8,704) on average. 16% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 0.8% a year. The money is the Iraqi dinar, 1,510 for one US dollar. Its central bank keeps the interest rate at 5.5%.
 
 ### The state
 
-16. The country makes $255 billion a year, $5,223 for each person. The state takes in 35% of that and spends 41%. Its debt is 54% of it.
+16. The country makes $255 billion a year, $5,232 for each person. The state takes in 35% of that and spends 40%. Its debt is 54% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

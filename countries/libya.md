@@ -1,6 +1,6 @@
 # Libya
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Libya as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Libya has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Libya as a game we're building believes it will be on 1 January 2027, th
 
 ### What it lives on
 
-8. It sells abroad about $35.4 billion a year. Goods: crude oil; fuels.
+8. It sells abroad about $35.1 billion a year. Goods: crude oil; fuels.
 9. It buys abroad about $32.1 billion a year. Goods: fuels; processed food; machinery; cars and trucks; chemicals and plastics. Services: transport; tourism.
 10. It trades most with Italy, China, Germany, Greece and Turkey.
 11. The companies everybody there would name: National Oil Corporation (oil, owned by the state); Waha Oil Company (oil); Mellitah Oil and Gas (gas); Brega Oil Marketing (fuel); General Electricity Company of Libya (electricity); Libyana (phones and internet); Almadar Aljadid (phones and internet); Wahda Bank (banking). **Which one is missing, and which one shouldn't be here?**
@@ -28,12 +28,12 @@ This is Libya as a game we're building believes it will be on 1 January 2027, th
 
 12. 7.60 million people live there, 88% of them in cities. A woman has 2.2 children on average.
 13. People live to 75 on average. Out of 1,000 babies, 7 die before their first birthday. There is one doctor for every 490 people, and 84% have safe water at home.
-14. Somebody with a job in a company earns about 49,700 LYD a year ($7,783) on average. 19% of the people who want a job don't have one. About 1.2% of the people live on less than $3 a day.
-15. Prices rise 1.8% a year. The money is the Libyan dinar, 6.38 for one US dollar. Its central bank keeps the interest rate at 3%.
+14. Somebody with a job in a company earns about 49,700 LYD a year ($7,784) on average. 19% of the people who want a job don't have one. About 1.2% of the people live on less than $3 a day.
+15. Prices rise 1.7% a year. The money is the Libyan dinar, 6.38 for one US dollar. Its central bank keeps the interest rate at 3%.
 
 ### The state
 
-16. The country makes $51.1 billion a year, $6,716 for each person. The state takes in 34% of that and spends 63%. Its debt is 101% of it.
+16. The country makes $51.2 billion a year, $6,734 for each person. The state takes in 34% of that and spends 62%. Its debt is 101% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

@@ -1,6 +1,6 @@
 # Bosnia and Herzegovina
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Bosnia and Herzegovina as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Bosnia and Herzegovina has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -28,12 +28,12 @@ This is Bosnia and Herzegovina as a game we're building believes it will be on 1
 
 12. 3.09 million people live there, 53% of them in cities. A woman has 1.5 children on average.
 13. People live to 78 on average. Out of 1,000 babies, 5 die before their first birthday. There is one doctor for every 390 people, and 86% have safe water at home.
-14. Somebody with a job in a company earns about 23,200 BAM a year ($13,498) on average. 11% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 23,200 BAM a year ($13,499) on average. 11% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 3.6% a year. The money is the convertible mark, 1.72 for one US dollar. Its central bank keeps the interest rate at 2.6%.
 
 ### The state
 
-16. The country makes $33.2 billion a year, $10,736 for each person. The state takes in 39% of that and spends 41%. Its debt is 29% of it.
+16. The country makes $33.3 billion a year, $10,751 for each person. The state takes in 39% of that and spends 41%. Its debt is 29% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

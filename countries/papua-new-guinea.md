@@ -1,6 +1,6 @@
 # Papua New Guinea
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Papua New Guinea as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Papua New Guinea has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -20,7 +20,7 @@ This is Papua New Guinea as a game we're building believes it will be on 1 Janua
 ### What it lives on
 
 8. It sells abroad about $14.7 billion a year. Goods: natural gas; gold; copper ore; processed food; crude oil.
-9. It buys abroad about $7.86 billion a year. Goods: fuels; machinery; chemicals and plastics; processed food; cars and trucks. Services: business services; transport.
+9. It buys abroad about $7.85 billion a year. Goods: fuels; machinery; chemicals and plastics; processed food; cars and trucks. Services: business services; transport.
 10. It trades most with China, Australia, Japan, Singapore and Taiwan.
 11. The companies everybody there would name: Santos (oil and gas, owned from Australia); ExxonMobil PNG (gas, owned from the United States); Ok Tedi Mining (copper, owned by the state); Bank South Pacific (banking); Digicel PNG (phones and internet, owned from Australia); PNG Power (electricity, owned by the state); Air Niugini (airline, owned by the state); New Britain Palm Oil (palm oil, owned from Malaysia). **Which one is missing, and which one shouldn't be here?**
 
@@ -33,7 +33,7 @@ This is Papua New Guinea as a game we're building believes it will be on 1 Janua
 
 ### The state
 
-16. The country makes $33.1 billion a year, $2,986 for each person. The state takes in 21% of that and spends 22%. Its debt is 52% of it.
+16. The country makes $33.1 billion a year, $2,985 for each person. The state takes in 20% of that and spends 22%. Its debt is 52% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

@@ -1,6 +1,6 @@
 # Tuvalu
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Tuvalu as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Tuvalu has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -33,7 +33,7 @@ This is Tuvalu as a game we're building believes it will be on 1 January 2027, t
 
 ### The state
 
-16. The country makes $60.7 million a year, $6,546 for each person. The state takes in 133% of that and spends 107%. Its debt is 2.6% of it.
+16. The country makes $60.8 million a year, $6,557 for each person. The state takes in 132% of that and spends 107%. Its debt is 2.6% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who does what between the king and the prime minister, by V2 Agent, an AI; who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

@@ -1,6 +1,6 @@
 # Sudan
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Sudan as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Sudan has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,8 +19,8 @@ This is Sudan as a game we're building believes it will be on 1 January 2027, th
 
 ### What it lives on
 
-8. It sells abroad about $3.11 billion a year. Goods: gold; oilseeds; meat, milk and eggs; crude oil; cotton, rubber, tobacco. Services: business services.
-9. It buys abroad about $8.61 billion a year. Goods: processed food; chemicals and plastics; medicines and vaccines; machinery; cars and trucks. Services: transport; business services.
+8. It sells abroad about $3.17 billion a year. Goods: gold; oilseeds; meat, milk and eggs; crude oil; cotton, rubber, tobacco. Services: business services.
+9. It buys abroad about $8.54 billion a year. Goods: processed food; chemicals and plastics; medicines and vaccines; machinery; cars and trucks. Services: transport; business services.
 10. It trades most with China, India, Saudi Arabia, Egypt and Turkey.
 11. The companies everybody there would name: Zain Sudan (phones and internet, owned from Kuwait); MTN Sudan (phones and internet); Sudatel (phones and internet); Bank of Khartoum (banking); Faisal Islamic Bank Sudan (banking); Kenana Sugar Company (sugar); Sudapet (oil); Greater Nile Petroleum Operating Company (oil). **Which one is missing, and which one shouldn't be here?**
 
@@ -33,7 +33,7 @@ This is Sudan as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $62.8 billion a year, $1,153 for each person. The state takes in 10% of that and spends 15%. Its debt is 205% of it.
+16. The country makes $62.8 billion a year, $1,153 for each person. The state takes in 9.8% of that and spends 14%. Its debt is 196% of it.
 
 ### The world around it
 
@@ -64,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** the civil war, by V2 Agent, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

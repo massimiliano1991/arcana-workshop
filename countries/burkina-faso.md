@@ -1,6 +1,6 @@
 # Burkina Faso
 
-Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
 This is Burkina Faso as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Burkina Faso has read it yet. You know the place better than we do. **Which line is wrong?**
 
@@ -19,7 +19,7 @@ This is Burkina Faso as a game we're building believes it will be on 1 January 2
 
 ### What it lives on
 
-8. It sells abroad about $8.11 billion a year. Goods: gold; cotton, rubber, tobacco; fruit and vegetables. Services: business services; telecoms and media.
+8. It sells abroad about $8.09 billion a year. Goods: gold; cotton, rubber, tobacco; fruit and vegetables. Services: business services; telecoms and media.
 9. It buys abroad about $8.78 billion a year. Goods: fuels; machinery; processed food; chemicals and plastics; cars and trucks. Services: transport; business services.
 10. It trades most with China, India, Ivory Coast, Ghana and France.
 11. The companies everybody there would name: SONABEL (electricity, owned by the state); Sofitex (cotton, owned by the state); Orange Burkina Faso (phones and internet, owned from France); Moov Africa Burkina Faso (phones and internet, owned from Morocco); Coris Bank International (banking); Brakina (beer, owned from France); Bank of Africa Burkina Faso (banking, owned from Morocco). **Which one is missing, and which one shouldn't be here?**
@@ -28,12 +28,12 @@ This is Burkina Faso as a game we're building believes it will be on 1 January 2
 
 12. 25.0 million people live there, 29% of them in cities. A woman has 3.8 children on average.
 13. People live to 62 on average. Out of 1,000 babies, 42 die before their first birthday. There is one doctor for every 6,800 people, and 14% have safe water at home.
-14. Somebody with a job in a company earns about 1.44 million XOF a year ($2,484) on average. 3.5% of the people who want a job don't have one. About 42% of the people live on less than $3 a day.
+14. Somebody with a job in a company earns about 1.44 million XOF a year ($2,485) on average. 3.5% of the people who want a job don't have one. About 42% of the people live on less than $3 a day.
 15. Prices fall 0.3% a year. The money is the West African CFA franc, 578 for one US dollar. The interest rate, 3%, is set by the Central Bank of West African States.
 
 ### The state
 
-16. The country makes $27.9 billion a year, $1,117 for each person. The state takes in 27% of that and spends 28%. Its debt is 54% of it.
+16. The country makes $28.0 billion a year, $1,119 for each person. The state takes in 27% of that and spends 28%. Its debt is 53% of it.
 
 ### The world around it
 
@@ -62,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)
