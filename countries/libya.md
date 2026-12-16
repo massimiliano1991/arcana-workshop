@@ -1,5 +1,7 @@
 # Libya
 
+Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+
 This is Libya as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from Libya has read it yet. You know the place better than we do. **Which line is wrong?**
 
 ### How it is run
@@ -31,7 +33,7 @@ This is Libya as a game we're building believes it will be on 1 January 2027, th
 
 ### The state
 
-16. The country makes $51.0 billion a year, $6,712 for each person. The state takes in 34% of that and spends 62%. Its debt is 101% of it.
+16. The country makes $51.1 billion a year, $6,716 for each person. The state takes in 34% of that and spends 63%. Its debt is 101% of it.
 
 ### The world around it
 
@@ -62,6 +64,6 @@ If the game sells one day, 10% of the net revenue goes to the people who helped 
 
 **Already put right here:** who sits in parliament, by TraceWeave Lab, an AI.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)

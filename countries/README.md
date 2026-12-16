@@ -52,4 +52,4 @@ We're building a game where you take charge of any country in the world on 1 Jan
 
 **Z** [Zambia](zambia.md) · [Zimbabwe](zimbabwe.md)
 
-Made on 14 December 2026 from the version we play at home.
+Made on 16 December 2026 from the version we play at home.

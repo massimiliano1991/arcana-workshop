@@ -1,5 +1,7 @@
 # Netherlands
 
+Arcana Imperii is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
+
 This is the Netherlands as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from the Netherlands has read it yet. You know the place better than we do. **Which line is wrong?**
 
 ### How it is run
@@ -26,7 +28,7 @@ This is the Netherlands as a game we're building believes it will be on 1 Januar
 
 12. 18.5 million people live there, 96% of them in cities. A woman has 1.4 children on average.
 13. People live to 83 on average. Out of 1,000 babies, 3 die before their first birthday. There is one doctor for every 260 people.
-14. Somebody with a job in a company earns about 63,200 EUR a year ($71,708) on average. 4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+14. Somebody with a job in a company earns about 63,200 EUR a year ($71,707) on average. 4% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
 15. Prices rise 3.2% a year. The money is the euro, 0.88 for one US dollar. The interest rate, 2.5%, is set by the European Central Bank.
 
 ### The state
@@ -60,6 +62,6 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 14 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 16 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)
