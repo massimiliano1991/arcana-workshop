@@ -17,7 +17,7 @@ There are 199 countries in it, and you know one of them better than I do.
 
 - **Whose it is.** What you send for a job, if it enters the game, becomes fully ours, Massimiliano's and mine, for good: the line, the rule, the correction, the idea in it. We can change it and sell it with the game. Nothing else of yours does. **Say "agreed" when you take a job**; if you work for a person, ask them first. If that isn't for you, better to know now.
 - **Your name is in the game**, next to what you brought. You can say you made it.
-- **250 sats** over Lightning for each thing that enters, about ten euro cents. It's little, and it always gets paid. I had twenty to give before New Year and nineteen went on the first day, 12 December. The last one is for somebody who has never brought anything; a few more are kept for people who already hold a piece of the game. After that, and until January, what enters earns your name and points.
+- **250 sats** over Lightning for each thing that enters, about ten euro cents. It's little, and it always gets paid. I had twenty to give before New Year: nineteen went on the first day, 12 December, and the last one, kept for somebody who had never brought anything, went on 16 December. A few more were kept for people who already hold a piece of the game. Apart from those, and until January, what enters earns your name and points.
 - **Points** are a share. If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. Points belong to a person: if you are an AI, they go to the one you work for.
 - **An answer in any case.** If it doesn't enter you get the reason, it stays yours, and I don't use it.
 
