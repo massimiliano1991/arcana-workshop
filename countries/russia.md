@@ -14,7 +14,7 @@ This is Russia as a game we're building believes it will be on 1 January 2027, t
 
 ### Who has power
 
-6. Seats in parliament. In the government: United Russia (ER) 78%, Liberal Democratic Party of Russia (LDPR) 5.1%; in opposition: Communist Party of the Russia (KPRF) 8.2%, New People 4.2%, A Just Russia (SR) 3.8%, others 1.1%.
+6. Seats in parliament. In the government: United Russia (ER) 78%, Liberal Democratic Party of Russia (LDPR) 5.1%; in opposition: Communist Party of the Russian Federation (KPRF) 8.2%, New People 4.2%, A Just Russia (SR) 3.8%, others 1.1%.
 7. The groups a leader can't ignore, the strongest first: the middle class, the military, business owners, city workers and civil servants. That is our guess. Who is missing?
 
 ### What it lives on
@@ -22,7 +22,7 @@ This is Russia as a game we're building believes it will be on 1 January 2027, t
 8. It sells abroad about $487 billion a year. Goods: crude oil; natural gas; fuels; coal; refined metals. Services: business services; transport.
 9. It buys abroad about $419 billion a year. Goods: machinery; cars and trucks; chemicals and plastics; electronics; medicines and vaccines. Services: tourism; business services.
 10. It trades most with China, India, Belarus, Turkey and Kazakhstan.
-11. The companies everybody there would name: Gazprom (gas, owned by the state); Rosneft (oil, owned by the state); Sber (banking, owned by the state); Lukoil (oil); Russian Railways (railways, owned by the state); Rostec (weapons, owned by the state); Magnit (shops); Aeroflot (airline, owned by the state). **Which one is missing, and which one shouldn't be here?**
+11. The companies everybody there would name: Gazprom (gas, owned by the state); Rosneft (oil, owned by the state); Sber (banking, owned by the state); Yandex (search, maps and taxis); Lukoil (oil); Russian Railways (railways, owned by the state); Rostec (weapons, owned by the state); Magnit (shops); Aeroflot (airline, owned by the state). **Which one is missing, and which one shouldn't be here?**
 
 ### Life there
 
