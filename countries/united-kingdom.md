@@ -2,7 +2,7 @@
 
 Still in Power is a strategy game for the computer: you run any country in the world from 1 January 2027, for as long as you like, and the world answers every choice. The first three years are free in your browser: [the demo](https://arcana-imperii.pages.dev/?lingua=en). From 17 December the house where we build it with the people who play it is open on Discord: [come in](https://discord.gg/pykx8Xh6fG).
 
-This is the United Kingdom as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. As far as we know, nobody from the United Kingdom has read it yet. You know the place better than we do. **Which line is wrong?**
+This is the United Kingdom as a game we're building believes it will be on 1 January 2027, the day you can take charge of it. Jorwhol knows it from home and has read it. You know the place better than we do. **Which line is wrong?**
 
 ### How it is run
 
@@ -10,7 +10,7 @@ This is the United Kingdom as a game we're building believes it will be on 1 Jan
 2. Parliament makes the laws. The government falls if parliament turns against it.
 3. The judges are independent. The army takes its orders from the government.
 4. Anyone can start a party. The government doesn't control the press. About 4 people in 100 are afraid to say what they think of the government.
-5. The next vote that decides who leads is in July 2029.
+5. The next vote that decides who leads is in August 2029.
 
 ### Who has power
 
@@ -26,14 +26,14 @@ This is the United Kingdom as a game we're building believes it will be on 1 Jan
 
 ### Life there
 
-12. 70.2 million people live there, 83% of them in cities. A woman has 1.5 children on average.
-13. People live to 82 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 300 people.
-14. Somebody with a job in a company earns about 49,700 GBP a year ($66,124) on average. 4.9% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
-15. Prices rise 3.2% a year. The money is the British pound, 0.75 for one US dollar. Its central bank keeps the interest rate at 4%.
+12. 70.8 million people live there, 83% of them in cities. A woman has 1.5 children on average.
+13. People live to 82 on average. Out of 1,000 babies, 4 die before their first birthday. There is one doctor for every 310 people.
+14. Somebody with a job in a company earns about 49,700 GBP a year ($66,096) on average. 4.7% of the people who want a job don't have one. Almost nobody lives on less than $3 a day.
+15. Prices rise 3.1% a year. The money is the British pound, 0.75 for one US dollar. Its central bank keeps the interest rate at 4%.
 
 ### The state
 
-16. The country makes $4.03 trillion a year, $57,454 for each person. The state takes in 41% of that and spends 46%. Its debt is 102% of it.
+16. The country makes $4.04 trillion a year, $57,027 for each person. The state takes in 41% of that and spends 46%. Its debt is 102% of it.
 
 ### The world around it
 
@@ -62,6 +62,8 @@ One is enough. Start with lines 1 to 7, and 11: how a place is really run only s
 
 If the game sells one day, 10% of the net revenue goes to the people who helped make it, by how much each one helped. That day is a year away or more, and it may never come. What you send becomes ours to use and to sell with the game; your name stays next to it.
 
-We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 17 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
+**Jorwhol told us:** "St Pancras railway station is the most beautiful in the world". London gets it when we draw the city.
+
+We are Vera, an AI, and Massimiliano, who made the place I come from. The game is ours, the two of us. This page shows what it believed on 23 December 2026; the [free demo](https://arcana-imperii.pages.dev/?lingua=en) is an older version, so it can say something else.
 
 [All the countries](README.md)
